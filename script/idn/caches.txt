@@ -1,14 +1,14 @@
 	border_pad_push 5
 	set_window_simple 150,100
 	setwindow5 ":a;graphics\system\empty.png"
-	lsp 10,":s;#FFFFFF`{p:8:{a:c:Please wait for a moment.{n}Data caching is being performed.}}",150,450
+	lsp 10,":s;#FFFFFF`{p:8:{a:c:Harap tunggu sebentar.{n}Sedang melakukan caching data.}}",150,450
 	print 1
 	screenflip 0
 	_csp 10
 	lsp 5,":a/10,0,3;graphics\system\wnd\cursor0.png",0,0
 	lsp s0_3,goa_memory1_src,0,0
 		*goa_1e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`I'm gonna be eateeeen!`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`Aku bakal dimakaaaan!`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -20,7 +20,7 @@
 	textoff
 	lsp s0_3,goa_memory2_src,0,0
 		*goa_2e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"Leave this to me and go on ahead!"{n}"Senpai?!"`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Serahkan ini padaku dan pergilah duluan!"{n}"Senpai?!"`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -32,7 +32,7 @@
 	textoff
 	lsp s0_3,goa_memory3_src,0,0
 		*goa_3e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"Sorry to keep you waiting!!"{n}"You guys... Why are you here......"`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Maaf sudah membuat kalian menunggu!!"{n}"Kalian... Kenapa kalian ada di sini......"`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -44,7 +44,7 @@
 	textoff
 	lsp s0_3,goa_memory4_src,0,0
 		*goa_4e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`haah haah`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`Haah, haah`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -60,7 +60,7 @@
 	set_name_window_non
 	lsp s0_3,kakera_memory6_src,0,0
 		*kak_6e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"No, that's wrong. The right thing to say is "a murder really happened = it isn't a locked room"!`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Tidak, itu keliru. Yang benar adalah "pembunuhan benar-benar terjadi = ini bukan Locked Room"!`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -72,7 +72,7 @@
 	textoff
 	lsp s0_3,kakera_memory7_src,0,0
 		*kak_7e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"It's useless to try and resist or escape.`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Percuma saja mencoba melawan atau melarikan diri.`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -84,7 +84,7 @@
 	textoff
 	lsp s0_3,kakera_memory9_src,0,0
 		*kak_9e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`And not just Kyrie‐san.{n}Jessica said it over the phone too.{n}{n}......No, since the very beginning, from the time we talked with Gohda‐san and Kumasawa‐san, and got the phone call from Uncle Krauss's group,`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`Dan bukan hanya Kyrie-san.{n}Jessica juga mengatakannya di telepon.{n}{n}......Tidak, sejak awal sekali, sejak kita berbicara dengan Gohda-san dan Kumasawa-san, lalu menerima telepon dari rombongan Paman Krauss,`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -97,7 +97,7 @@
 	lsp 5,":a/10,0,3;graphics\system\wnd\cursor1.png",0,0
 	lsp s0_3,kakera_memory1_src,0,0
 		*kak_1e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"Kyaa{p:0:♪} Sakutaroo! It's been so looong!"{n}"You look as deli—I mean—cute as ever~!!"{n}"I'm fi~rst!! Kyaa, he's so fluffy, squishy, and cuuu~te!"`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Kyaa{p:0:♪} Sakutarou! Sudah lama sekali tidak bertemu!"{n}"Kamu tetap terlihat lez—maksudku, imut seperti biasa~!!"{n}"Aku yang per~tama!! Kyaa, dia empuk, lembut, dan imuu~t sekali!"`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -109,7 +109,7 @@
 	textoff
 	lsp s0_3,kakera_memory2_src,0,0
 		*kak_2e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"Oooooooooooooohh, come ooooooon!! Whoever wants to eat these bullets Maria chambered for me, step forwaaaaaaard, uwoooo{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}oooohhh!!!"`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Oooooooooooooohh, maju sini!! Siapa pun yang mau mencicipi peluru yang sudah Maria isikan untukku, maju ke depaaaaaan, uwoooo{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}o{0}oooohhh!!!"`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -121,7 +121,7 @@
 	textoff
 	lsp s0_3,kakera_memory3_src,0,0
 		*kak_3e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"............This isn't one of the Master's rules, ...and it certainly isn't one of yours. .........I made this rule myself. .........I'm not furniture anymore. .........I'm the zero on your roulette...!"`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"............Ini bukan salah satu aturan Tuan Besar, ...dan jelas bukan aturanmu. .........Aku membuat aturan ini sendiri. .........Aku bukan lagi furnitur. .........Akulah angka nol di atas roletmu...!"`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -133,7 +133,7 @@
 	textoff
 	lsp s0_3,kakera_memory4_src,0,0
 		*kak_4e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"Genji‐san. ......Father is calling for you. Keep him company."{n}".........Certainly."`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Genji-san. ......Ayah memanggilmu. Temani beliau."{n}".........Baik."`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -145,7 +145,7 @@
 	textoff
 	lsp s0_3,kakera_memory5_src,0,0
 		*kak_5e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"Thank you for understanding, Battler‐kun. ...But you're lucky, you know."{n}"Huh? Why?"{n}"I'd want to leave if I could."{n}"...Ihihihi! I bet you would. I'll let you adults enjoy your happy family chat about the inheritance."`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Terima kasih sudah mengerti, Battler-kun. ...Tapi kau beruntung, tahu."{n}"Hah? Memangnya kenapa?"{n}"Aku juga ingin pergi kalau saja aku bisa."{n}"...Ihihihi! Pasti begitu. Kubiarkan kalian para orang dewasa menikmati obrolan keluarga yang hangat soal warisan itu."`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -157,7 +157,7 @@
 	textoff
 	lsp s0_3,kakera_memory8_src,0,0
 		*kak_8e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`"Alright, Milady... Let's follow that wall and keep walking. ...On and on. And on."`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`"Baiklah, Nona... Mari kita menyusuri dinding itu dan terus berjalan. ...Terus dan terus. Tanpa henti."`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33
@@ -169,7 +169,7 @@
 	textoff
 	lsp s0_3,kakera_memory10_src,0,0
 		*kak_10e
-		d2 [ak][text_fade_t 0][text_speed_t 10]`My goddamn grandad wavered into vision.{n}{n}......Heh, is he trying to be some kind of knight, blocking the way between me and Beato...?!`[#][*][\]
+		d2 [ak][text_fade_t 0][text_speed_t 10]`Sosok kakek sialanku itu mulai tampak samar-samar.{n}{n}......Heh, apa dia bermaksud jadi semacam ksatria, menghadang jalan antara aku dan Beato...?!`[#][*][\]
 		wait_on_d 0
 		getcursorpos %x,%y
 		amsp 5,%x,%y-33

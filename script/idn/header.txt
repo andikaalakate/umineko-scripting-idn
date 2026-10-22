@@ -2,8 +2,8 @@ language english
 
 ; Game window caption 
 
-if %CHIRU_MODE == 0 caption "Umineko no Naku Koro ni ~Rondo dan Logika Sang Penyihir~ (" + $CHIRU_MODE + ")"
-if %CHIRU_MODE == 1 caption "Umineko no Naku Koro ni Chiru ~Kebenaran dan Ilusi dari Nocturne~ (" + $CHIRU_MODE + ")"
+if %CHIRU_MODE == 0 caption "Umineko no Naku Koro ni ~Rondo Sang Penyihir dan Penalaran~ (" + $CHIRU_MODE + ")"
+if %CHIRU_MODE == 1 caption "Umineko no Naku Koro ni Chiru ~Nocturne Kebenaran dan Ilusi~ (" + $CHIRU_MODE + ")"
 
 ;--Textboxes--
 
@@ -297,7 +297,7 @@ stralias verify_video,"Pastikan Anda telah mengekstrak folder 'video' dengan ben
 stralias verify_updates,"Pastikan Anda telah menginstal semua pembaruan file terbaru. Beberapa file tidak dapat diakses."
 stralias verify_engine,"Pastikan Anda menggunakan skrip game dan mesin terbaru. Mesin dan skrip saat ini tidak kompatibel."
 
-stralias verification_title,"Memverifikasi berkas game"
+stralias verification_title,"Memverifikasi file game"
 stralias verification_verifying,"Memverifikasi file...{n}Harap diperhatikan bahwa proses ini mungkin memakan waktu beberapa menit.{n}"
 stralias verification_legend,"Keterangan: "
 stralias verification_modified," File dimodifikasi"
