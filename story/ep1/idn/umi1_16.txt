@@ -28,11 +28,11 @@
 `......Pasti begitu menyakitkan, begitu menyedihkan. `
 `Kalau dipikir-pikir, ...Kanon-kun lah yang memberikan inhaler itu padanya. `
 `...Mungkin dia sedang mengingat hal itu. `
-`Aku sedang mengutak-atik ruang kerja Kakek, ...berpikir untuk meneliti arti dari lingkaran sihir di lembar kedua surat itu. `
+`Aku sedang mengutak-atik ruang kerja Kakek, ...berpikir untuk meneliti arti dari Magic Circle di lembar kedua surat itu. `
 `Meskipun kami terkunci di sini dalam posisi bertahan, sifat pemberontakku membuatku ingin menemukan sesuatu, kunci, atau cara untuk melawan. `
 `...Bagaimanapun juga, kami punya banyak waktu sebelum pagi tiba. `
 `Siapa yang bisa menyalahkanku soal bagaimana aku menggunakan waktu itu? `
-`Tak ada yang terlalu tertarik dengan lingkaran sihir itu. `
+`Tak ada yang terlalu tertarik dengan Magic Circle itu. `
 `...Maknanya tidak diketahui, dan begitu kami memahaminya, kami pasti akan menemukan pesan yang hanya akan menambah penderitaan yang tak perlu. `
 `...Aku juga berpikir begitu. `
 `...Namun, aku tak bisa begitu saja mengabaikannya, jadi aku menghabiskan waktu dengan pura-pura meneliti... `
@@ -48,7 +48,7 @@
 `Kita sebaiknya bergantian tidur." `
 `"Kalau begitu kau tidur duluan, Aniki. `
 `......Aku akan terus meneliti sampai aku mengantuk." `
-`"...Maksudmu...lingkaran sihir tadi?" `
+`"...Maksudmu...Magic Circle tadi?" `
 `"...Ya. `
 `Kita punya banyak waktu untuk dihabiskan. `
 `Kupikir akan menarik untuk tahu pesan macam apa yang {f:5:Beatrice}-sama sisipkan di dalamnya." `
@@ -140,7 +140,7 @@
 `"Lalu, bagaimana kalian menjelaskan surat itu? `
 `Tak ada yang bisa menaruhnya di sana selain empat orang yang berdiri di belakang kita. `
 `Aku memastikan itu dengan mataku sendiri. `
-`...Kalau keempat orang itu tak bersalah, bagaimana mungkin surat itu bisa diletakkan di ruangan tertutup dengan delapan orang di dalamnya?" `
+`...Kalau keempat orang itu tak bersalah, bagaimana mungkin surat itu bisa diletakkan di Locked Room dengan delapan orang di dalamnya?" `
 `"......Benar juga... `
 `...Kalau kau bilang begitu, keempat orang itu memang tampak mencurigakan. `
 `......Tapi, `
@@ -154,7 +154,7 @@
 `...Bukankah menaruh surat itu terbuka di atas meja sama saja dengan mengakui kalau salah satu dari mereka adalah pelaku?" `
 `"...Kau benar, itu memang aneh. `
 `...Kalau mereka mau melakukannya, mestinya mereka menyelipkannya di celah pintu, misalnya, agar terlihat seolah seseorang telah menyelipkannya dari luar! `
-`Tentu saja, mereka harusnya tau kalau mereka akan dicurigai jika tak membuatnya terlihat seperti pelaku berasal dari luar ruangan!" `
+`Tentu saja, mereka harusnya tahu kalau mereka akan dicurigai jika tak membuatnya terlihat seperti pelaku berasal dari luar ruangan!" `
 `"Ya, tepat sekali. `
 `...Kalau pelakunya salah satu dari mereka berempat, `
 `menaruh surat itu tepat di tengah meja adalah tindakan berisiko sekaligus tidak berarti." `
@@ -165,12 +165,12 @@
 `...Tidak ada gunanya membahas hal seperti itu sekarang." `
 `Natsuhi-san dengan cepat menebak apa yang ingin kukatakan. `
 `...Tidak, mungkin dia sudah memikirkannya jauh sebelum aku...dan hanya menahan diri untuk tidak mengucapkannya... `
-`"...Kalau pelakunya berada di luar ruangan, ...maka mereka akan benar-benar terjebak begitu kita mengunci diri di ruangan tertutup seperti ini. `
+`"...Kalau pelakunya berada di luar ruangan, ...maka mereka akan benar-benar terjebak begitu kita mengunci diri di Locked Room seperti ini. `
 `...Benar. `
 `Itu sama seperti teoriku tentang bagaimana Kakek menghilang dari ruangan ini, bukan?" `
 `"...Teori itu mengatakan kalau Kakek meninggalkan ruangan dengan kehendaknya sendiri. `
 `...Jika pelaku menggunakan suatu cara untuk memancingnya keluar, dan Kakek pergi atas kemauannya sendiri, maka..." `
-`Kalau dipikir-pikir, ...saat kami menemukan lingkaran sihir kalajengking di gagang pintu ruang kerja, Maria sendiri yang mengatakannya. `
+`Kalau dipikir-pikir, ...saat kami menemukan Magic Circle kalajengking di gagang pintu ruang kerja, Maria sendiri yang mengatakannya. `
 `...{f:5:Beatrice} tidak bisa menembus pintu ini. `
 `Tapi dia bisa membujuk seseorang agar keluar dengan kehendaknya sendiri. `
 `"...Yang berarti... `
@@ -191,14 +191,14 @@
 `".................." `
 `"Memang benar banyak hal kejam telah terjadi. `
 `...Tapi sebagai seorang ibu, kau berpikir kau harus melindungi putrimu apa pun yang terjadi. `
-`Karena kewajiban itu, kau mengusir mereka, meskipun kau tau kalau suatu saat nanti kau akan bertanggung jawab atas itu. `
+`Karena kewajiban itu, kau mengusir mereka, meskipun kau tahu kalau suatu saat nanti kau akan bertanggung jawab atas itu. `
 `......Bukan berarti aku menyalahkanmu. `
 `Tapi, hmm, `
 `......Aku cuma berpikir betapa beruntungnya Jessica punya ibu seperti dirimu." `
 `"...Benar juga. `
-`...Kau sudah menghadapi semua kejadian ini sejak pagi, dan kau terus memimpin kami tanpa kehilangan ketenangan. `
-`...Kalau kau juga sampai kebingungan, mungkin sekarang kami semua sudah jatuh ke tangan si pelaku." `
-`"...Jadi kupikir kami semua harus berterima kasih padamu." `
+`...Kau sudah menghadapi semua kejadian ini sejak pagi, dan kau terus memimpin kami tanpa kehilangan ketenangan." `
+`"...Kalau kau juga sampai kebingungan, mungkin sekarang kami semua sudah jatuh ke tangan si pelaku. `
+`...Jadi kupikir kami semua harus berterima kasih padamu." `
 `"............Terima kasih." `
 `"......... `
 `...Jadi maksud kalian berdua... `
@@ -232,13 +232,13 @@
 `...Aku bertanya-tanya apakah kami masih pantas menyambut hari esok dalam keadaan seperti ini... `
 `.........I-Itu dia. `
 `"...Kutemukan. `
-`...Lingkaran sihir yang ini." `
-`Di dalam buku yang sedang kubuka-buka, kutemukan lingkaran sihir yang sama dengan yang tergambar di lembar kedua surat itu. `
+`...Magic Circle yang ini." `
+`Di dalam buku yang sedang kubuka-buka, kutemukan Magic Circle yang sama dengan yang tergambar di lembar kedua surat itu. `
 `George-aniki ikut mengintipnya. `
-`Nama lingkaran sihir itu adalah... lingkaran sihir ketiga Mars. `
+`Nama Magic Circle itu adalah... Magic Circle ketiga Mars. `
 `Tulisan Ibrani di atasnya berasal dari Mazmur 77 ayat 13 dalam Perjanjian Lama. `
 `"Allah manakah yang begitu besar seperti Allah kami?" `
-`Makna dari lingkaran sihir itu adalah... `
+`Makna dari Magic Circle itu adalah... `
 `..."perpecahan". `
 `...Mengguncang keharmonisan internal dan membuat musuh menghancurkan dirinya sendiri. `
 `"......Tunggu sebentar... `
@@ -338,7 +338,7 @@
 `Benar, kalau teleponnya berfungsi, seharusnya kami bisa menghubungi polisi. `
 `...Tapi dari reaksinya, sambungan telepon luar masih tidak tersambung. `
 `"...A-Ayo pergi! `
-`Meskipun kita tau ini mungkin jebakan, kita harus pergi!" `
+`Meskipun kita tahu ini mungkin jebakan, kita harus pergi!" `
 `"Ya, pasti!! `
 `Jessica, Bibi Natsuhi, tetap di sini!" `
 `Saat Aniki dan aku berusaha berlari keluar, Bibi Natsuhi menghentikan kami. `
@@ -358,11 +358,11 @@
 `Meskipun batang logam tempat menaruh lilinnya pendek, bentuknya hampir seperti tombak bercabang tiga. `
 `Lalu, kami berempat meninggalkan ruang kerja. `
 `Kami meninggalkan ruang kerja, tempat yang seharusnya paling aman di dalam rumah besar itu. `
-`Dengan melakukan ini, kami telah terpancing keluar, meski sebelumnya sudah membarikade diri dalam ruangan tertutup yang aman. `
+`Dengan melakukan ini, kami telah terpancing keluar, meski sebelumnya sudah membarikade diri dalam Locked Room yang aman. `
 `...Mungkin, kami... `
 `...sedang melakukan hal yang persis sama seperti yang dilakukan Kakek ketika dia menghilang dari ruangan itu... `
 `"Maria!! `
-`Kau dimana?! `
+`Kau di mana?! `
 `Jawab aku!!" `
 `Aku mendengarkan dengan saksama, tapi tak terdengar apa pun... `
 `Rumah besar itu luas, dan karena topan yang lewat sedang mengamuk untuk terakhir kalinya, suara hujan terdengar lebih bising dari sebelumnya. `
@@ -374,7 +374,7 @@
 `"Ya!!" `
 `Dengan Bibi Natsuhi di tengah, senapannya terangkat dan jarinya berada di pelatuk, `
 `kami bergerak dalam satu kelompok, saling menutup punggung, memeriksa sekeliling ke segala arah... `
-`Rasanya benar-benar seperti sihir dari lingkaran sihir yang bermakna perpecahan itu telah bekerja. `
+`Rasanya benar-benar seperti sihir dari Magic Circle yang bermakna perpecahan itu telah bekerja. `
 `...Kami telah terpisah, dan bahkan kini, telah terseret keluar ke wilayah berbahaya. `
 `...Dengan kata lain, saat ini pun, kami melakukan persis seperti yang diinginkan si pelaku. `
 `...Ini adalah dunia lain di mana tak ada yang aneh bila sesuatu tiba-tiba terjadi... `
@@ -568,17 +568,17 @@
 `Kihihihihihihihihi, Kumasawa-san terus berkata "tidak mungkin, tidak mungkin". `
 `Tapi {f:5:Beatrice} memilih. `
 `...Dan saat dia melakukannya, {f:5:Beatrice} bilang aku akan baik-baik saja. `
-`......Apa kau tau kenapa?" `
-`"Itu karena jimat kalajengking dengan lingkaran sihir kelima Mars, yang Battler gunakan untuk berdoa demi keselamatanku, jimat yang dia isi dengan perasaannya. `
+`......Apa kau tahu kenapa?" `
+`"Itu karena jimat kalajengking dengan Magic Circle kelima Mars, yang Battler gunakan untuk berdoa demi keselamatanku, jimat yang dia isi dengan perasaannya. `
 `Karena kekuatan itu, {f:5:Beatrice} tidak bisa berbuat apa-apa padaku, hanya aku." `
 `"Jadi dia memutuskan untuk menggunakan tiga orang lainnya sebagai korban. `
 `Setelah itu, {f:5:Beatrice} bicara." `
 `{e:070:'Nah, menghadaplah ke dinding dan nyanyikan lagu untukku. `
-`...Kau akan menyanyikan banyak sekali lagu, jadi apa pun yang terjadi, apa pun yang kau dengar, kau tidak akan mendengar, tidak akan mendengar, tidak akan tau. `
+`...Kau akan menyanyikan banyak sekali lagu, jadi apa pun yang terjadi, apa pun yang kau dengar, kau tidak akan mendengar, tidak akan mendengar, tidak akan tahu. `
 `Nah, nyanyikan banyak lagu bahagia untukku.'} `
 `"Jadi aku bernyanyi sepanjang waktu. `
 `Berkali-kali. `
-`Jadi aku tidak mendengar apa pun, tidak tau apa pun. `
+`Jadi aku tidak mendengar apa pun, tidak tahu apa pun. `
 `...Dan kemudian kalian semua datang. `
 `Uu-." `
 `"Kau mau kami percaya itu?! `
@@ -697,12 +697,12 @@
 `"...Maria-chan, Bibi Natsuhi meninggalkan ruangan setelah membaca surat, kan?! `
 `Tidak ada surat di sini! `
 `Sial, apa yang dibaca Bibi Natsuhi, dan kenapa dia terpancing ke sini?!" `
-`"Aku tidak tau, aku tidak tau, siapa yang peduli soal itu...?!! `
+`"Aku tidak tahu, aku tidak tahu, siapa yang peduli soal itu...?!! `
 `Apa-apaan ini, kenapa dia bunuh diri?! `
 `Kenapa...dia meninggalkanku sendirian?! `
 `Aaaaaaaaaahhhhhhh...!!" `
 `Jessica memeluk jasad ibunya, menangis sejadi-jadinya... `
-`Tubuhku diliputi amarah yang tak tau harus kulampiaskan kemana, dan aku merebut senapan dari tangan Bibi Natsuhi. `
+`Tubuhku diliputi amarah yang tak tahu harus kulampiaskan ke mana, dan aku merebut senapan dari tangan Bibi Natsuhi. `
 `Aku berputar, mengarahkan laras senapan ke segala arah dalam kegelapan, seolah sedang mengayunkan cahaya mercusuar, mencari pelaku. `
 `George-aniki, bahkan dalam situasi ini, masih mencoba berpikir tenang, tapi mungkin itu usaha yang sia-sia. `
 `......Dan hanya Maria yang sama sekali tidak peduli. `
@@ -712,7 +712,7 @@
 `Pintu menuju Tanah Emas akhirnya akan... `
 `terbuka. `
 `"...Pada senja kesembilan, sang penyihir akan bangkit kembali, dan tak ada yang tersisa hidup, `
-`...dan pada senja kesepuluh, di akhir perjalanan, engkau akan memperoleh kekuatan harta Tanah Emas, sekali dan untuk terakhir kalinya. `
+` ......Dan pada senja kesepuluh, perjalanan berakhir, dan engkau kan mencapai Kampung Halaman Emas."`
 `...Dengan ini, semuanya berakhir, {f:5:Beatrice}. `
 `Selamat, ...selamat. `
 `...Jadi tuntun aku. Bawalah aku menuju Tanah Emas yang kau janjikan... `
@@ -777,7 +777,7 @@
 `"*terkekeh*terkekeh*terkekeh*, *terkekeh*terkekeh*, `
 `ah ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha!!"" `
 `Saat sang penyihir...tidak, para penyihir tertawa, ...bahkan jam besar di aula pun ikut tertawa bersama mereka... `
-`Mungkin itu memberitahu kami kalau waktunya sudah mencapai 24:00. `
+`Mungkin itu memberi tahu kami kalau waktunya sudah mencapai 24:00. `
 `Itu sekaligus nada yang menandakan kalau hari ini telah mencapai akhirnya, dan nada kalau semuanya telah kembali menjadi ketiadaan. `
 `{i:Aturan bahwa penyihir akan menang saat waktu habis sudah diungkapkan}. `
 `"......Battler, `
@@ -785,7 +785,7 @@
 `......Perjalanan telah berakhir, dan penyihir telah...bangkit, lihat?" `
 `Dan {i:tak ada yang tersisa hidup}. `
 `{e:070:Sang penyihir akan memuji yang bijak, dan menganugerahkan empat harta. `
-`{n}{n}Satu, seluruh emas Tanah Emas. `
+`{n}{n}Satu adalah seluruh emas milik Tanah Emas.`
 `{n}Satu, kebangkitan semua jiwa yang telah mati. `
 `{n}Satu, kebangkitan cinta yang telah hilang. `
 `{n}Satu, untuk menidurkan sang penyihir selamanya. `

@@ -152,15 +152,15 @@
 `Semua orang sudah mendorong batas mental dan fisik mereka, termasuk saya sendiri. `
 `Menurut saya itu keputusan bijak untuk mempertimbangkan itu saat kita bergerak..." `
 `"Benar. `
-`......Ada kemungkinan kalau musuh punya sesuatu setara master key." `
-`"...Apakah Shannon, Kanon-kun dan Gohda-san memegang master key?" `
+`......Ada kemungkinan kalau musuh punya sesuatu setara Master Key." `
+`"...Apakah Shannon, Kanon-kun dan Gohda-san memegang Master Key?" `
 `"......Ya. `
 `Mereka masing-masing seharusnya membawanya saat bekerja." `
 `"...Kita tidak ingin mengganggu tempat kejadian, jadi kita tidak menyelidikinya dengan begitu cermat. Kita tidak bisa mengesampingkan kemungkinan kalau seseorang mencuri kunci dari mereka." `
-`"......Pada awalnya, kita tau pelaku mungkin pernah mengunjungi kamar pelayan pada suatu saat untuk membuka penutup gudang kebun. `
-`Ada kemungkinan mereka memperoleh kunci utama dari sana sebelumnya." `
+`"......Pada awalnya, kita tahu pelaku mungkin pernah mengunjungi kamar pelayan pada suatu saat untuk membuka penutup gudang kebun. `
+`Ada kemungkinan mereka memperoleh Master Key dari sana sebelumnya." `
 `Ada banyak pelayan yang melayani keluarga Ushiromiya. `
-`Karena itu, ada beberapa kunci utama. `
+`Karena itu, ada beberapa Master Key. `
 `Selain itu, setiap kali seorang pegawai mulai atau selesai bekerja, kunci-kunci dipindahkan antar pelayan, `
 `dan harus kita akui kalau hal ini kemungkinan pernah menjadi agak ceroboh pada beberapa waktu di masa lalu. `
 `"Bahkan jika mereka meminjam seikat kunci dari saku salah satu pelayan yang dibunuh, `
@@ -171,7 +171,7 @@
 `...Baiklah, siapa peduli soal mengunci?! Kalau kau akan datang, ayo datang, sialan! `
 `Aku akan mengalahkanmu dengan permainanmu sendiri!!" `
 `"...Musuh tidak akan mendekati kita dari depan. `
-`Aku tidak tau mengenai enam pertama, tapi jika kita melihat apa yang terjadi pada orang tuaku dan Kanon-kun, `
+`Aku tidak tahu mengenai enam pertama, tapi jika kita melihat apa yang terjadi pada orang tuaku dan Kanon-kun, `
 `...dan bahkan Kakek, musuh hanya menyerang orang-orang yang terisolasi. `
 `Mereka tidak punya kekuatan untuk menyerang kita semua secara terbuka dalam ruangan yang aman." `
 `"Benar. `
@@ -179,13 +179,13 @@
 `...Dan mungkin senapan Bibi Natsuhi bisa berfungsi sebagai penangkal untuk menghentikan mereka menyerang." `
 `"......Aku berharap begitu, tapi..." `
 `"..............." `
-`"Maria, aku tau kamu ingin mengatakan sesuatu, tapi simpan saja dan tetap diam untuk sementara." `
+`"Maria, aku tahu kamu ingin mengatakan sesuatu, tapi simpan saja dan tetap diam untuk sementara." `
 `"...Uu-." `
 `Maria mungkin ingin mengatakan sesuatu tentang bagaimana penyihir tidak takut pada hal-hal seperti senapan. `
 `Tapi jika dia mengatakannya dengan keras, suasana di sini akan mulai jadi tegang. `
 `Aku menyadarinya dan memutuskan untuk menghentikannya... `
 `"......Jika boleh, `
-`Saya tau satu tempat yang tidak bisa dimasuki, bahkan dengan gantungan kunci pelayan." `
+`Saya tahu satu tempat yang tidak bisa dimasuki, bahkan dengan gantungan kunci pelayan." `
 `"Di mana itu?" `
 `"...Itu adalah `
 `Ruang kerja Tuan Besar." `
@@ -197,7 +197,7 @@
 `Yang lain dipegang oleh Tuan Besar sendiri, tapi barusan, saya menemukan ini di mayat di ruang boiler..." `
 `Genji-san mengambil saputangan dari saku dan membukanya, memperlihatkan kepada kami kunci ruang kerja yang terbakar dan kotor. `
 `Lalu, dia menunjukkannya bersama dengan kuncinya sendiri, yang pernah dipinjamkannya ke Natsuhi. `
-`"...Biasanya, harusnya menyerahkan master keys itu kepada polisi, `
+`"...Biasanya, harusnya menyerahkan kunci Tuan Besar itu kepada polisi, `
 `...tetapi karena perintah Tuan Besar untuk menjaga keamanan ruang kerja, saya pinjam dulu kunci itu." `
 `"......Begitu ya... `
 `Itu berarti ruang kerja Kinzo-san adalah satu-satunya tempat di mana kita bisa aman..." `
@@ -219,7 +219,7 @@
 `Jika papan catur diputar, jelas pelaku bertindak sedemikian rupa agar kita mengira mereka penyihir. `
 `...Jika dia benar-benar penyihir, yang perlu dia lakukan hanyalah muncul di depan kita dan memukau kita dengan atraksi sihir penuh warna. `
 `...Karena dia menghindari melakukan itu, semuanya pasti perbuatan penyihir palsu yang ingin kita kira nyata. `
-`...Oleh karena itu, {i:pelaku yang menggunakan teknik selain sihir untuk membuka ruangan tertutup tidak bisa membuka pintu di depan kita}. `
+`...Oleh karena itu, {i:pelaku yang menggunakan teknik selain sihir untuk membuka Locked Room tidak bisa membuka pintu di depan kita}. `
 `"...Apakah ruang Kakek cukup besar untuk menampung delapan orang?" `
 `"......Ya. `
 `Ada tempat tidur, sofa, dan selimut, jadi meski tidak mewah, itu lebih dari cukup untuk menginap semalam. `
@@ -247,17 +247,17 @@
 `Kita seharusnya tidak mengambil risiko yang tidak perlu sebelum polisi datang." `
 `"Terima kasih, Dokter Nanjo. `
 `......Kupikir kita harus pindah ke ruang kerja Ayah. `
-`...Memang, kita tidak punya bukti kalau disana aman, karena Ayah diculik dari sana. `
+`...Memang, kita tidak punya bukti kalau di sana aman, karena Ayah diculik dari sana. `
 `...Namun, aku tidak bisa menepis kemungkinan kalau... `
 `seperti yang ditalar Battler-kun, Kakek meninggalkan ruang kerja atas kemauannya sendiri dan diserang di luar." `
 `...Beberapa waktu lalu, aku mengajukan teori aneh itu sebagai langkah sementara. `
 `Tapi seperti yang Bibi Eva bilang, meski trik itu mungkin, `
 `aku tidak bisa menjelaskan motif apa yang membuat Kakek menyelinap keluar dari ruang kerjanya dengan cara yang merepotkan itu. `
 `Selain itu, Kakek bahkan tidak bisa memakai trik itu kecuali dia `
-`"tau kalau struk terselip di pintu". `
+`"tahu kalau struk terselip di pintu". `
 `Bibi Eva tak menunjukkan bagian terakhir itu, `
 `...tetapi jelas betapa tidak masuk akalnya teori itu. `
-`Jadi, apakah itu berarti pintu tersegel membentuk ruangan tertutup, seperti yang dikatakan Bibi Eva? `
+`Jadi, apakah itu berarti pintu tersegel membentuk Locked Room, seperti yang dikatakan Bibi Eva? `
 `Apakah fakta tak terbantahkan kalau Bibi Natsuhi adalah pelakunya...? `
 `......Jika Bibi Eva ada di sini sekarang, dia mungkin akan mengatakan itu secara terbuka dan menyingkirkan teori anehku. `
 `...Tapi bagaimanapun. `
@@ -272,29 +272,29 @@
 `Ketika kemungkinan pelaku adalah salah satu dari 18 orang, aku ingin percaya pada {f:5:Beatrice}, `
 `dan begitu aku mulai percaya pada {f:5:Beatrice}, aku mulai ingin menemukan pelaku di antara 18 orang. `
 `...Jika itu terus berputar selamanya, pada akhirnya, pikiranku tidak akan melangkah satu langkah pun dari tempat semula... `
-`...Sudah berapa lama Kyrie-san mengajarkanku tentang pemikiran papan catur...? `
+`...Sudah berapa lama Kyrie-san mengajarkanku tentang Chessboard Thinking...? `
 `Konsep memeriksa situasi dengan memutarnya dan berpikir dari sisi musuh... `
 `Kupikir dulu aku tertarik sekali padanya, hingga menggunakannya untuk membimbing semua pemikiranku. `
 `...Omong-omong, Kyrie-san dulu rekan kerja Ayah. `
 `...Aku tak pernah membayangkan kalau suatu hari dia akan menjadi bagian dari keluarga kami... `
 `...Bukankah Kyrie-san pernah... `
 `mengatakan sesuatu padaku suatu kali? `
-`Kurasa dia pernah bilang kalau, meskipun pemikiran papan catur adalah satu cara melihat sesuatu, itu bukan segalanya, `
+`Kurasa dia pernah bilang kalau, meskipun Chessboard Thinking adalah satu cara melihat sesuatu, itu bukan segalanya, `
 `dan tidak baik jika terlalu bergantung padanya... `
-`"Pemikiran papan catur... `
+`"Chessboard Thinking... `
 `adalah penafsiranku sendiri terhadap sesuatu yang disebut teori permainan, yang kubaca dalam sebuah buku lama. `
 `Itu subjek yang sangat menarik, jadi kau harus mempelajarinya sendiri ketika masuk kuliah, Battler-kun." `
 `"Aku benar-benar ingin mencobanya! `
-`Jika aku bisa mempelajari dan menyempurnakan pemikiran papan caturnya, akan menyenangkan bisa membaca langkah lawan, kan?" `
+`Jika aku bisa mempelajari dan menyempurnakan Chessboard Thinking-nya, akan menyenangkan bisa membaca langkah lawan, kan?" `
 `"Tapi kau tak bisa mempercayainya secara membabi buta. `
 `Teori permainan itu sangat dalam dan rumit. `
-`Pemikiran papan catur hanyalah penafsiranku yang menyinggung permukaan teori permainan. `
+`Chessboard Thinking hanyalah penafsiranku yang menyinggung permukaan teori permainan. `
 `...Untuk benar-benar membaca langkah lawan seperti yang kau bayangkan, kau perlu mempelajari lawanmu. `
-`Selain itu, meski teori papan catur praktis dan berguna, ia tak sempurna. `
+`Selain itu, meski Chessboard Theory praktis dan berguna, ia tak sempurna. `
 `Ia punya banyak kelemahan meski nyaman." `
 `"...Kelemahan?" `
 `"Ya. `
-`...Pemikiran papan catur berdasar pada teori permainan. `
+`...Chessboard Thinking berdasar pada teori permainan. `
 `Jika kau menyelidiki teori permainan secara menyeluruh, semuanya berujung pada matematika. `
 `Tahukah kau apa kelemahan matematika? `
 `......Itu adalah gangguan." `
@@ -318,7 +318,7 @@
 `Bahkan jika hal yang sama terjadi lebih dari sekali, tidak ada jaminan kalau manusia akan selalu bertindak dengan cara yang bisa diprediksi. `
 `...Saat kita mencoba memakai teori berbasis matematika untuk memprediksi tindakan seseorang, `
 `kita harus sadar kalau teori kita punya kelemahan dan batasan bawaan. `
-`...Singkatnya, berpikir dengan papan catur sangat lemah terhadap gangguan, sifat berubah-ubah, serta kesalahan atau pengetauan yang keliru." `
+`...Singkatnya, Chessboard Thinking sangat lemah terhadap gangguan, sifat berubah-ubah, serta kesalahan atau pengetauan yang keliru." `
 `...Benar. `
 `...Itu memang yang dikatakan Kyrie-san... `
 `Catur selalu menjadi permainan di mana kedua pihak bermain dengan aturan yang sama dan berjuang dengan syarat kemenangan yang sama. `
@@ -330,14 +330,14 @@
 `sesuatu yang hanya diketaui musuh dan bisa mereka gunakan? `
 `Bahkan, bagaimana kalau lawanmu sebenarnya punya tujuan lain selain kemenangan? `
 `Berpikirlah dari sudut pandang musuhmu. `
-`Itulah dasar dari berpikir dengan papan catur. `
+`Itulah dasar dari Chessboard Thinking. `
 `...Yang berarti, jika kau salah membaca lawan, `
 `...jawaban yang kau tarik dari proses ini akan jadi omong kosong, tak berguna... `
-`Sejauh ini, aku sudah memakai teori papan catur untuk menebak beberapa hal samar tentang pelaku di balik kasus ini, atau begitulah kupikir. `
-`Tapi, aku sama sekali tidak tau apa-apa tentang pelaku. `
+`Sejauh ini, aku sudah memakai Chessboard Thinking untuk menebak beberapa hal samar tentang pelaku di balik kasus ini, atau begitulah kupikir. `
+`Tapi, aku sama sekali tidak tahu apa-apa tentang pelaku. `
 `...Apa aku hanya tersesat dalam labirin pikiran? `
 `......Kalau saja Kyrie-san ada di sini saat seperti ini, `
-`...dia pasti bisa menyadari sesuatu dengan kemampuan berpikirnya yang jauh lebih tajam... `
+`...dia barangkali bisa menyadari sesuatu dengan kemampuan berpikirnya yang jauh lebih tajam... `
 `...Sampai detik terakhir, Jessica menolak pindah ke ruang kerja Kakek. `
 `Tapi pada akhirnya, Bibi Natsuhi bersikeras, dan kami memutuskan pindah ke sana. `
 `Sekarang semua orang benar-benar diliputi kecemasan. `
@@ -357,7 +357,7 @@
 `Begitu kami menyeret diri ke lantai tiga, tepat seperti yang sudah diperingatkan Bibi Natsuhi sebelumnya, `
 `...ada campuran bau kimia dan aroma manis menyengat, sebuah bau busuk yang seakan-akan memakan kepala kami. `
 `"...Aku mengerti, bau seperti ini memang bisa bikin sakit kepala kalau kau terkurung semalaman. `
-`...Aku tau ini agak terlambat, tapi aku setuju dengan Jessica. Aku menolak masuk ke ruang kerja Kakek." `
+`...Aku tahu ini agak terlambat, tapi aku setuju dengan Jessica. Aku menolak masuk ke ruang kerja Kakek." `
 `Rasanya seolah bau itu keluar dari pintu besar yang megah ini. `
 `...Itu adalah pintu ke ruang kerja terlarang, yang seharusnya melindungi dari siapa pun yang hendak masuk... `
 `Saat Genji-san membuka kuncinya, Maria menatap pintu dan gagangnya dengan penuh minat. `
@@ -370,11 +370,11 @@
 `Apa maksudmu?" `
 `Maria menunjuk ke gagang pintu. `
 `...Sebuah lambang kalajengking... `
-`tidak, desain seperti lingkaran sihir yang diatur mengelilingi kalajengking, terukir di sana. `
+`tidak, desain seperti Magic Circle yang diatur mengelilingi kalajengking, terukir di sana. `
 `...Desain itu... Benar. `
 `Bukankah itu mirip dengan jimat gantungan kunci kalajengking yang diberikan Maria pada Jessica dan aku kemarin...? `
-`"......Lingkaran sihir kelima Mars adalah perlindungan kuat terhadap sihir. `
-`Selain itu, lingkaran sihir ini dibuat dengan sangat teliti, penuh kekuatan. `
+`"......Magic Circle kelima Mars adalah perlindungan kuat terhadap sihir. `
+`Selain itu, Magic Circle ini dibuat dengan sangat teliti, penuh kekuatan. `
 `......Lingkaran seperti ini bisa sangat merepotkan bagi makhluk sihir seperti {f:5:Beatrice}." `
 `"Menyenangkan juga mendengarnya. `
 `Kau bilang kita bisa lolos bahkan dari cengkeraman {f:5:Beatrice} di ruangan ini? `
@@ -387,7 +387,7 @@
 `"Ah, aku pernah baca di manga. `
 `Ada banyak adegan di mana vampir takut pada salib, jadi tidak bisa mendekat, `
 `tapi para pelayan gaib mereka baik-baik saja, jadi mereka yang disuruh menyerang." `
-`"Jimat gantungan kunci kalajengking yang kuberikan padamu kemarin juga punya lingkaran sihir kelima Mars. `
+`"Jimat gantungan kunci kalajengking yang kuberikan padamu kemarin juga punya Magic Circle kelima Mars. `
 `Kekuatan di dalamnya memang lemah, tapi seharusnya cukup melindungimu sampai kita meninggalkan pulau. `
 `.........Meskipun sepertinya kau sudah kehilangannya, kan? `
 `Kihihihihihihihihihihihi..." `
@@ -433,10 +433,10 @@
 `Saat pintu ditutup, terdengar otomatis bunyi *clunk*. `
 `...Aku mengerti, ini kunci otomatis yang aktif setiap kali pintu ditutup... `
 `Dan hanya ada dua kunci yang bisa membuka pintu ini dari luar, keduanya ada di ruangan ini. `
-`...Dengan kata lain, ini sudah menjadi "ruang tertutup". `
+`...Dengan kata lain, ini sudah menjadi "Locked Room". `
 `......Pintu gulung, struk, rantai. `
 `...Dan sekarang, kunci otomatis. `
-`...Pintu keempat ini punya kunci paling megah sejauh ini, dan ini jelas ruang tertutup. `
+`...Pintu keempat ini punya kunci paling megah sejauh ini, dan ini jelas Locked Room. `
 `Untuk benar-benar memastikan ruangan ini aman, kami memeriksa semua kemungkinan jalan masuk atau keluar. `
 `Jendelanya terkunci rapat. `
 `Itu seharusnya sudah cukup, tapi untuk berjaga-jaga, kami mengetuk seluruh dinding. `
@@ -459,7 +459,7 @@
 `...sepertinya... `
 `...kita tidak bisa menyelesaikan pertandingan ini pada akhirnya..." `
 `"......Dokter Nanjo..." `
-`"...Saya sudah lama menjadi teman Kinzo-san, ...tapi saya tidak pernah tau lebih dari separuh dirinya. `
+`"...Saya sudah lama menjadi teman Kinzo-san, ...tapi saya tidak pernah tahu lebih dari separuh dirinya. `
 `...Saya percaya ada dua Kinzo, satu yang bijak...dan satu yang terjebak dalam kegilaan... `
 `......Saya tidak pernah benar-benar memahami dirinya..." `
 `"...Terutama kalau menyangkut {f:5:Beatrice}-sama, rasanya kepribadiannya berubah..." `
@@ -497,30 +497,30 @@
 `"......Sepertinya {f:5:Beatrice} menyatakan dirinya sebagai pemenang. `
 `......Sial..." `
 `"..............." `
-`"Aku yakin kau berharap ada lingkaran sihir aneh lagi yang muncul." `
-`"......Itu bukan lingkaran sihir, `
+`"Aku yakin kau berharap ada Magic Circle aneh lagi yang muncul." `
+`"......Itu bukan Magic Circle, `
 `...tapi harapanku tidak dikhianati. `
 `...Kihihi." `
 `"Apa artinya...? `
 `Aku penasaran apakah dia ingin menonjolkan keberadaannya sendiri..." `
 `"Sepertinya masuk akal. `
-`.........Dengan surat ini, sekarang kita tau kalau penulis surat tadi malam adalah pelakunya. `
+`.........Dengan surat ini, sekarang kita tahu kalau penulis surat tadi malam adalah pelakunya. `
 `...Kupikir amplop yang identik lebih penting daripada apa yang tertulis di sini." `
 `"......Tidak diragukan lagi, ini adalah jenis amplop dan lilin segel yang digunakan Tuan Besar." `
 `"...Ooooohh... `
-`Saya tidak tau apa yang sedang terjadi lagi... `
+`Saya tidak tahu apa yang sedang terjadi lagi... `
 `Ini pertama kalinya saya melihat hal seperti ini sejak saya mulai bekerja untuk keluarga Ushiromiya..." `
 `"Berdasarkan surat tadi malam, ...{f:5:Beatrice} mengaku sebagai orang kepercayaan tertua Kakek. `
 `...Kakek juga sering mengatakan hal yang sama di masa lalu, kan?" `
 `Aku berbicara pada Genji-san dan Kumasawa-san, yang mengangguk bersama. `
-`"...Berarti kalian berdua tau lebih banyak tentang dirinya daripada siapa pun selain Kakek. `
+`"...Berarti kalian berdua tahu lebih banyak tentang dirinya daripada siapa pun selain Kakek. `
 `......Bisakah kalian menceritakannya pada kami?" `
 `"......Selama ini, aku sengaja menghindari topik ini. `
 `Tapi sekarang sudah sampai sejauh ini, aku tak bisa lagi melakukannya. `
-`...Genji, ceritakan semua yang kau tau." `
+`...Genji, ceritakan semua yang kau tahu." `
 `"..............." `
 `Genji-san tidak menjawab. `
-`...Apakah dia tetap diam meski tau sesuatu, ataukah dia memang tidak tau sama sekali? `
+`...Apakah dia tetap diam meski tahu sesuatu, ataukah dia memang tidak tahu sama sekali? `
 `...Tetap saja, aku punya dugaan kuat. `
 `...Kisah hantu penyihir {f:5:Beatrice} sudah lama didewakan di kalangan para pelayan. `
 `...Dia mungkin sangat dekat dengan Kakek dan hobi okultismenya. `
@@ -577,7 +577,7 @@
 `...Tadi, ruangan ini terasa menyeramkan, `
 `...tapi dalam sekejap, berubah menjadi sesuatu yang bisa kami pahami sepenuhnya. `
 `Buku-buku menyeramkan, `
-`lingkaran sihir, `
+`Magic Circle, `
 `obat-obatan, `
 `...semuanya. `
 `...Semua itu ada hanya karena dia ingin menghidupkan kembali wajah seorang wanita yang telah meninggalkan dunia ini lebih dari 30 taun lalu... `
@@ -591,7 +591,7 @@
 `...dia dipaksa menikah dengan seorang wanita yang akan menguntungkan keluarga Ushiromiya?" `
 `"...Benar. `
 `...Kinzo-san diangkat sebagai Kepala yang akan menghidupkan kembali keluarga, dan harus menanggung seluruh beban tanggung jawab itu. `
-`......Saya tidak tau detail kapan atau di mana Kinzo-san pertama kali bertemu dengannya." `
+`......Saya tidak tahu detail kapan atau di mana Kinzo-san pertama kali bertemu dengannya." `
 `"......Kurasa akan kasar kalau mengatakannya lebih jauh." `
 `Itulah saat Kakek benar-benar jatuh cinta untuk pertama kalinya... `
 `Sedalam apa kasih sayangnya pada wanita itu? `
@@ -601,7 +601,7 @@
 `...Bisa kau rasakan betapa dalamnya cinta Kakek pada {f:5:Beatrice}... `
 `"......... `
 `...Aku...salah menilaimu, Genji-san." `
-`"......Apa...maksud anda?" `
+`"......Apa...maksud Anda?" `
 `"...A-Aku selalu mengira...mungkin kalian para pelayan percaya buta pada penyihir karena terpengaruh oleh hobi sihir hitam menyeramkan Kakek. `
 `...Tapi ternyata bukan begitu, kan...?" `
 `Dengan berpura-pura seakan-akan jiwa {f:5:Beatrice} setidaknya telah dipulihkan... `
@@ -672,7 +672,7 @@
 `"...Kalau memang ada, sebagai kenang-kenangan dari orang yang paling dicintainya, dia pasti sudah mencurahkan semua kasih sayangnya pada mereka. `
 `...Karena pada akhirnya dia justru tenggelam dalam sihir hitam, mungkin kita harus berasumsi tidak ada anak seperti itu." `
 `"......Kalau dipikir-pikir, itu mengingatkanku pada sebuah rumor yang pernah kudengar. `
-`...Kau tau, kan? `
+`...Kau tahu, kan? `
 `Cerita tentang bagaimana Kakek sangat mendukung sebuah panti asuhan bernama Fukuin House?" `
 `"...Cukup. `
 `Itu tidak lebih dari fitnah yang akan menodai Ayah." `
@@ -700,7 +700,7 @@
 `...Tapi, aku baru saja melihat atau mendengar kata itu. `
 `......Ada bagian dari ingatanku yang sedang menarikku. `
 `...Hei, {f:5:Beatrice}. `
-`Apa yang kau tau...? `
+`Apa yang kau tahu...? `
 `Aku sudah berdiri di depan potret {f:5:Beatrice}. `
 `Itu tidak sebesar yang di aula masuk, `
 `tapi potret itu, yang pasti dilukis oleh seorang pelukis terkenal, tetap saja terasa menakutkan meski ukurannya lebih kecil. `
@@ -724,7 +724,7 @@
 `"Pada senja pertama, persembahkan enam orang yang dipilih oleh kunci sebagai korban." `
 `"Ah, ...aaahh, tidak diragukan lagi. `
 `Enam orang mati di awal! `
-`Dan bahkan di pintu gulung tempat lingkaran sihir digambar...tidak, tempat huruf Ibrani ditulis, itu juga menyebutkan persembahan tumbal...!!" `
+`Dan bahkan di pintu gulung tempat Magic Circle digambar...tidak, tempat huruf Ibrani ditulis, itu juga menyebutkan persembahan tumbal...!!" `
 `"...Uu-. `
 `...Aku sudah bilang begitu dari awal." `
 `Benar, Maria sudah mengatakan itu sejak awal! `
@@ -820,7 +820,7 @@
 `Bukankah ini berarti upacara itu juga akan membunuhnya, apa pun yang terjadi...?!" `
 `"......Tidak masalah kalau tidak ada seorang pun yang tersisa hidup. `
 `...Pada senja kesepuluh, akhirnya kita sampai di Tanah Emas." `
-`"Pada senja kesepuluh, di akhir perjalanan, engkau akan memperoleh kekuatan harta Tanah Emas, sekali dan untuk terakhir kalinya." `
+`"Pada senja kesepuluh, perjalanan berakhir, dan engkau kan mencapai Kampung Halaman Emas."`
 `"Penyihir akan memuji yang bijak dan menganugerahkan empat harta." `
 `"...Kakek tidak takut mati. `
 `......Lihatlah harta kedua dan ketiga dari keempat harta itu." `
@@ -839,20 +839,20 @@
 `".................." `
 `"...Genji, `
 `...mungkinkah hal seperti itu...?!" `
-`"......Saya tidak tau. `
+`"......Saya tidak tahu. `
 `...Tuan Besar adalah seorang pria yang terkadang punya kebijaksanaan untuk melihat seribu taun ke depan. `
 `Namun, ada kalanya itu terlihat tidak lebih dari kegilaan bagi orang biasa seperti saya..." `
 `"Oke, haruskah kita anggap itu "ya"?! `
 `Bagaimana menurutmu, Kumasawa-san?!" `
-`"S-Saya tidak tau apa-apa...! `
-`Benar, saya tidak tau... `
-`Anda pikir saya akan ada di pulau ini hari ini kalau saya tau? `
+`"S-Saya tidak tahu apa-apa...! `
+`Benar, saya tidak tahu... `
+`Anda pikir saya akan ada di pulau ini hari ini kalau saya tahu? `
 `Saya pasti akan pura-pura sakit atau melakukan apa pun untuk bolos, benar begitu!!" `
-`"Bagaimana dengan pendapatmu, Dokter Nanjo? Kau sudah menjadi teman Kakek selama bertaun-taun..." `
+`"Bagaimana dengan pendapatmu, Dokter Nanjo? Kau sudah menjadi teman Kakek selama bertahun-tahun..." `
 `"......S-Saya merasakan hal yang sama dengan Genji-san. `
 `...Kinzo-san adalah seorang pria yang jauh melampaui orang biasa. `
 `Bahkan saya terkadang merasakan semacam kekuatan bukan manusia darinya. `
-`......Bahkan saya......tidak tau apa yang dipikirkan Kinzo-san saat menulis epitaf itu...!" `
+`......Bahkan saya......tidak tahu apa yang dipikirkan Kinzo-san saat menulis epitaf itu...!" `
 `"...Yang bisa kita katakan...adalah meskipun Ayah yang menulis naskah ini, orang lainlah yang menjalankannya." `
 `"Benar. `
 `......Setidaknya, ada pelaku lain yang menyerang Kakek dan Kanon-kun. `
@@ -871,12 +871,12 @@
 `mungkin kita harus menganggap {f:5:Beatrice} sedang melaksanakan kontrak aneh itu, dengan Kakek menjamin haknya. `
 `...Dengan kata lain, ini sama saja dengan mengatakan Kakek mengetaui dan menyetujui isi surat itu. `
 `Dengan kata lain, ini pada dasarnya adalah pesan bersama dari {f:5:Beatrice} dan Kakek... `
-`yang memberi tau kita kalau {f:5:Beatrice} akan mulai menagih bunga jika kita tidak memecahkan teka-teki. `
+`yang memberi tahu kita kalau {f:5:Beatrice} akan mulai menagih bunga jika kita tidak memecahkan teka-teki. `
 `...Dengan kata lain, Kakek dan {f:5:Beatrice} menuntut kita mencoba memecahkan teka-teki epitaf itu. `
 `Dan jika kita tidak bisa, mereka mengatakan kalau pembantaian akan dilakukan sesuai epitaf. `
 `Apa maksudnya itu? `
 `Apa yang mereka inginkan?! `
-`Aku sama sekali tidak tau apa artinya! `
+`Aku sama sekali tidak tahu apa artinya! `
 `"............ `
 `......Lihat, ada surat lain dari {f:5:Beatrice}." `
 `"...Hah? `
@@ -892,14 +892,14 @@
 `Dari mana asal amplop itu?!" `
 `"...Barusan, aku lihat dan itu sudah ada di sana. `
 `Uu-." `
-`"...A-Aku tidak tau apa-apa, apa-apa!!" `
+`"...A-Aku tidak tahu apa-apa, apa-apa!!" `
 `"Ini tidak lucu, hanya ada delapan orang dari kita di sini!! `
 `Tidak mungkin ada orang kesembilan menyelinap masuk!! `
 `Tidak ada cukup waktu selama beberapa detik ketika kita berkerumun di depan potret, kan?!" `
 `"Mundur, kalian semua!!! `
 `Menghandap ke dinding!!" `
 `Bibi Natsuhi mengarahkan senapan pada Genji dan yang lainnya, berteriak pada mereka...! `
-`Genji-san tertekan, wajahnya terlihat seperti dia sama sekali tidak tau apa yang sedang terjadi... `
+`Genji-san tertekan, wajahnya terlihat seperti dia sama sekali tidak tahu apa yang sedang terjadi... `
 `Tentu saja, aku merasakan hal yang sama, ...tapi beberapa detik terlambat, aku sampai pada kesimpulan yang sama dengan Bibi Natsuhi. `
 `Sampai beberapa detik yang lalu, tidak ada surat seperti ini di atas meja...! `
 `Dan tidak ada seorang pun yang masuk ke ruangan ini! `
@@ -934,8 +934,8 @@
 `Kami bukan {f:5:Beatrice}. `
 `...{f:5:Beatrice} "ada"!" `
 `"Diam!!! `
-`Aku tidak tau apakah aku harus mencurigai salah satu dari kalian atau semuanya. `
-`...Tapi tanpa diragukan lagi, setidaknya satu diantara kalian adalah pelakunya!!!" `
+`Aku tidak tahu apakah aku harus mencurigai salah satu dari kalian atau semuanya. `
+`...Tapi tanpa diragukan lagi, setidaknya satu di antara kalian adalah pelakunya!!!" `
 `"......Y-Ya, benar. `
 `Tidak mungkin ada orang ke-19...! `
 `Tidak mungkin penyihir itu ada!! `
@@ -945,7 +945,7 @@
 `Lalu dia berbohong, mengatakan kalau dia sudah terjatuh ketika dia sampai di sana!!" `
 `"A-Anda salah, Nyonya...!! `
 `Kenapa saya harus melakukan hal seperti itu...?!!" `
-`"...Aku sama sekali tidak tau bagaimana orang tuaku terbunuh di ruang tertutup itu. `
+`"...Aku sama sekali tidak tahu bagaimana orang tuaku terbunuh di Locked Room itu. `
 `Tapi ketika mereka terbunuh, semua orang kecuali para pelayan punya alibi. `
 `...Satu-satunya yang tidak punya hanyalah para pelayan... `
 `Tapi...apakah itu benar-benar berarti boleh mencurigai mereka...?!" `
@@ -954,17 +954,17 @@
 `Haruskah kita begitu cepat membuat keputusan itu?! `
 `Tapi kali ini...di ruangan ini, di tempat ini, pada momen ini...dalam waktu dan ruang yang sekecil ini, jelas. `
 `Hanya salah satu dari mereka berempat yang bisa meletakkan surat itu di titik buta kami...!! `
-`Kita tidak bisa tau siapa yang meletakkannya, tapi jelas salah satu dari mereka yang melakukannya...!! `
+`Kita tidak bisa tahu siapa yang meletakkannya, tapi jelas salah satu dari mereka yang melakukannya...!! `
 `"...N-Natsuhi-san, `
-`tolong, tenangkan diri anda... `
+`tolong, tenangkan diri Anda... `
 `Banyak hal telah terjadi hari ini! `
-`Saya mengerti betapa berat tekanan di pikiran anda sekarang...!" `
+`Saya mengerti betapa berat tekanan di pikiran Anda sekarang...!" `
 `"Dokter Nanjo, sungguh menyakitkanku mencurigaimu...! `
 `Namun, kau adalah dokter pribadi Ayah dan teman terdekatnya! `
-`Kau telah berada di sisinya selama bertaun-taun, dan kau mungkin bahkan tau tentang {f:5:Beatrice}. `
+`Kau telah berada di sisinya selama bertahun-tahun, dan kau mungkin bahkan tahu tentang {f:5:Beatrice}. `
 `Apakah kau sedang menyembunyikan semacam kewajiban lama?!" `
 `"Tentu saja tidak...!! `
-`Tenangkan diri anda...!" `
+`Tenangkan diri Anda...!" `
 `Menyedihkan melihat Dokter Nanjo dengan panik memohon kalau dia tidak bersalah. `
 `Itu mungkin reaksi normal yang akan diberikan siapa pun jika mereka dicurigai. `
 `Kumasawa pun sama. `
@@ -974,7 +974,7 @@
 `"......Genji, `
 `kau adalah bawahan nomor satu Kakek. `
 `...Apakah {f:5:Beatrice} hanyalah ilusi yang kau tunjukkan pada Ayah, denganmu sebagai pelakunya?!" `
-`"......Jika dengan mencurigai saya, anda mengakuinya sebagai pelayan terbaik Tuan Besar, `
+`"......Jika dengan mencurigai saya, Anda mengakuinya sebagai pelayan terbaik Tuan Besar, `
 `...maka saya menganggapnya kehormatan besar, tak peduli keadaannya. `
 `......Namun, bukan saya yang meletakkan surat itu." `
 `"Kau berharap kami begitu saja percaya itu?!! `
@@ -996,7 +996,7 @@
 `Berapa kali harus kukatakan? `
 `Itu {f:5:Beatrice}. `
 `Penyihir Emas berusia seribu taun. `
-`......Kalau kau ingin tau bagaimana wujudnya, cukup balik badan. `
+`......Kalau kau ingin tahu bagaimana wujudnya, cukup balik badan. `
 `...Lihat, {f:5:Beatrice}. `
 `Berada di sana. `
 `...Kihhihihihihihihihihihihihihihihihihihihihihihihihi!" `
@@ -1070,17 +1070,17 @@
 `Bibi Natsuhi tidak menyuruh mereka pergi dengan kata-katanya sendiri. `
 `...Tapi dengan tekanan tanpa kata, dia membuat mereka mengatakannya sendiri. `
 `...Karena kalau Dokter Nanjo tidak mengucapkan kata-kata itu, keheningan dingin ini pasti akan terus berlanjut selamanya. `
-`"......Tenangkan diri anda, Natsuhi-san. `
-`......Tetap saja, saya sangat mengerti perasaan anda. `
+`"......Tenangkan diri Anda, Natsuhi-san. `
+`......Tetap saja, saya sangat mengerti perasaan Anda. `
 `Saya sendiri merasa seperti ada yang salah dengan kepala saya setelah semua kejadian aneh dan berulang ini... `
-`Jadi saya sangat mengerti mengapa anda ingin mencurigai kami..." `
+`Jadi saya sangat mengerti mengapa Anda ingin mencurigai kami..." `
 `".........Jika kau benar-benar tidak ada hubungannya dengan ini, ...maka tindakanku sekarang akan sangat tidak sopan. `
 `......Namun, ...tolong mengertilah, hanya kali ini." `
 `"......Baiklah. `
 `...Mari kita tinggalkan ruangan ini. `
 `......Bagaimana menurutmu, Genji-san? `
 `...Haruskah kita kembali ke ruang tamu dan melanjutkan permainan catur kita?" `
-`".........Jika itu yang anda inginkan, ...silakan." `
+`".........Jika itu yang Anda inginkan, ...silakan." `
 `"......A-Aku tidak mau...! `
 `Lagipula, itu berarti kami harus meninggalkan ruangan ini dengan mengetaui kalau serigala ada di antara kami, kan...?! `
 `Aku tidak mau, Nyonya, tolong maafkan saya. Eeeeeeeeekk......!" `
@@ -1126,17 +1126,17 @@
 `Aku maafkan kau. `
 `Uu-!" `
 `"Nyonya, kunci ruangan ini. `
-`...Saya akan menyerahkan keduanya pada anda." `
+`...Saya akan menyerahkan keduanya pada Anda." `
 `Genji-san mengeluarkan dua kunci emas dari sakunya dan menyerahkannya pada Bibi Natsuhi... `
 `"...Dan, saya juga akan menyerahkan ikatan kunci untuk bagian dalam mansion." `
 `Ia mengeluarkan ikatan berisi sekitar sepuluh kunci dengan berbagai bentuk, dan menyerahkannya. `
 `......Bagi para pelayan, kunci-kunci itu mungkin adalah bukti kedudukan mereka. `
 `Diberi tanggung jawab atas kunci-kunci itu berarti mereka dipercaya, diandalkan. `
 `...Saat mereka dipaksa mengembalikannya, ...itu berarti mereka kehilangan kepercayaan tersebut. `
-`...Kalau dipikir-pikir, ...bagi Genji-san, yang sudah bekerja di sini selama bertaun-taun, tak ada kehinaan yang lebih besar. `
+`...Kalau dipikir-pikir, ...bagi Genji-san, yang sudah bekerja di sini selama bertahun-tahun, tak ada kehinaan yang lebih besar. `
 `...Namun, ekspresi acuh tak acuh khas Genji-san tetap ada di wajahnya. `
 `"...Genji, `
-`...Aku sudah berencana kalau, setelah Ayah meninggal, aku akan memberimu penghargaan atas kerja kerasmu selama bertaun-taun dan membiarkanmu pensiun. `
+`...Aku sudah berencana kalau, setelah Ayah meninggal, aku akan memberimu penghargaan atas kerja kerasmu selama bertahun-tahun dan membiarkanmu pensiun. `
 `......Memperlakukanmu seperti ini... `
 `...membuatku merasa malu dari lubuk hatiku......" `
 `"Saya sudah menerima kemurahan hati Tuan Besar. `
@@ -1167,12 +1167,12 @@
 `...Setelah itu, aku menyadari kalau surat {f:5:Beatrice}, yang terus kugenggam dan sudah basah oleh keringatku, ternyata berisi dua lembar. `
 `...Kertasnya melekat erat, jadi aku keliru mengira hanya ada satu. `
 `Tidak ada tulisan di lembar kedua. `
-`...Yang tergambar di sana adalah sebuah lingkaran sihir, ditulis dengan tinta merah seperti darah. `
-`......Sama seperti semua lingkaran sihir sebelumnya yang berbeda, lingkaran sihir ini belum pernah kulihat sebelumnya. `
+`...Yang tergambar di sana adalah sebuah Magic Circle, ditulis dengan tinta merah seperti darah. `
+`......Sama seperti semua Magic Circle sebelumnya yang berbeda, Magic Circle ini belum pernah kulihat sebelumnya. `
 `Di dalam lingkaran, sebuah segitiga besar dan segitiga kecil disusun bersama dalam desain sederhana. `
 `Namun seperti sebelumnya, ada tulisan dalam bahasa Ibrani, dan jelas tampak kalau itu punya makna tertentu. `
-`Aku ingin tau apa artinya, ...tapi kami baru saja mengusir Maria, satu-satunya orang yang bisa memahami arti lingkaran sihir, dari ruangan... `
-`......Aku menganggap lingkaran sihir ini sebagai pesan kedua dari {f:5:Beatrice}. `
+`Aku ingin tahu apa artinya, ...tapi kami baru saja mengusir Maria, satu-satunya orang yang bisa memahami arti Magic Circle, dari ruangan... `
+`......Aku menganggap Magic Circle ini sebagai pesan kedua dari {f:5:Beatrice}. `
 `...Apa arti lingkaran sihir ini? `
 `.........Sial...! `
 `Setelah mengusir semua orang mencurigakan, yang perlu kami lakukan hanyalah tetap bertahan di sini sampai pagi, dan semuanya mungkin akan berakhir. `
@@ -1182,7 +1182,7 @@
 `Saat waktu habis, apakah penyihir berencana melancarkan serangan? `
 `...Kali ini, apakah dia berencana menunjukkan kekuatan sihir yang menakutkan, mungkin sesuatu yang bisa membunuh enam orang dewasa sekaligus? `
 `...Tunggu, kapan waktu itu akan berakhir sebenarnya? `
-`...Aku tidak tau...apa pun... `
+`...Aku tidak tahu...apa pun... `
 `".........Dengan ini, ...kita akhirnya akan aman. `
 `...Akhirnya. `
 `......Pasti..." `

@@ -1,7 +1,7 @@
 `".........Seharusnya naik kapal... `
 `......kapal......" `
-`"Aku jatuh! `
-`Aku jatuh! `
+`"Maria jatuh! `
+`Maria jatuh! `
 `Uu‐uu‐uu‐uu!!" `
 `"Maria, cukup!" `
 `"......Tapi sungguh mengejutkan. `
@@ -101,7 +101,7 @@
 `Battler‐kun pasti juga memiliki kelemahan. `
 `Benar, Maria‐chan?" `
 `"Uu! `
-`Aku jatuh aku jatuh!!" `
+`Maria jatuh Maria jatuh!!" `
 `"Ghhk—Jangan—Maria~, mari kita simpan itu sebagai rahasia, oke?" `
 `"Jatuh? `
 `Apa itu?" `
@@ -252,13 +252,13 @@
 `"Battler‐kun, kau tidak boleh terlalu bersandar di pagar. `
 `Kau bisa jatuh." `
 `"Uu‐uu!! `
-`Aku jatuh aku jatuh!!" `
+`Maria jatuh Maria jatuh!!" `
 `"Siaaaaaal...jadi ini mengapa kalian semua tersenyum tadi!" `
 `Kapal super cepat, yang dikatakan telah dimodifikasi habis-habisan oleh kaptennya sebagai hobi pribadi, jelas tidak seperti kapal nelayan tua enam tahun lalu. `
 `"Woooooooa, ini goyang ini goyang ini goyang!! `
 `Aku jatuh aku jatuh aku jatuh!!" `
 `"Uu‐uu‐uu!! `
-`Aku jatuh aku jatuh aku jatuh!!" `
+`Maria jatuh Maria jatuh Maria jatuh!!" `
 `"Jika aku jatuh aku akan berada di laut, aku akan tenggelam sialan—di mana parasutnya—tidak, tunggu—di mana pelampungnya?! `
 `Berikan aku pelampuuung!!" `
 `"Waah‐hah‐hah‐hah‐ha! `
@@ -277,7 +277,7 @@
 `Uu‐uu‐uu!!" `
 `"Maria, sudah kukatakan untuk bersikap baik! `
 `......Tapi Battler‐kun, sepertinya kau benar-benar tidak tahan... `
-`Aku akan memberitahu kapten untuk memperlambat untukmu." `
+`Aku akan memberi tahu kapten untuk memperlambat untukmu." `
 `"Woooooa, Bibi Rosa, terima kasiiih! `
 `Bahkan di laut, berkendaralah dengan aman, kurangi kecepatan, tunjuk dan panggill!!" `
 `"*tertawa*! `
@@ -577,7 +577,7 @@
 `Tak ada yang perlu ditakuti jika kita semua bersama." `
 `"Uu. `
 `...George onii-chan tidak bohong. `
-`Aku percaya. `
+`Maria percaya. `
 `Tak ada yang menakutkan jika kita semua bersama. `
 `...Uu, tidak takut!" `
 `Maria melompat ke pelukan George-aniki dan memeluknya erat. `
@@ -591,7 +591,7 @@
 `...Kau sudah terlihat lebih baik. `
 `Kau kuat, Maria, anak baik!" `
 `"...Uu! `
-`{c:86EF9C:Aku} anak baik!" `
+`{c:86EF9C:Maria} anak baik!" `
 `"Hei, ada apa ini? `
 `Maria-chan tidak mabuk laut, kan? `
 `Hm?" `

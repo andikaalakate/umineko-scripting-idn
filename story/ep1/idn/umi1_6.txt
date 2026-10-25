@@ -225,19 +225,19 @@
 `Seiring bertambahnya usia, itu adalah satu-satunya hal yang masih bisa memberikan warna pada kehidupan sehari-harinya yang datar dan membosankan. `
 `Itulah mengapa Maria percaya pada penyihir. `
 `Dia tidak ingin mimpinya ternoda. `
-`Itulah mengapa dia tidak ingin siapa pun menodai epitaf itu, `
-`yang mengafirmasi keberadaan penyihir. `
-`Karena penyihir bernama {f:5:Beatrice} adalah mimpi milik Maria... `
-`"Bagi Maria-chan, epitaf itu bukanlah petunjuk menuju emas tersembunyi, `
-`melainkan sihir untuk membangkitkan kembali sang penyihir." `
-`Jadi itu adalah satu-satunya ikatan antara Maria dan penyihir. `
+`{n}Dan justru karena itulah, ia pun tak ingin epitaf yang mengafirmasi keberadaan penyihir tersebut ternoda.`
+`Karena sang penyihir {f:5:Beatrice} {i:memang} merupakan mimpi Maria...`
+`"Bagi Maria-chan, ini bukanlah petunjuk menuju tempat emas tersembunyi,`
+` melainkan sihir untuk membangkitkan kembali sang penyihir."`
+`Jadi itulah satu-satunya jembatan...`
+` antara Maria dan sang penyihir.`
 `Maria sangat marah dan memeluk George-aniki erat-erat. `
 `Jessica dan aku menggaruk kepala kami dan meminta maaf. `
 `...Mungkin kali ini tidak akan semudah menenangkan Maria seperti saat dia marah di depan lukisan. `
 `Maria tampak tak ingin begitu saja dihibur. `
 `Berbeda dengan Jessica dan aku yang hanya bisa tertunduk bingung, Shannon-chan perlahan membuka mulutnya. `
 `"Umm, `
-`.........Maria-sama, apakah anda tahu...? `
+`.........Maria-sama, apakah Anda tahu...? `
 `Ada cerita hantu tentang {f:5:Beatrice} yang turun-temurun dikisahkan di kalangan para pelayan." `
 `"......Uu-?" `
 `"A-Ah, iya, benar juga! `
@@ -286,7 +286,7 @@
 `"Ah, `
 `...tapi tidak ada yang perlu ditakuti. `
 `{f:5:Beatrice}-sama adalah penguasa lain dari mansion ini, terpisah dari Tuan Besar. `
-`Jadi, tidak perlu takut secara berlebihan. Kalau anda menghormatinya, katanya dia tidak akan melakukan hal buruk." `
+`Jadi, tidak perlu takut secara berlebihan. Kalau Anda menghormatinya, katanya dia tidak akan melakukan hal buruk." `
 `"Namun, dia bisa sangat menyeramkan kalau kamu tidak menghormatinya, kan?" `
 `"...Benar. `
 `Aku pernah dengar, sebelum aku mulai bekerja di sini, `
@@ -316,7 +316,7 @@
 `dia mulai membolak-balik halaman buku catatannya. `
 `Kupikir itu hanya buku harian coret-coretan, `
 `......tapi ternyata ada cukup banyak halaman yang terlihat seperti dari buku sihir hitam. `
-`Maria dengan khidmat menatap kumpulan halaman itu, yang berisi lingkaran-lingkaran sihir. `
+`Maria dengan khidmat menatap kumpulan halaman itu, yang berisi lingkaran-Magic Circle. `
 `.........Ternyata bukan hanya Kakek yang hobi dengan sihir hitam. `
 `Ketika Maria akhirnya menemukan apa yang dia cari, `
 `dia menutup buku catatannya dan memasukkannya ke dalam tas. Lalu dia mulai mengobrak-abrik isi tas tersebut. `
@@ -347,7 +347,7 @@
 `Uu-uu-uu-!" `
 `Aku kebanyakan ngomong dan membuat Maria marah lagi... `
 `Maria mengeluarkan buku catatannya lagi, `
-`menunjukkan berbagai halaman sambil menjelaskan panjang lebar tentang kekuatan suci kalajengking yang telah digunakan dalam lingkaran sihir pelindung sejak zaman dahulu. `
+`menunjukkan berbagai halaman sambil menjelaskan panjang lebar tentang kekuatan suci kalajengking yang telah digunakan dalam Magic Circle pelindung sejak zaman dahulu. `
 `"......Ah, aku pernah dengar dari beberapa pelayan muda. `
 `Katanya kalajengking memang sering digambar sebagai simbol penangkal sihir dalam ilmu sihir..." `
 `"Hah, sungguh...!" `
@@ -422,7 +422,7 @@
 `Jangan sampai sepatumu basah, nanti dimarahi lho!" `
 `Bagi Maria, mengejar sampah yang terbang ditiup angin kencang hanyalah permainan lain. `
 `Saat kami selesai, angin sudah bertiup cukup kencang. `
-`Mungkin sudah waktunya kembali. ` `
+`Mungkin sudah waktunya kembali.  `
 `"Kalian semua sudah banyak membantu. `
 `Terima kasih banyak." `
 `"...Sepertinya waktumu benar-benar sudah habis. `
@@ -435,7 +435,7 @@
 `"Y-Ya! `
 `......Kalau begitu, mohon permisi." `
 `Setelah membungkuk dengan hormat, Shannon-chan berlari ke arah taman mawar. `
-`"Oke, ayo kita kembali ke Guest House. `
+`"Oke, ayo kita kembali ke guesthouse. `
 `Kita bisa nonton TV atau santai-santai sebentar." `
 `"Uu-! `
 `Mau nonton TV! `
@@ -515,14 +515,14 @@
 `"Kadang, Maria bisa sangat terpaku pada hal-hal kecil banget. `
 `Kalau keinginannya terpenuhi, nggak apa-apa sih, tapi..." `
 `"Kita nggak bisa nemuin sesuatu yang memang nggak ada... `
-`Itu masalahnya..." ` `
+`Itu masalahnya..."  `
 `Tepat saat kami kehabisan akal, `
 `Maria memanggil dengan suara keras. `
 `"Mama!! `
 `Uu-uu-!!" `
 `Kami bisa melihat Bibi Rosa di arah tempat Maria melambaikan tangan. `
 `Mungkin dia ingin melihat taman mawar sekali lagi sebelum topan datang, `
-`atau mungkin ada urusan ke Guest House. `
+`atau mungkin ada urusan ke guesthouse. `
 `Bibi Rosa datang dari arah mansion. `
 `Dia segera menyadari suara putrinya dan mendekat. `
 `"Wah, ada apa ini, semuanya? `
@@ -666,14 +666,14 @@
 `......Jessica-chan juga mengerti, kan?" `
 `".........Nggak ada yang mau dilihat orang lain saat sedang dimarahi." `
 `"Ayo kita pergi. `
-`Kita kembali ke Guest House. `
+`Kita kembali ke guesthouse. `
 `Lalu, saat Maria-chan kembali, `
 `kita sambut dia seperti nggak ada yang terjadi. `
 `Mungkin itu yang terbaik, kan?" `
 `Kami pikir pendapat George-aniki itu memang masuk akal, `
 `dan mungkin kami pun sedang mencari alasan logis untuk bisa mundur dari pemandangan yang menyayat hati itu. `
 `Jessica dan aku mengangguk pada George-aniki, dan kami pun pergi. `
-`Kami memanggil Maria, bilang kami akan ke Guest House, `
+`Kami memanggil Maria, bilang kami akan ke guesthouse, `
 `tapi dia sepertinya tidak mendengar, dan kami pun merasa agak bersalah dan malu setelah mengatakannya... `
 `"Kalau begitu, cari sendiri sepuasnya! `
 `Mama nggak peduli!!" `

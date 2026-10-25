@@ -1,5 +1,5 @@
 `Sebuah teks berita berjalan muncul di atas program TV yang sedang kami tonton. `
-`Laporan bencana itu memberi tahu bagaimana pemerintah daerah dimana-mana terus menerus mengeluarkan peringatan hujan, banjir, dan gelombang. `
+`Laporan bencana itu memberi tahu bagaimana pemerintah daerah di mana-mana terus menerus mengeluarkan peringatan hujan, banjir, dan gelombang. `
 `Tentu saja, tetesan hujan yang menghantam jendela dengan keras terasa jauh lebih meyakinkan. `
 `"......Hujannya luar biasa. `
 `Meski begitu, saat hujan sederas ini, rasanya juga seolah-olah bisa berhenti kapan saja." `
@@ -84,7 +84,7 @@
 `"Oke, ayo pergi. `
 `Hujannya parah banget di luar?" `
 `"......Iya. `
-`Hati-hati jangan sampai pakaian anda basah." `
+`Hati-hati jangan sampai pakaian Anda basah." `
 `Setelah mengantar kami bertiga keluar, Kanon-kun menoleh ke ruangan kosong. `
 `".........Bukankah Maria-sama bersama kalian...?" `
 `"Tidak, dia tidak ada di sini. `
@@ -98,7 +98,7 @@
 `............ `
 `......Oh, ternyata kau ya, Genji‐san......terima kasih." `
 `Saat dia menyadari bahwa yang menyentuhnya hanyalah selimut, dan Genji sedang dengan penuh perhatian menutupkannya, dia menarik napas lega. `
-`"......Apa saya membangunkan anda? `
+`"......Apa saya membangunkan Anda? `
 `Maafkan saya sebesar-besarnya." `
 `"Tidak, tak apa. `
 `Aku memang tak berencana tidur. `
@@ -123,7 +123,7 @@
 `"...Maria... `
 `......Benar, bagaimana dengan Maria?!" `
 `"............Saya tidak melihatnya. `
-`Apakah dia tidak kembali ke Guest House?" `
+`Apakah dia tidak kembali ke guesthouse?" `
 `Rosa sangat mengenal sifat putrinya. `
 `Jadi sebuah rasa dingin merayap di tulang punggungnya. `
 `Maria adalah anak yang sangat jujur dan keras kepala, `
@@ -153,7 +153,7 @@
 `"Kau tidak melihatnya di jalan saat ke sini?" `
 `".........Maafkan saya. `
 `Saya membuka payung dan berlari secepat yang saya bisa, jadi saya tidak terlalu memperhatikan." `
-`Kalau dia memotong lewat taman mawar, mengambil jalur terpendek antara mansion dan Guest House, dia pasti hampir saja melewatkan tempat di mana Maria sedang mencari mawarnya. `
+`Kalau dia memotong lewat taman mawar, mengambil jalur terpendek antara mansion dan guesthouse, dia pasti hampir saja melewatkan tempat di mana Maria sedang mencari mawarnya. `
 `Dan hujannya sudah sangat deras. `
 `Tidak aneh kalau Kanon-kun tidak menyadarinya. `
 `"Daripada berdebat di sini, lebih cepat kalau langsung dicek. `
@@ -275,7 +275,7 @@
 `............Jadi, pion gajah tidak berhasil. `
 `...............Satu langkah terlalu pendek......" `
 `Tampaknya Kinzo benar-benar fokus pada pertempuran terakhir dari pertandingan catur panjangnya bersama Nanjo. `
-`Kening Kinzo mengerut saat dia terus menatap papan permainan melalui kacamatanya. Suara Krauss tidak sampai ke telinganya. `
+`Kening Kinzo mengerut saat dia terus menatap Game Board melalui kacamatanya. Suara Krauss tidak sampai ke telinganya. `
 `".........Kinzo-san, `
 `aku sendiri sudah lapar. `
 `Bagaimana kalau kita turun dan makan?" `
@@ -371,7 +371,7 @@
 `"Menyiapkan kamar? `
 `...Maksudmu apa?" `
 `"...............Karena hujan, `
-`kami pikir akan merepotkan kalau semua tamu harus kembali ke Guest House, `
+`kami pikir akan merepotkan kalau semua tamu harus kembali ke guesthouse, `
 `jadi para pelayan diperintahkan untuk menyiapkan kamar tamu di dalam mansion." `
 `"...Begitu ya? Sungguh bijaksana. `
 `Ya, tentu saja akan tidak sopan kalau kami disuruh keluar dalam hujan seperti ini." `
@@ -379,9 +379,9 @@
 `"Ya. `
 `Setelah menerima perintah dari Nyonya, ...Kumasawa-san, Kanon-kun, dan saya mulai menyiapkan kamar. `
 `...Lalu saat makan malam tiba, `
-`Genji-sama memerintahkan Kanon-kun untuk pergi ke Guest House dan memanggil anak-anak." `
+`Genji-sama memerintahkan Kanon-kun untuk pergi ke guesthouse dan memanggil anak-anak." `
 `"Ya. `
-`Jadi, apakah Kanon-san bertemu Maria dalam perjalanan ke Guest House dan memberikan payung padanya?" `
+`Jadi, apakah Kanon-san bertemu Maria dalam perjalanan ke guesthouse dan memberikan payung padanya?" `
 `"......Uu-. `
 `Salaaah!!" `
 `Orang yang sebenarnya menerima payung itu sendiri yang membantahnya. `
@@ -396,7 +396,7 @@
 `George-kun dan anak-anak? `
 `......Rasanya tidak mungkin." `
 `"Tidak, bukan kami. `
-`Kami menonton televisi di Guest House sepanjang waktu." `
+`Kami menonton televisi di guesthouse sepanjang waktu." `
 `"Sebenarnya, kami pikir Maria sudah kembali ke mansion bersamamu..." `
 `"Lalu Kanon-kun datang, dan dia bertanya apakah Maria ada bersama kami. Saat itulah kami pertama kali sadar bahwa dia tidak ada di mansion. `
 `Maksudku, kalau itu aku, aku pasti langsung menggandeng tangannya dan membawanya ke tempat berteduh sebelum memberinya payung." `
@@ -482,9 +482,9 @@
 `...Tampaknya dia meminjam payung dari seseorang di sana, `
 `tapi kami tidak tahu siapa." `
 `"Bukan saya. `
-`Lagipula, saya bahkan mengira Maria-sama ada di Guest House. `
+`Lagipula, saya bahkan mengira Maria-sama ada di guesthouse. `
 `Saat Battler-sama pertama kali menemukannya, dia sudah memegang payung putih." `
-`"Maaf, tapi bukan aku juga..." `
+`"Maaf, tapi bukan saya juga..." `
 `".........Kalau begitu, kau tidak berpikir bahwa itu... `
 `...Tuan Besar?" `
 `Baik di ruang makan maupun di sini, semua orang sudah menyatakan bahwa mereka bukan pelakunya. `
@@ -525,8 +525,8 @@
 `"............Genji-sama, `
 `apakah {f:5:Beatrice}-sama... `
 `...benar-benar telah kembali?" `
-`".........Aku tidak tahu." `
-`"...Apa saya harus memberitahu Tuan Besar?" `
+`".........Saya tidak tahu." `
+`"...Apa saya harus memberi tahu Tuan Besar?" `
 `"Tidak perlu. `
 `.........Kalau beliau memang sudah kembali, cepat atau lambat dia akan muncul di hadapan Tuan Besar dengan sendirinya. `
 `.........Selain itu, dia adalah sosok yang sulit ditebak. `
@@ -672,7 +672,7 @@
 `...Amplop itu hanya disegel dengan lilin, jadi dia hanya perlu melepas segelnya untuk membukanya. `
 `...Segel lilin itu jatuh ke atas meja. `
 `Hideyoshi buru-buru memungutnya dan menatapnya dengan tajam. `
-`Dia lalu meletakkannya di tengah meja, dimana Natsuhi, Kyrie, dan Nanjo ikut menatapnya. `
+`Dia lalu meletakkannya di tengah meja, di mana Natsuhi, Kyrie, dan Nanjo ikut menatapnya. `
 `Tercetak di segel lilin itu... adalah Elang Bersayap Satu, lambang keluarga Ushiromiya sekaligus lambang pribadi Kinzo. `
 `"......Ini... lambang pribadi Kepala Keluarga..." `
 `"......Aku mengenalinya dari surat-surat yang pernah aku terima dari Kinzo-san sebelumnya. `
@@ -826,7 +826,7 @@
 `Jika kau menemukan emasnya, aku akan mengembalikan segalanya padamu. `
 `Malam ini, aku meminta kalian menikmati pertarungan akal kalian dengan Kinzo-sama sepenuhnya. `
 `Aku sungguh-sungguh berdoa agar malam ini menjadi malam yang penuh kecerdasan dan keanggunan. `
-`—{f:5:Beatrice} si Emas." `
+`—{f:5:Beatrice} sang Emas." `
 `"......Ayah, aku tahu kau bisa mendengarku! `
 `Tolong beri jawaban!" `
 `Pintu ruang kerja Kinzo digedor keras berulang kali, seperti alat musik perkusi. `

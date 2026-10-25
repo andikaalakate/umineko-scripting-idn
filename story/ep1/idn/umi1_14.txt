@@ -29,7 +29,7 @@
 `...Tapi, itu bukan berarti kita bisa membuka jendela untuk ventilasi begitu saja..." `
 `Natsuhi enggan membuka jendela dalam situasi di mana pertahanan diri begitu penting. `
 `"......Kita nyalakan kipas. `
-`Aku rasa tidak perlu untuk membuka jendela." `
+`Saya rasa tidak perlu untuk membuka jendela." `
 `"...George-aniki, `
 `...boleh aku bicara denganmu?" `
 `"...Kalau tentang mencari pelaku, aku tidak masalah." `
@@ -37,12 +37,12 @@
 `...Yang memenuhi dadanya sekarang hanyalah nyala api kebencian yang tenang terhadap pelaku yang telah merenggut nyawa orang yang dicintainya dan kedua orang tuanya. `
 `"...Rantai di kamar ini terpasang. `
 `...Dari apa yang kulihat, aku yakin tidak mungkin itu dibuka dari luar. `
-`...Dengan kata lain, ini adalah kamar terkunci yang sempurna." `
+`...Dengan kata lain, ini adalah Locked Room yang sempurna." `
 `"......Sepertinya memang begitu. `
 `Dalam kasus gudang taman mawar, mereka mungkin menyelinapkan kunci pintunya dari ruang pelayan, `
 `atau mungkin mereka punya kunci duplikat. ...Aku bisa membayangkan banyak cara yang bisa dilakukan. `
 `......Tapi rantai ini berbeda. `
-`Di antara teknik penguncian yang umum, rantai adalah cara paling sederhana untuk menciptakan kamar terkunci." `
+`Di antara teknik penguncian yang umum, rantai adalah cara paling sederhana untuk menciptakan Locked Room." `
 `"Selama rantai tidak diputus secara fisik, hanya rantai yang bisa menghalangi siapa pun yang datang dari luar. `
 `Jadi, apakah ini berarti pelaku tidak mungkin keluar masuk lewat pintu...?" `
 `"...Itu menarik. `
@@ -55,25 +55,25 @@
 `Tapi pintu ini jauh lebih sederhana. `
 `Pintu ini disegel dari dalam oleh rantai pintu. `
 `Jendela juga sudah terkunci dari dalam, dan mayat-mayat ada di dalam kamar. `
-`...Kali ini benar-benar, tanpa berlebihan, sebuah kamar terkunci sejati. `
+`...Kali ini benar-benar, tanpa berlebihan, sebuah Locked Room sejati. `
 `...Benar. `
 `Kalau kau hitung dengan menghilangnya Kakek, sudah ada tiga kasus, dan ketiganya selalu melibatkan pintu. `
 `Yang pertama adalah pintu besi bergulir. `
-`Ada kunci di ruang pelayan, dan jika kita anggap seseorang tahu soal itu, ini tidak bisa benar-benar disebut kamar terkunci. `
+`Ada kunci di ruang pelayan, dan jika kita anggap seseorang tahu soal itu, ini tidak bisa benar-benar disebut Locked Room. `
 `Berikutnya adalah pintu yang disegel dengan struk. `
 `Namun, Bibi Natsuhi masuk ke kamar itu, `
 `jadi jika Kakek keluar lewat jendela atau dilempar keluar, dia pasti bisa mengunci jendela sebelum pergi. `
 `Atau, seperti teoriku, Kakek bisa saja bersembunyi sampai struk itu hilang dan keluar dari kamar belakangan. `
 `...Intinya, pintu itu bisa dikalahkan dengan beberapa trik putus asa. `
-`Dalam arti itu, kau juga tidak bisa menyebutnya kamar terkunci. `
+`Dalam arti itu, kau juga tidak bisa menyebutnya Locked Room. `
 `Dan sekarang, kita punya pintu yang disegel dengan rantai pintu. `
 `...Akhirnya, kita harus menyerah. `
 `Jendela, pintu, ...semuanya terkunci. `
-`Ini adalah kamar terkunci yang sempurna. `
-`Yang pertama bukan kamar terkunci karena semua orang bisa dicurigai. `
-`...Yang kedua bukan kamar terkunci karena Bibi Natsuhi bisa dicurigai. `
+`Ini adalah Locked Room yang sempurna. `
+`Yang pertama bukan Locked Room karena semua orang bisa dicurigai. `
+`...Yang kedua bukan Locked Room karena Bibi Natsuhi bisa dicurigai. `
 `...Tapi kali ini, tidak ada yang bisa dicurigai! `
-`Ini adalah kamar terkunci yang sempurna, karena rantai pintu membentuk segel yang menghalangi semua orang dengan sama rata...! `
+`Ini adalah Locked Room yang sempurna, karena rantai pintu membentuk segel yang menghalangi semua orang dengan sama rata...! `
 `"...Kalau begitu, apakah pelaku melakukan kejahatan tanpa masuk ke kamar...? `
 `Dengan suatu cara dari luar kamar...?" `
 `"Pemikiran bagus... `
@@ -103,7 +103,7 @@
 `Yang barusan itu sebagai ucapan terima kasih, dan juga untuk mengajarkanmu agar berhenti tertawa di saat yang tidak tepat. `
 `Lebih penting lagi, jawab aku. `
 `Ada coretan misterius lain di pintu kamar Bibi Eva dan Paman Hideyoshi. `
-`Apakah itu lingkaran sihir lagi?!" `
+`Apakah itu Magic Circle lagi?!" `
 `"...Kihihihihihihihi. `
 `Yang itu punya desain yang sangat berkesan dan khas, jadi aku berharap setidaknya kau tahu apa itu. `
 `Aduh." `
@@ -113,13 +113,13 @@
 `Aku tidak akan bilang kalau kau terlalu jahat, paham...? `
 `Aduh! `
 `Uu...... Aku akan bilang, aku akan bilang, dasar pria kejam. `
-`.........Itu adalah lingkaran sihir pertama bulan." `
+`.........Itu adalah Magic Circle pertama bulan." `
 `"Apa artinya? `
-`Apa efek lingkaran sihir ini?! `
+`Apa efek Magic Circle ini?! `
 `Apa arti tulisan Ibrani itu?!" `
 `"Kata-kata itu dari Perjanjian Lama, Mazmur 107 ayat 16. `
 `..."Sebab dipatahkan-Nya pintu-pintu tembaga, dan palang-palang besi diremukkan-Nya". `
-`...Lingkaran sihir ini punya dua efek. `
+`...Magic Circle ini punya dua efek. `
 `Pertama, ia bisa membuka pintu tanpa peduli metode penguncian apa yang dipakai." `
 `"Itu memang praktis sekali. `
 `...Jadi maksudmu mereka mencoba membuatnya terlihat seolah-olah mereka penyihir, karena kamar terkunci ini punya pintu yang mustahil dibuka tanpa sihir...?! `
@@ -356,7 +356,7 @@
 `Namun, ...entah kenapa, Battler merasa sedikit gelisah, ...seolah-olah camar tidak akan pernah menangis lagi. `
 `...Itu tidak mungkin. `
 `Saat topan berlalu, pasti camar yang riang akan kembali lagi ke pelabuhan... `
-`Aku kembali ke ruang boiler bersama Bibi Natsuhi dan memberitahu semua orang dengan lemah kalau kami tidak menemukan apa-apa. `
+`Aku kembali ke ruang boiler bersama Bibi Natsuhi dan memberi tahu semua orang dengan lemah kalau kami tidak menemukan apa-apa. `
 `Kami mendengar kalau Dokter Nanjo dan George-aniki sudah membawa Kanon-kun ke ruang pelayan. `
 `Ruang pelayan memiliki kotak P3K dan wastafel, dan tampaknya bisa berfungsi sebagai ruang perawatan. `
 `Kumasawa-san dan Jessica ikut bersama mereka. `
@@ -377,7 +377,7 @@
 `Setengah dari panjang itu adalah bagian berbentuk pasak, yang berlumuran darah merah pekat. `
 `......Panjang bagian yang berlumuran darah itu menunjukkan betapa dalamnya senjata itu menembus dada Kanon-kun... `
 `Namun Bibi Natsuhi dan yang lainnya bahkan tidak melihat senjata itu, dan malah berdiri di depan insinerator, tempat bau mengerikan itu berasal. `
-`Mereka pasti sudah menyeretnya keluar. Menyeret keluar "benda itu" yang telah dibakar di dalam tungku. `
+`Mereka agaknya menyeret {i:benda itu} keluar dari insinerator, tempatnya sempat terbakar.`
 `..."Itu" masih mengepul dan terus mengeluarkan gelombang padat dari bau yang amat sangat tidak enak itu... `
 `Genji-san dan Maria menatap ke bawah ke arahnya. `
 `Bibi Natsuhi mungkin tidak sanggup menatap langsung. `
@@ -391,7 +391,7 @@
 `dari bau tak wajar itu... `
 `adalah mayat hangus yang telah dimasak di dalam insinerator... `
 `Pakaian, permukaan tubuh, dan rambut semuanya terbakar parah. `
-`Mayat mengerikan itu berada dalam keadaan dimana wajah, usia, bahkan jenis kelamin pun tak bisa ditebak... `
+`Mayat mengerikan itu berada dalam keadaan di mana wajah, usia, bahkan jenis kelamin pun tak bisa ditebak... `
 `Namun saat kupikirkan dengan tenang, aku sadar kalau mayat yang muncul pada saat ini hanya bisa satu orang. `
 `......Itu adalah Kakek, `
 `yang telah menghilang pagi tadi, dan keberadaannya tidak diketahui. `
@@ -400,7 +400,7 @@
 `......kalau beliau meninggal dalam keadaan seperti ini...... `
 `......Sungguh memilukan..." `
 `"...Tapi...apakah ada bukti kalau mayat ini benar-benar Kakek...? `
-`Tubuhnya terbakar begitu hitam, kau bahkan tidak bisa tau apa jenis kelaminnya..." `
+`Tubuhnya terbakar begitu hitam, kau bahkan tidak bisa tahu apa jenis kelaminnya..." `
 `"Battler-kun, ...lihatlah kakinya." `
 `Bibi Natsuhi, dengan saputangan menutupi mulut dan matanya yang teralihkan, menunjuk dan menyuruhku melihat kaki mayat yang terbakar itu. `
 `............? `
@@ -446,16 +446,16 @@
 `Karena, menurut Genji, kekuatan apinya tidak terlalu besar, tubuh itu pasti mulai terbakar sejak lama, `
 `sehingga bau busuk itu merembes perlahan dari tungku dan memenuhi ruangan sedikit demi sedikit, akhirnya menyebar keluar dan naik ke tangga. `
 `...Terlepas dari apakah dia dipanggang setengah matang atau matang penuh, `
-`Kakek sudah dibawa keluar, dibunuh, dan dibakar...meskipun awalnya dia terkunci di dalam ruang tertutup yang diciptakan oleh kunci otomatisnya. `
+`Kakek sudah dibawa keluar, dibunuh, dan dibakar...meskipun awalnya dia terkunci di dalam Locked Room yang diciptakan oleh kunci otomatisnya. `
 `...Mungkin tidak ada keraguan lagi tentang hal ini... `
 `Namun, menurut Genji-san, ruang boiler biasanya terkunci. `
 `......Kemungkinan kalau seseorang dari luar kelompok kami menyelinap masuk dan melakukan kejahatan sangatlah tinggi, `
-`dan ada juga kemungkinan besar orang ini berjalan-jalan sambil membawa sesuatu seperti kunci utama. `
+`dan ada juga kemungkinan besar orang ini berjalan-jalan sambil membawa sesuatu seperti Master Key. `
 `...Lagi pula, pintu dan jendela di seluruh rumah besar sudah diperiksa. `
 `Meskipun begitu, pelaku tetap bisa berkeliaran dengan bebas di dalam rumah besar. `
 `Apakah kejahatan ini membuktikan kalau orang ke-19 benar-benar ada? `
 `Masih ada kontradiksi itu, karena mereka mencoba mengumumkan keberadaan mereka tanpa sekalipun menampakkan diri. `
-`Bersama dengan teori papan catur Kyrie-san, aku menggunakan kontradiksi ini untuk menyangkal keberadaan orang ke-19. `
+`Bersama dengan Chessboard Theory Kyrie-san, aku menggunakan kontradiksi ini untuk menyangkal keberadaan orang ke-19. `
 `...Dengan memutar papan catur sekali lagi, `
 `fakta kalau kejahatan ini membuat keberadaan orang ke-19 tampak begitu jelas... `
 `berarti kalau keberadaan orang ke-19 justru semakin tidak masuk akal. `
@@ -509,7 +509,7 @@
 `Waktu itu akan datang, sebentar lagi. `
 `...Kihihihihihihihihihihihihihihihihihi..." `
 `...Sebenarnya Maria ini orang macam apa...? `
-`.........Aku hanya tau seperti apa Maria enam tahun lalu, ketika dia berusia tiga tahun. `
+`.........Aku hanya tahu seperti apa Maria enam tahun lalu, ketika dia berusia tiga tahun. `
 `Dulu dia polos dan patuh, ...anak baik. `
 `Maria yang baru enam tahun kemudian dan Maria yang kukenal...seakan tidak nyambung. `
 `...Sebenarnya siapa dia, ...“penyihir” yang menyebut dirinya Maria ini...? `

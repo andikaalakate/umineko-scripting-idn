@@ -41,11 +41,11 @@
 `...Kalau dia menginginkan korban, masih banyak orang lain yang bisa dipilih... `
 `...Kenapa, ...kenapa...?!" `
 `"...Itu tidak lebih dari sekadar nasib buruk. `
-`...Kalau kita kurang beruntung, kau atau aku mungkin yang terbaring di luar sana menggantikan Shannon. `
+`...Kalau kita kurang beruntung, kau atau saya mungkin yang terbaring di luar sana menggantikan Shannon. `
 `Atau bisa saja orang lain yang sama sekali berbeda. `
 `...Semua diserahkan pada takdir." `
 `"Genji-sama, `
-`......anda bilang pintu kamar Madam ternodai dengan sesuatu seperti darah, bukan...? `
+`......Anda bilang pintu kamar Madam ternodai dengan sesuatu seperti darah, bukan...? `
 `Zat yang sama dengan yang dilukiskan di pintu gudang?" `
 `"...Benar. `
 `...Itu adalah tanda yang tidak menyenangkan. `
@@ -106,7 +106,7 @@
 `...Dalam ekspresinya tampak samar-samar tekad bahwa ia telah memutuskan sesuatu. `
 `...Sepertinya ia tidak berniat menyembunyikannya. `
 `"......Saya bisa memberitahumu tentang itu. `
-`...Kanon hanya ragu karena anda mungkin akan salah paham, Battler-sama..." `
+`...Kanon hanya ragu karena Anda mungkin akan salah paham, Battler-sama..." `
 `"Ragu, ya? Itu tidak terlalu jantan. `
 `Apa pun yang kalian bicarakan, rasanya lebih tidak enak kalau disembunyikan. `
 `...Ceritakan saja. `
@@ -123,10 +123,10 @@
 `...Katanya itu cerita yang dibuat Nenek atau siapa pun untuk menjauhkan orang dari hutan berbahaya. `
 `...Apakah itu salah?" `
 `"......Tidak, ...itu tidak salah. `
-`Seperti yang anda katakan. `
+`Seperti yang Anda katakan. `
 `{f:5:Beatrice} adalah penyihir yang berdiam di hutan Rokkenjima." `
 `"...Battler-sama, `
-`......saya tidak berharap anda langsung percaya, `
+`......saya tidak berharap Anda langsung percaya, `
 `...tetapi {f:5:Beatrice}-sama memang ada. `
 `...Beliau adalah orang sungguhan, yang memberikan sejumlah besar emas kepada Tuan Besar dan yang bekerja di sisinya selama bertahun-tahun." `
 `"Hah...? `
@@ -178,7 +178,7 @@
 `"...Battler-sama, {f:5:Beatrice}-sama sudah tiba. `
 `Kata-kata seperti itu mungkin tidak bijak." `
 `"{f:5:Beatrice}-sama tidak suka bila dirinya dihina. `
-`...Jika anda meragukan keberadaannya, anda pasti akan menemui bencana." `
+`...Jika Anda meragukan keberadaannya, Anda pasti akan menemui bencana." `
 `"Battler-san, ...kau mungkin merasa topik ini tidak menyenangkan. `
 `Tapi kau tahu? `
 `{f:5:Beatrice}-sama memang "ada"." `
@@ -356,7 +356,7 @@
 `...Bukan, maksudku bukan saat perasaannya tersakiti, `
 `aku bicara soal dia punya kepribadian ganda atau semacamnya." `
 `"Ya, itu memang kadang terjadi juga. `
-`......Hal yang dilakukan Maria waktu bicara tentang lingkaran sihir itu memang muncul sekali-sekali. `
+`......Hal yang dilakukan Maria waktu bicara tentang Magic Circle itu memang muncul sekali-sekali. `
 `Seram sih." `
 `Sepertinya Jessica sudah beberapa kali melihat sosok Maria yang "Kihihihihihi" itu. `
 `Aku hanya kebetulan mendapati pada saat yang buruk...dan lumayan kaget melihatnya pertama kali... `
@@ -377,9 +377,9 @@
 `sebenarnya bisa dilihat sebagai anak-anak manis yang sedang mencari jati diri, kalau dilihat dari sisi ini. `
 `...Yah, aku memang sok-sokan ceramah begini seakan pintar, tapi sebenarnya aku cuma dapat dari George-aniki. `
 `Aku sendiri salah satu dari cowok memalukan itu yang merasa keren kalau berlagak brengsek kecil... `
-`Yah, itu saat aku ada di usia dimana kau mencoba pamer di depan lawan jenis. `
+`Yah, itu saat aku ada di usia di mana kau mencoba pamer di depan lawan jenis. `
 `"Ciri utama masa pertumbuhan terletak pada dorongan untuk melepaskan diri dari kehidupan sebagai anak-anak, seperti anak ayam yang mencoba memecahkan cangkang telurnya. `
-`Apa kau tau apa yang membedakan anak-anak dan orang dewasa?" `
+`Apa kau tahu apa yang membedakan anak-anak dan orang dewasa?" `
 `"Umur? `
 `Atau maksudmu ukuran?" `
 `"Bukan, pengalaman. `
@@ -392,7 +392,7 @@
 `"...Aku paham. `
 `Ini soal pengetahuan dan pengalaman. `
 `...Yah, kurasa kau benar, memang tidak ada alasan untuk menghormati seseorang hanya karena umurnya kalau dia cuma menyia-nyiakan hidupnya." `
-`"Karena itu, saat masa dimana mereka mencoba memisahkan diri dari anak-anak lain, mereka juga mencoba mengambil sifat-sifat berbeda dari orang-orang di sekitar mereka. `
+`"Karena itu, saat masa di mana mereka mencoba memisahkan diri dari anak-anak lain, mereka juga mencoba mengambil sifat-sifat berbeda dari orang-orang di sekitar mereka. `
 `Dan kalau pengetahuan dan pengalamanlah yang membedakan anak-anak dan orang dewasa..." `
 `"......Aku paham, kalau mereka tahu sesuatu yang tak seorang pun tahu, itu menjadi bagian dari identitas mereka." `
 `"Kau tahu, saat aku SD, aku mempelajari hal-hal yang tak seorang pun tahu, `
@@ -415,7 +415,7 @@
 `...Memang sifatku begitu, kalau aku tak bisa belajar dengan baik, setidaknya aku bisa membalas mereka lewat olahraga. `
 `...Aku paham sekarang, jadi aku memang melewati masa pertumbuhan yang wajar." `
 `"Kurasa anak laki-laki memang cenderung lebih fokus ke hal-hal fisik. `
-`Tapi apa kau tau? Anak perempuan seusia itu cenderung lebih fokus ke hal-hal mental, spiritual. `
+`Tapi apa kau tahu? Anak perempuan seusia itu cenderung lebih fokus ke hal-hal mental, spiritual. `
 `...Aku yakin ada kelompok anak perempuan di kelasmu yang sangat tertarik dengan ramalan dan kepekaan spiritual mereka." `
 `"Ya, ya! Memang ada! `
 `Mereka akan datang padaku, menanyakan zodiakku dan golongan darahku! Lalu mereka akan tertawa "Aah, aku sudah duga, *cekikikan*cekikikan*!" `
@@ -559,7 +559,7 @@
 `"...Benar. `
 `Aku pernah mendengar, kalau tepat sebelum aku mulai bekerja di sini, `
 `seseorang yang berbicara buruk tentang {f:5:Beatrice}-sama jatuh dari tangga dan berhenti setelah mendapat cedera besar di punggungnya. `
-`Karena itulah, ada rumor diantara para pelayan kalau kemarahan {f:5:Beatrice}-sama telah menimpa orang itu..." `
+`Karena itulah, ada rumor di antara para pelayan kalau kemarahan {f:5:Beatrice}-sama telah menimpa orang itu..." `
 `"...Kalau kau tidak menghormatinya, kau akan mendapat murkanya dan terluka. `
 `...Jadi, bagi para pelayan, keberadaan {f:5:Beatrice} `
 `sama dapat dipercayanya dengan cerita kalau, jika kau mengusili {c:86EF9C:Inari‐san}, kau akan dikutuk oleh {c:86EF9C:kitsune}. `
@@ -754,7 +754,7 @@
 `......Kalau begitu, pertanyaannya adalah, `
 `...apakah semua ini pesan yang ditujukan pada Kakek?" `
 `Dengan kata lain, pembunuhan-pembunuhan ini adalah ancaman terhadap Kakek. `
-`...Jika dia tidak memberitahu pelaku di mana emas itu, anggota keluarganya akan dibunuh satu per satu. `
+`...Jika dia tidak memberi tahu pelaku di mana emas itu, anggota keluarganya akan dibunuh satu per satu. `
 `Bagaimana kalau bukan hanya kita yang dipaksa memecahkan teka-teki ini...? `
 `...Bagaimana kalau Kakek juga begitu?! `
 `Jika kau memikirkannya seperti itu, itu menjelaskan hilangnya Kakek secara misterius. `
@@ -767,7 +767,7 @@
 `"*cekikikan* `
 `Kedengarannya menarik. `
 `...Jadi Kakek dikurung di suatu tempat, `
-`dan pelaku berkata kita akan dibunuh satu per satu jika dia tidak memberitahu mereka di mana emas itu?" `
+`dan pelaku berkata kita akan dibunuh satu per satu jika dia tidak memberi tahu mereka di mana emas itu?" `
 `"Sakit rasanya membayangkan bagaimana kau bisa menganggap itu menarik...!" `
 `Bibi Natsuhi menatapnya tajam, tapi Bibi Eva hanya tersenyum tenang. `
 `"......Karena kita masih belum melihatnya setelah sekian lama, aku rasa hampir pasti Kakek sudah terseret dalam kejahatan ini. `
@@ -785,10 +785,10 @@
 `"...Hei, Genji-san, `
 `aku yakin polisi akan memeriksa ruang kerja Ayah dengan teliti. `
 `...Jika ada sesuatu yang tersembunyi di sana, itu akan terungkap juga. `
-`......Jadi mungkin lebih baik kalau kau beritahu kami tentang itu di sini, sekarang." `
+`......Jadi mungkin lebih baik kalau kau beri tahu kami tentang itu di sini, sekarang." `
 `"......Apa maksudmu?" `
 `"Sederhana saja. `
-`......Ruang kerja Ayah adalah ruangan tertutup, tanpa jalan masuk atau keluar kecuali dengan kunci itu, benar? `
+`......Ruang kerja Ayah adalah Locked Room, tanpa jalan masuk atau keluar kecuali dengan kunci itu, benar? `
 `Aku ingin memastikan apakah itu benar. `
 `Ada satu pintu masuk ke ruang kerja Ayah. `
 `Bagaimana dengan jendelanya? `
@@ -806,7 +806,7 @@
 `tapi untuk sementara ia menutup mulutnya dan menunggu jawaban Genji. `
 `...Aku tak bisa menahan diri merasa agak tidak nyaman. `
 `Kenapa dia terus-menerus membicarakan pintu tersembunyi...?? `
-`"Kau juga, Kanon-kun, Kumasawa-san. Kalau kalian tahu, maukah kalian memberitahu aku? `
+`"Kau juga, Kanon-kun, Kumasawa-san. Kalau kalian tahu, maukah kalian memberi tahu aku? `
 `Jika ada, lebih baik kalian katakan saja. `
 `...Kalau tidak, seseorang tertentu mungkin akan terpojok dalam sekejap. `
 `...Jika kita menganggap ada pintu tersembunyi, maka argumenku akan sia-sia." `
@@ -846,9 +846,9 @@
 `Apa hubungannya itu dengan semua ini?" `
 `"Dan kapan waktu berikutnya kau pergi mengunjungi ruang kerja Ayah? `
 `Itu setelah kita menemukan mayat Nii-san dan yang lainnya, bukan? `
-`Bersamaku, kau naik ke ruang kerja untuk melaporkan itu, dan kita mendapati bahwa beliau tidak ada di sana. `
-`......Ngomong-ngomong, Nee-san. `
-`"Pada saat itu, ketika kau akan masuk ke ruang kerja Ayah, apakah kau menyadari sesuatu?" `
+`Bersamaku, kau naik ke ruang kerja untuk melaporkan itu, dan kita mendapati bahwa beliau tidak ada di sana." `
+`"......Ngomong-ngomong, Nee-san. `
+`Pada saat itu, ketika kau akan masuk ke ruang kerja Ayah, apakah kau menyadari sesuatu?" `
 `"......Menyadari sesuatu? `
 `...Apa maksudmu?" `
 `"Ayolah. `
@@ -1000,7 +1000,7 @@
 `Bukan berarti Bibi Natsuhi benar-benar memegang senjata itu dalam keadaan siap dan mengancam siapa pun. `
 `Namun, karena diprovokasi oleh Bibi Eva, dia benar-benar mengangkatnya siap menembak! `
 `...Tidak mengherankan, begitu sampai pada tahap ini, Jessica dan Genji-san mencoba menghentikannya. `
-`"...Nyonya, tolong, tenangkan diri anda...!" `
+`"...Nyonya, tolong, tenangkan diri Anda...!" `
 `"Ibu, kau tidak berbohong! `
 `Jadi tidak ada alasan bagimu untuk mendengarkan ini!!" `
 `"...Tenanglah, Natsuhi-san. `
@@ -1014,13 +1014,13 @@
 `...Jendela tertutup rapat dari dalam. `
 `Hal yang sama juga berlaku untuk pintunya, bukan? `
 `...Pagi ini, jika kau benar-benar bertemu dengan Ayah, `
-`...maka kau harus menjelaskan bagaimana Ayah bisa menghilang dari skenario kamar tertutup 'pintu yang tak bisa dibuka' ini. `
+`...maka kau harus menjelaskan bagaimana Ayah bisa menghilang dari skenario Locked Room 'pintu yang tak bisa dibuka' ini. `
 `Kalau tidak, itu berarti kau berbohong juga, bukan?" `
 `"Sejauh mana kau berencana mengejekku...?!!!" `
 `"Kalau kau ingin melawan, silakan!! `
 `Itu benar, coba jelaskan di sini, sekarang juga. `
 `Kalau kau bisa, aku akan minta maaf karena sudah mencurigaimu. `
-`Bagaimana Ayah bisa keluar dari ruangan tertutup itu?!!" `
+`Bagaimana Ayah bisa keluar dari Locked Room itu?!!" `
 `"Aku tidak bisa menjelaskan, dan aku juga tidak perlu melakukannya!!" `
 `"Begitukah? `
 `Kalau begitu biar aku yang menjelaskannya. `
@@ -1055,12 +1055,12 @@
 `......Hmmmm. `
 `...Sepertinya kita sudah mendapat pandangan semua orang sekarang. `
 `"Ihihihi. `
-`...Tidak ada gunanya. {i:Tidak ada gunanya,} `
+` ...Sama sekali tidak berguna. {i:Sama sekali tidak berguna},`
 `Bibi Eva." `
-`"...A-Apa maksudmu, 'tidak ada gunanya'...?" `
+`"...A-apa maksudmu 'sama sekali tidak berguna', Battler..."`
 `Jessica menatapku, menggantung pada setiap kata yang kuucapkan. `
 `Ekspresi Bibi Eva tetap percaya diri seperti biasa. `
-`"...Tidak ada gunanya, katamu? Apa maksudnya? `
+`"......Sama sekali tidak berguna, katamu? Apa maksudnya?`
 `Battler-kun, `
 `katakan padaku." `
 `"Kau hanya yakin itu Bibi Natsuhi...karena kau hanya melihat kasus ini dari satu sudut. `
@@ -1079,7 +1079,7 @@
 `Itu mustahil bagi orang lain. `
 `Strukku membuktikan itu, bukan? `
 `Setelah pertama kali dia mengunjungi ruang kerja itu, `
-`dan sampai kedua kalinya ketika kita mengunjunginya bersama, ruang kerja itu adalah kamar tertutup sempurna, dan ketika segel kamar tertutup itu dibuka, dia sudah hilang! `
+`dan sampai kedua kalinya ketika kita mengunjunginya bersama, ruang kerja itu adalah Locked Room sempurna, dan ketika segel Locked Room itu dibuka, dia sudah hilang! `
 `Kalau itu tidak membuktikan dia pelakunya, trik apa yang bisa mereka gunakan?!" `
 `"Seperti yang kukatakan, Bibi Eva, hanya 65 poin. `
 `Jadi, mari kita coba 'membalik papan catur', bagaimana? `
@@ -1088,9 +1088,9 @@
 `"Pintunya ada struk yang terselip, jadi tidak bisa digunakan. `
 `Dia juga tidak bisa keluar lewat jendela, karena kau tidak bisa menguncinya dari luar, dan ketika Bibi Eva mengunjungi ruang kerja, kau memastikan kalau itu terkunci. `
 `Jadi jendela juga tidak digunakan. `
-`Pada titik itu, ruang kerja benar-benar kamar tertutup. `
+`Pada titik itu, ruang kerja benar-benar Locked Room. `
 `Kita harus menerima itu! `
-`Namun, ruang kerja itu tidak tetap sebagai kamar tertutup selamanya. `
+`Namun, ruang kerja itu tidak tetap sebagai Locked Room selamanya. `
 `Begitu segel yang dibuat oleh struk itu dilepas, maka mungkin bagi seseorang untuk kabur lewat pintu." `
 `"...Dengan kata lain, pertanyaannya bukan bagaimana Bibi Natsuhi membuat Kakek menghilang. `
 `...Kita harus memikirkan bagaimana dia bisa melarikan diri!!" `
@@ -1100,8 +1100,8 @@
 `"Bibi Eva, bahkan kau tidak memeriksa sejauh itu, kan? `
 `Lalu kalian berdua turun kembali lewat tangga, mengira dia tidak ada di sana." `
 `Pada saat itu, struknya sudah hilang! `
-`Dengan kata lain, kalau Kakek bersembunyi di kamarnya sepanjang waktu saat itu masih kamar tertutup... `
-`dan kabur setelah membiarkan kalian berdua melewatinya, kita bisa membongkar kamar tertutup ini!!" `
+`Dengan kata lain, kalau Kakek bersembunyi di kamarnya sepanjang waktu saat itu masih Locked Room... `
+`dan kabur setelah membiarkan kalian berdua melewatinya, kita bisa membongkar Locked Room ini!!" `
 `A-Apa yang kau bicarakan?! `
 `Kenapa Ayah harus kabur dari kamar dengan cara yang aneh begitu?! `
 `Jangan konyol!" `
@@ -1115,7 +1115,7 @@
 `Kalau kau mau ambil jalan itu, kenapa tidak biarkan aku, `
 `Ushiromiya Battler, membalik papan catur sekali lagi?!! `
 `Bibi Eva, menurut argumenmu sendiri, `
-`...kau harus menjelaskan pada kami kenapa kau dan Paman Hideyoshi tidak mungkin membunuh keenam orang itu tadi malam lalu dengan santai kembali ke Guest House...!" `
+`...kau harus menjelaskan pada kami kenapa kau dan Paman Hideyoshi tidak mungkin membunuh keenam orang itu tadi malam lalu dengan santai kembali ke guesthouse...!" `
 `Kau sudah berusaha memaksa Bibi Natsuhi menjelaskan. `
 `Jadi aku yakin kau juga bisa membuktikan ketidakbersalahanmu sendiri, kan?! `
 `Apalagi sekarang ketika seluruh kekayaan Kakek tiba-tiba jatuh begitu saja ke tanganmu!!" `
@@ -1212,11 +1212,11 @@
 `...Jangan lupakan itu. `
 `Dan cobalah berpikir lebih dalam tentang apa artinya sekali lagi, ya...?" `
 `"....................." `
-`Bibi Eva dan Paman Hideyoshi berdiri. `
-`Sepertinya mereka berencana meninggalkan ruang tamu. `
-`"Pada akhirnya, tidak ada gunanya bagi kita terus bermain detektif. `
-`Lagi pula, `
-`polisi yang akan mengungkap semuanya." `
+`"...................................."`
+`Bibi Eva dan Paman Hideyoshi berdiri.`
+`{n}Tampaknya mereka berencana meninggalkan ruang tamu.`
+`"Pada akhirnya, tak ada gunanya pula kita terus bermain detektif.`
+` Lagi pula, pada akhirnya polisi tetap akan mengungkap segalanya."`
 `......Benar. `
 `Bahkan jika kita tidak memainkan permainan detektif ini, topan akan berlalu, `
 `...dan ketika camar-camar yang riang itu kembali ke pelabuhan, semuanya akan terselesaikan dengan sendirinya. `
@@ -1227,7 +1227,7 @@
 `{i:ketika camar menangis}. `
 `"...Natsuhi nee-san, aku rasa kau tidak ingin melihat wajahku lagi? `
 `Aku juga begitu. `
-`...Jika aku ingat dengan benar, kemarin, kau sudah menyiapkan beberapa kamar untuk kami di mansion supaya kami tidak perlu kembali ke Guest House, bukan? `
+`...Jika aku ingat dengan benar, kemarin, kau sudah menyiapkan beberapa kamar untuk kami di mansion supaya kami tidak perlu kembali ke guesthouse, bukan? `
 `Masing-masing seharusnya punya kamar mandi dan toilet, juga kunci dan rantai untuk mengamankan pintu. `
 `Bahkan ada ranjang untuk berbaring, dan suamiku bisa menonton TV tanpa harus berebut dengan Maria-chan soal saluran mana yang ditonton, benar?" `
 `".................. `
@@ -1284,7 +1284,7 @@
 `Kihihihihihihihi, mengunci pintu itu tidak ada gunanya melawan seorang penyihir. `
 `...{f:5:Beatrice} akrab dengan semua 72 iblis. `
 `Peringkat ke-33, Gaap, memberi kekuatan untuk segera membawa orang yang diinginkan ke lokasi mana pun. `
-`...Baginya, membawa seseorang keluar dari ruangan terkunci bukanlah hal yang sulit, tahu? `
+`...Baginya, membawa seseorang keluar dari Locked Room bukanlah hal yang sulit, tahu? `
 `Kihihihihihihihihihihihihihihihihihi..." `
 `"Penyihir memang luar biasa. `
 `...Katakan padanya, jika dia ingin melakukan kejahatan lagi, lakukanlah dengan cara yang tidak mungkin dilakukan manusia, `

@@ -51,7 +51,7 @@
 `"......Mari kita ilustrasikan dengan permainan catur di sini. `
 `Kau menutup permainan dengan cukup baik, tapi aku tidak benar-benar melihatmu memojokkan rajaku." `
 `Pandangan Nanjo mengarah ke meja samping dengan set catur megah di atasnya. `
-`Dilihat dari posisi bidaknya, pertandingan sudah memasuki tahap akhir. `
+`Dilihat dari posisi Piece-nya, pertandingan sudah memasuki tahap akhir. `
 `Benteng dan gajah hitam menyerang jauh ke garis musuh. `
 `Raja putih sudah dikastel dan terpojok, sehingga bahkan pemula bisa melihat pertandingan akan segera berakhir. `
 `Setiap kali Nanjo datang untuk pemeriksaan medis, mereka berdua akan membuat beberapa langkah. `
@@ -482,8 +482,8 @@
 `Tinggiku sekarang berapa?!" `
 `Maria meniru pertanyaan Paman Hideyoshi sambil menengadah ke ibunya. `
 `Sepertinya dia tidak ingat tinggi badannya sendiri. `
-`{n}Pasti lagi masa pertumbuhan nih, tiap bulan berubah. `
-`Beberapa tahun lagi pasti sudah kelihatan feminin. `
+`{n}Tampaknya ia memang sedang berada di tengah masa pertumbuhan, sehingga tingginya terus berubah setiap bulan.`
+`Beberapa tahun lagi barangkali sudah terlihat anggun layaknya perempuan.`
 `"Umm, ...terakhir diukur berapa ya...? `
 `Kamu tuh makin besar aja. `
 `Benar kan?" `
@@ -522,7 +522,7 @@
 `Paman yang anak... `
 `...?? `
 `...Uuuu!!" `
-`Suara "uu" itu pasti tanda otaknya error, tidak paham penjelasan ribet tadi. `
+`Suara "uu" itu agaknya bunyi otaknya yang macet karena tak sanggup mencerna penjelasan rumit barusan.`
 `Sepertinya terlalu rumit buatnya. `
 `"Maria-chan. `
 `Ini Battler-kun. `

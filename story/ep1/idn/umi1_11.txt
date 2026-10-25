@@ -47,10 +47,10 @@
 `"Kalau kau mencari Natsuhi nee-san, dia pergi menemui Ayah. `
 `Mungkin sebentar lagi dia kembali. `
 `...Ada apa, Kumasawa-san?" `
-`"I‐itu adalah `
-`.........di ruang makan, ......darah, .........darah...! `
-`Semua orang memikirkan hal yang sama. `
-`"Semoga aku salah dengar." `
+`"I-itu adalah, .........di ruang makan, ......darah, .........darah...!"`
+`Semua orang di ruang tamu menoleh mendengarkan.`
+`Semua orang memikirkan hal yang sama.`
+` ...“Semoga aku salah dengar.”`
 `...Sebuah wadah hanya dapat menampung begitu banyak, `
 `...dan tak seorang pun di sini mampu menanggung tragedi lainnya. `
 `Jadi mereka semua memikirkannya. `
@@ -227,7 +227,7 @@
 `Wajah mereka menunjukkan bahwa orang-orang yang paling mengenal Kinzo...menyadari lebih dari siapa pun betapa mustahilnya dia meninggalkan kamarnya. `
 `".........Bahkan kami tidak tahu." `
 `"...Seperti yang kalian semua tahu, di dalam ruang kerjanya, Tuan Besar memiliki segalanya mulai dari tempat tidur sampai kamar mandi. `
-`Aku tidak bisa membayangkan dia meninggalkan ruangan itu kecuali untuk alasan yang sangat penting." `
+`Saya tidak bisa membayangkan dia meninggalkan ruangan itu kecuali untuk alasan yang sangat penting." `
 `"............Kalau begitu, apa? `
 `Bukankah wajar menganggap salah satu dari 'alasan penting' itu telah terjadi...?!" `
 `"Kita masih belum bisa memastikan itu! `
@@ -332,11 +332,11 @@
 `......Dia... `
 `bertanya apakah tidak apa-apa baginya untuk dekat dengan seseorang, `
 `...meskipun dia hanya seorang pelayan. `
-`...Dia bertanya tentang hal-hal apa yang disukai anak laki-laki, `
-`jenis pakaian apa yang harus dia pakai untuk membuat mereka senang, `
-`banyak hal seperti itu. `
-`.........Hmm, yah, bisa dibilang aku merasa iri mendengarnya berkata begitu." `
-`"......Jadi kemudian dia diberi cincin pertunangan, `
+`...Dia bertanya hal-hal apa yang disukai anak laki-laki, pakaian seperti apa yang harus dia pakai supaya mereka senang, `
+`dan banyak hal seperti itu. `
+`......Bagaimana mengatakannya, ya... Yah, aku merasa iri mendengarnya berkata begitu." `
+`"......Jadi semua itu... lalu tepat setelah diberi cincin pertunangan... `
+`tahu-tahu... `
 `...dan semuanya berakhir begitu saja?" `
 `"......Aku tahu orang menghargai sesuatu dengan cara berbeda. `
 `......Tapi dilamar oleh seorang pria, `
@@ -349,8 +349,8 @@
 `".........................................." `
 `...George-aniki menghela napas panjang, tanpa mengangkat kepalanya... `
 `...Atau mungkin air mata telah menggenang di matanya. `
-`"......Sepertinya Shannon sedang bertugas di Guest House tadi malam. `
-`...Tapi... karena dia terlalu malu untuk kembali ke Guest House bersamaku, `
+`"......Sepertinya Shannon sedang bertugas di guesthouse tadi malam. `
+`...Tapi... karena dia terlalu malu untuk kembali ke guesthouse bersamaku, `
 `...dia pergi ke mansion." `
 `"...Pikirkan bagaimana perasaan Shannon saat itu. `
 `...Saat menerima cincin pertunangan, meski sudah diberi peringatan sebelumnya, sangat wajar kalau jadi begitu bersemangat hingga pikiran kosong. `
@@ -484,7 +484,7 @@
 `Memang harus begitu, kan? `
 `Mereka harus menyerang empat orang di ruang makan dan membunuh mereka, menyeret total enam jasad sampai ke gudang di luar taman mawar, dan menyiapkan riasan menjijikkan itu serta grafiti di pintu gulung. `
 `......Tidak mungkin seorang pelaku tunggal bisa melakukan semua itu sendirian, kan?" `
-`Itu masuk akal. `
+`Itu mustahil. `
 `Mungkin memang bisa dilakukan oleh satu orang jika punya cukup waktu, tapi itu akan memakan waktu sangat lama. `
 `Aman untuk mengasumsikan bahwa cukup banyak orang yang terlibat. `
 `"...............Hoo. `
@@ -504,7 +504,7 @@
 `Namun, pelaku hanya akan menyerah jika tidak ada cara bagi mereka untuk melawan. `
 `Para pelaku di balik kejahatan di pulau ini jauh dari kata tak berdaya... `
 `dan bahkan mungkin sanggup membantai semua orang yang tersisa di sini. `
-`...Dan di atas itu semua, pulau ini seperti sebuah ruangan tertutup raksasa, terputus dari dunia luar oleh topan, `
+`...Dan di atas itu semua, pulau ini seperti sebuah Locked Room raksasa, terputus dari dunia luar oleh topan, `
 `sehingga mereka punya waktu sehari penuh, sampai besok, untuk membunuh, merencanakan, dan menyamarkan diri... `
 `Singkatnya, ini bukan suasana aman di mana kami bisa melangkah jauh hanya dengan bermain jadi detektif... `
 `Sebaliknya, kami berada di tahap di mana kami harus sangat ketakutan, karena bermain jadi detektif mungkin akan membuat para pelaku tidak senang... `
@@ -614,14 +614,14 @@
 `Tapi aku tidak tahu sampai jam berapa itu berlangsung. `
 `Aku dan suamiku sudah bangun pagi hari itu. `
 `Kami sangat mengantuk, dan lewat sedikit tengah malam, mereka membiarkan kami pergi. `
-`Kami lalu kembali ke Guest House dan beristirahat di sana." `
+`Kami lalu kembali ke guesthouse dan beristirahat di sana." `
 `"...Apakah ada orang selain Paman Hideyoshi yang bisa membuktikan itu? `
 `Tunggu, bukan berarti aku mencurigaimu atau semacamnya, ya? `
 `Hihihi!" `
 `"Oh, kau yakin akan itu? `
 `*cekikikan* `
-`Aku tidak tahu apakah itu bisa dihitung sebagai bukti, tapi ketika kami kembali ke Guest House, kami disambut oleh Genji-san, yang menanyakan apakah kami memerlukan handuk. `
-`Kupikir itu cukup untuk membuktikan bahwa kami kembali ke Guest House sedikit lewat tengah malam. `
+`Aku tidak tahu apakah itu bisa dihitung sebagai bukti, tapi ketika kami kembali ke guesthouse, kami disambut oleh Genji-san, yang menanyakan apakah kami memerlukan handuk. `
+`Kupikir itu cukup untuk membuktikan bahwa kami kembali ke guesthouse sedikit lewat tengah malam. `
 `...Meskipun, kalau teoriku benar, para pelayan semuanya bersekongkol, dan itu sebenarnya tidak akan menjadi alibi yang kuat." `
 `"Hei, kau benar juga. `
 `Berarti sekarang aku sedang bermain detektif bersama pelaku aslinya, ya? `
@@ -650,7 +650,7 @@
 `...Atau justru...... `
 `Bibi Eva tidak mau bicara lebih jauh, jadi aku menyilangkan tangan dan menuju ke jendela untuk menenangkan kepalaku sedikit. `
 `Saat aku melihat ke ruang tamu, aku melihat George-aniki dan yang lainnya berkumpul, berbicara. `
-`...Sepertinya mereka sedang membicarakan lingkaran sihir yang telah digambar di pintu gulung itu. `
+`...Sepertinya mereka sedang membicarakan Magic Circle yang telah digambar di pintu gulung itu. `
 `Saat Paman Hideyoshi mengingat kembali waktu itu, dia mulai menggambar bentuknya di pinggir buku catatan Maria. `
 `...Begitu ya, karena Maria adalah orang yang pengetahuannya tentang hal-hal gaib hanya kalah dari Kakek, dia mungkin mengerti artinya. `
 `"Hmmm, kurasa itu mungkin sesuatu seperti ini! `
@@ -690,7 +690,7 @@
 `Memang benar ada desain seperti itu. `
 `Apakah itu berarti ini ada hubungannya dengan Jerman?" `
 `"Salib Jerman awalnya adalah lambang dari sebuah ordo ksatria religius dan dimaksudkan untuk melindungi para peziarah yang bepergian ke tempat suci..." `
-`"...Jadi dengan kata lain, lingkaran sihir ini mungkin punya makna religius...? `
+`"...Jadi dengan kata lain, Magic Circle ini mungkin punya makna religius...? `
 `Ini mulai terdengar seperti omong kosong..." `
 `Saat aku melihat ke arah mereka semua, bersiap untuk ikut dalam pembicaraan, ...sesuatu membuatku terkejut. `
 `Maria tersenyum, ...ekspresi yang menyeramkan dan sulit dimengerti di wajahnya. `
@@ -708,12 +708,12 @@
 `Sementara semua orang sibuk ketakutan setengah mati, Maria terus tertawa cekikikan dengan senangnya sendirian... `
 `Setelah beberapa saat, tawa itu tiba-tiba terhenti begitu saja. `
 `Namun ekspresinya masih terlihat seperti milik seseorang yang sama sekali berbeda dari Maria. `
-`"Ini adalah lingkaran sihir matahari ketujuh. `
+`"Ini adalah Magic Circle matahari ketujuh. `
 `...Tulisan-tulisannya ditulis dalam bahasa Ibrani. `
 `Beri aku." `
 `"Ah, ...baik." `
 `Maria merebut alat tulis dari tangan Hideyoshi yang tertegun. `
-`Lalu dia mulai menggambar lingkaran sihir lain dengan gerakan cepat, tepat di sebelah yang digambar Hideyoshi... `
+`Lalu dia mulai menggambar Magic Circle lain dengan gerakan cepat, tepat di sebelah yang digambar Hideyoshi... `
 `"...Lihat? `
 `Bentuknya kira-kira seperti ini, kan?" `
 `"Y-Ya... `
@@ -746,8 +746,8 @@
 `Untuk beberapa saat, semua orang, termasuk aku, kehilangan kata-kata. `
 `...Tak lama kemudian, George-aniki sadar dan perlahan berhasil berbicara. `
 `"...Itu luar biasa. Aku terkejut... `
-`...Jadi, apa arti lingkaran sihir ini?" `
-`"Ini adalah lingkaran sihir untuk meminjam kekuatan matahari. `
+`...Jadi, apa arti Magic Circle ini?" `
+`"Ini adalah Magic Circle untuk meminjam kekuatan matahari. `
 `......Barangsiapa mengenakannya sebagai jimat yang digambar dengan emas akan mampu membebaskan diri dari ikatan penjara manapun dan menerima kekuatan untuk meraih kebebasan." `
 `"...Membebaskan diri dari ikatan... `
 `...dan meraih kebebasan...? `
@@ -761,12 +761,12 @@
 `"Tapi aku benar-benar tidak mengerti... `
 `Apa hubungannya ini dengan keenam mayat itu? `
 `...Alih-alih dibebaskan, mereka dibunuh dan dijejalkan ke dalam gudang, bukan?!" `
-`"Bukan seperti lingkaran sihir itu digambar untuk mereka. `
-`Keenamnya ada di sana demi lingkaran sihir itu. `
+`"Bukan seperti Magic Circle itu digambar untuk mereka. `
+`Keenamnya ada di sana demi Magic Circle itu. `
 `Itu sungguh menyedihkan. `
 `...Kihihihihihihihihihihihihihihihihi." `
 `"Apa maksudmu...? `
-`Apa maksudmu saat kamu bilang keenam orang itu ada demi lingkaran sihir itu?" `
+`Apa maksudmu saat kamu bilang keenam orang itu ada demi Magic Circle itu?" `
 `Maria mengangkat jari telunjuknya dan menggerakkannya seolah mengejek kami. `
 `"Itu tertulis di sekeliling lingkarannya. `
 `Tidak bisakah kau membacanya? `
@@ -779,14 +779,14 @@
 `......Aku sama sekali tidak mengerti apa yang kamu bicarakan." `
 `"............Kamu bilang kalau... `
 `mereka adalah tumbal manusia?" `
-`Jika apa yang baru saja dibacakan Maria adalah bagian penting dari lingkaran sihir, `
-`...maka itu mengatakan bahwa tumbal harus dipersembahkan agar lingkaran sihir ini efektif. `
-`...Jadi, tumbal manusia telah dipersembahkan di dalam gudang tempat lingkaran sihir itu digambar...... `
+`Jika apa yang baru saja dibacakan Maria adalah bagian penting dari Magic Circle, `
+`...maka itu mengatakan bahwa tumbal harus dipersembahkan agar Magic Circle ini efektif. `
+`...Jadi, tumbal manusia telah dipersembahkan di dalam gudang tempat Magic Circle itu digambar...... `
 `Sesaat kemudian, semua orang sepertinya sampai pada kesimpulan yang sama. `
 `...Beberapa orang terkejut, dan yang lain memuntahkan kata-kata bahwa ini gila sambil menepuk lutut mereka... `
 `...Ini mulai menjadi sangat mengerikan. `
 `...Dan kami tidak bisa menerimanya atau memahaminya. `
-`...Aku tidak peduli lingkaran sihir atau kutukan macam apa yang dipercayai orang lain, `
+`...Aku tidak peduli Magic Circle atau kutukan macam apa yang dipercayai orang lain, `
 `Aku tidak akan cari gara-gara dengan mereka. `
 `...Tapi apakah mereka benar-benar membunuh Ayah dan yang lainnya sebagai kurban untuk omong kosong seperti itu...?! `
 `Aku sama sekali tidak bisa menerima perasaan itu. `
@@ -800,7 +800,7 @@
 `Kalau kupikir kembali, surat itu adalah undangan dari penyihir. `
 `Penguasa pulau di malam hari telah mengundang kami, para penghuni siang, ke dunia lain. `
 `Telepon dan radio telah terputus dan pulau ini ditutup oleh topan, jadi sekarang kau benar-benar bisa menyebut tempat ini sebagai dunia lain yang terputus dari dunia nyata. `
-`...Ya, dengan keadaan pulau ini sekarang, adalah hal yang sepenuhnya normal bagi seorang penyihir untuk mengirimkan surat kepada kami dan bagi kurban manusia untuk dipersembahkan demi lingkaran sihir. `
+`...Ya, dengan keadaan pulau ini sekarang, adalah hal yang sepenuhnya normal bagi seorang penyihir untuk mengirimkan surat kepada kami dan bagi kurban manusia untuk dipersembahkan demi Magic Circle. `
 `......Lalu apa yang akan terjadi selanjutnya? `
 `Apakah beberapa orang aneh memakai topeng kambing akan mulai menari tarian Bon Festival atau semacamnya...?! `
 `...Aah, ini tidak ada harapan, tidak ada harapan, aku tidak mengerti... `
@@ -825,7 +825,7 @@
 `...Sungguh, kenapa aku bertindak sebodoh ini? `
 `Aku benar-benar terpancing. `
 `......Jangan coba-coba mempermainkanku, ini adalah dunia manusia. `
-`Aku tidak peduli pada penyihir, iblis, lingkaran sihir, dan kurban. `
+`Aku tidak peduli pada penyihir, iblis, Magic Circle, dan kurban. `
 `Manusia yang membunuh Ayah dan semua orang lainnya masih ada di pulau ini. `
 `Hanya itu saja, kan...?! `
 `Orang berikutnya yang mulai berbicara di dalam hatiku adalah Kyrie-san. `
@@ -868,23 +868,23 @@
 `Setelah memikirkan seperti ini, aku benar-benar ingin mengatakan kepada bajingan itu untuk berhenti meremehkanku. `
 `Siapa yang akan menari mengikuti irama itu? Kalau kau disuruh "Tolong takutlah", kau tidak bisa langsung bilang "Benarkah? Baiklah!" `
 `...Kalau seseorang memberi tahu Ushiromiya Battler yang hebat "pintu masuknya ada di sini", aku adalah tipe orang yang justru ingin menyelinap masuk lewat jendela! `
-`Hal berikutnya yang membuatku khawatir adalah lingkaran sihir yang disebut-sebut itu di pintu gulung. `
-`...Seperti yang diakui Maria, yang pengetahuannya tentang okultisme menyaingi Kakek, lingkaran sihir itu asli. `
+`Hal berikutnya yang membuatku khawatir adalah Magic Circle yang disebut-sebut itu di pintu gulung. `
+`...Seperti yang diakui Maria, yang pengetahuannya tentang okultisme menyaingi Kakek, Magic Circle itu asli. `
 `Mereka pasti menggambar benda itu di tengah kegelapan pekat, menghabiskan banyak waktu sambil memegang payung di satu tangan. `
 `Bukankah jumlah kerja keras dan perfeksionisme itu luar biasa? `
 `Tujuan apa yang pantas mendapatkan semua usaha itu? `
 `...Kalau kita mencari penggemar okultisme di mansion ini, kemungkinan besar, kita semua akan secara alami mencurigai Kakek. `
 `Apakah mereka ingin "membuat kita berpikir Kakek terlibat"? `
-`Tapi kalau itu saja tujuannya, mereka bisa saja menggambar coretan acak yang terlihat seperti lingkaran sihir. `
+`Tapi kalau itu saja tujuannya, mereka bisa saja menggambar coretan acak yang terlihat seperti Magic Circle. `
 `Bukan seolah kami, para amatir, bisa membedakan mana yang asli dan mana yang palsu. `
-`...Namun, lingkaran sihir ini asli, dan lebih dari itu, bahkan ditulis dalam bahasa Ibrani. `
-`......Jadi lingkaran sihir ini punya pesan... `
+`...Namun, Magic Circle ini asli, dan lebih dari itu, bahkan ditulis dalam bahasa Ibrani. `
+`......Jadi Magic Circle ini punya pesan... `
 `"yang hanya bisa dimengerti oleh seseorang yang punya pengetahuan tentang okultisme". `
 `Pesan adalah bentuk komunikasi. `
 `......Dengan mengirimkannya, mereka mengharapkan reaksi. `
 `...Reaksi? `
 `......Entah mengapa, sekarang kami tidak bisa menemukan Kakek. `
-`Aku tidak tahu bagaimana Kakek bisa menemukan lingkaran sihir di pintu gulung itu, `
+`Aku tidak tahu bagaimana Kakek bisa menemukan Magic Circle di pintu gulung itu, `
 `tapi apakah dia memilih untuk bersembunyi sebagai reaksi terhadap itu...? `
 `Tidak, apa itu jebakan untuk membuat kita mencurigai bahwa Kakek ikut terlibat? `
 `...Kau bisa menafsirkannya ke dua arah, sial, itu menyebalkan. `
@@ -991,7 +991,7 @@
 `pada dasarnya kau sedang mengatakan bahwa salah satu kerabat di sini, yang memiliki darah yang sama, adalah pelakunya. `
 `Jika itu terlalu tidak menyenangkan, akan jauh lebih nyaman untuk menerima saja tokoh dongeng seperti penyihir itu. `
 `.........Penyihir? `
-`Penyihir yang menggambar lingkaran sihir aneh dan mempersembahkan korban manusia? `
+`Penyihir yang menggambar Magic Circle aneh dan mempersembahkan korban manusia? `
 `Kalau aku bisa menerima omong kosong itu, ...aku akan bisa mempercayai semua orang di ruangan ini. `
 `Namun, akal sehat sialan menghalangi. `
 `...Terus mengulang bahwa penyihir tidak ada. `

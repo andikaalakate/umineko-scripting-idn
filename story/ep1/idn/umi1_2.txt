@@ -17,11 +17,11 @@
 `{n}Papan kecil diturunkan agar kami bisa turun.`
 `Satu per satu, orang tua kami keluar dari kapal.`
 `"Kalian pasti lelah setelah perjalanan panjang.`
-` Nyonya, izinkan aku membantu."`
+` Nyonya, izinkan saya membantu."`
 `"Terima kasih.`
 ` Sudah lama tidak bertemu, Gohda-san, bagaimana kabarmu?"`
 `"Terima kasih atas perhatianmu.`
-` Melayani adalah kehormatan bagiku."`
+` Melayani adalah kehormatan bagi saya."`
 `"Battler-kun, ini pertama kalimu bertemu Gohda-san kan?`
 ` Jika tidak salah, kamu belum bekerja di sini enam tahun lalu, benar?"`
 `"Benar.`
@@ -57,7 +57,7 @@
 ` Aku tidak mendengar suara burung camar."`
 `"Burung camar?`
 ` Burungnya?"`
-`Aku ingat setiap kali datang ke pulau ini, burung camar selalu menyambut kami dengan suara "nyaa nyaa" mereka yang riuh.`
+`Aku ingat setiap kali datang ke pulau ini, burung camar selalu menyambut kami dengan suara "nyawa nyawa" mereka yang riuh.`
 `Dan karena itu, setiap kali mendengar suara burung camar di tempat lain, aku merasa seperti sedang menuju konferensi keluarga.`
 `Kecuali bagian kecil pulau yang dihuni keluarga utama Ushiromiya, Rokkenjima dibiarkan tak terurus, tampaknya berubah menjadi surga bagi burung liar.`
 `Tampaknya beberapa tebing telah menjadi rumah bagi koloni burung camar besar, jadi pulau ini selalu penuh dengan mereka.`
@@ -155,7 +155,7 @@
 `Si tua brengsek itu memanggil kami untuk bergegas.`
 `{n}Lebih baik kami bergerak.`
 `Toh pembicaraan yang sama bisa dilanjutkan setelah barang-barang kami ada di kamar.`
-`"Kalau begitu, semuanya, aku akan memandu kalian ke Guest House tempat kalian akan menginap.`
+`"Kalau begitu, semuanya, saya akan memandu kalian ke guesthouse tempat kalian akan menginap.`
 ` Silakan, lewat sini."`
 `Gohda-san memanggil semua orang dan mulai memandu kami.`
 `{n}Kumasawa-san berada di barisan belakang.`
@@ -167,7 +167,7 @@
 `Tak lama kemudian, kami melihat tangga batu bergaya taman.`
 `...Ahhh, sekarang aku ingat jalannya dari sini.`
 `{n}Naiki ini, dan...`
-`Di puncak tangga batu, sebuah Guest House indah terlihat.`
+`Di puncak tangga batu, sebuah guesthouse indah terlihat.`
 `Fasadnya cantik, tentu saja, tapi lebih dari itu,`
 ` ......kami tak bisa tidak terpesona oleh kemegahan taman mawar indah yang terbentang di depannya.`
 `"Haah~!`
@@ -176,7 +176,7 @@
 `Saat mencapai puncak tangga batu, orang-orang yang disambut taman mawar mengungkapkan kekaguman mereka satu per satu.`
 `"Bukankah bunganya kurang semangat tahun ini?`
 ` Mungkin karena musim panas tidak cukup hangat."`
-`"Aku juga berpikir begitu.`
+`"Saya juga berpikir begitu.`
 ` Dibandingkan dengan mekarnya tahun lalu, sayang sekali tahun ini agak kurang."`
 `Meski begitu, itu adalah taman mawar yang menyenangkan.`
 `{n}Aku ingat jumlah mawar yang sangat banyak selalu menyambutku setiap tahun, bahkan lebih dari enam tahun lalu.`
@@ -278,7 +278,7 @@
 `"Aku tidak bermaksud seperti itu...`
 ` Aku hanya ingin kalian juga melihat taman lama yang lebih indah."`
 `"Kalau begitu, semuanya, silakan.`
-` Aku akan memandu kalian ke kamar sekarang."`
+` Saya akan memandu kalian ke kamar sekarang."`
 `Gohda-san memanggil semua orang untuk menanyakan apakah kami siap,`
 ` tapi hati kami sudah sepenuhnya direbut oleh taman mawar setelah setahun tidak bertemu, dan kami tidak mendengarkannya.`
 `Karena kami bukan grup turis, tidak ada jadwal ketat yang harus diikuti.`
@@ -334,8 +334,8 @@
 `"Um, uhh...!`
 ` Kalau tidak salah ingat, dia dua tahun lebih muda dari kita jadi...16, kan?"`
 `"............Ya, ...benar."`
-`Terlihat jika diberi pilihan, dia lebih memilih tidak memberitahu usianya.`
-`Keengganannya memberitahu usia mungkin karena takut akan diremehkan.`
+`Terlihat jika diberi pilihan, dia lebih memilih tidak memberi tahu usianya.`
+`Keengganannya memberi tahu usia mungkin karena takut akan diremehkan.`
 `...Aku ingat di usianya sekarang, aku juga benci ditanya usia oleh orang dewasa.`
 `...Aku paham, 16 tahun ya?`
 `{n}Usia yang cukup sensitif.`
@@ -364,7 +364,7 @@
 `Setelah memberi hormat seadanya lagi, dia berbalik dan kembali mendorong gerobak dorong.`
 `Tiba-tiba, gerobak itu oleng dan jatuh, menumpahkan muatannya.`
 `Kurasa roda tunggal gerobak itu tersangkut kerikil dan kehilangan keseimbangan.`
-`"Apa yang kamu lakukan...cepat, cepat bersihkan...!"`
+`"Apa yang Anda lakukan...cepat, cepat bersihkan...!"`
 `Gohda-san mendesaknya dengan suara rendah, seakan mengingatkan bahwa memalukan bagi pelayan terlihat ceroboh di depan tamu.`
 `Menunjukkan bahwa dia paham tanpa perlu diberitahu, Kanon-kun tanpa bicara memuat kembali barang-barang yang jatuh ke gerobak.`
 `Alat-alat kebun yang ringan seperti sekop tidak masalah, tapi dia tampak kesulitan mengangkat karung pupuk yang berat.`
@@ -398,7 +398,7 @@
 ` Seolah ulahmu tadi bisa ditebus semudah itu!`
 ` Ah-hah-hah-ha!`
 ` Nanti akan kuceritakan, Kanon-kun - Battler sangat lucu!"`
-`"Aku jatuh aku jatuh!!`
+`"Maria jatuh Maria jatuh!!`
 ` Uu-uu-uu!!!"`
 `Canda membuat pekerjaan terasa cepat, dan sebelum sadar semua barang sudah kembali dimuat ke gerobak.`
 `"............Maaf telah memperlihatkan pemandangan yang tidak pantas."`
@@ -430,10 +430,10 @@
 `"Sama seperti tahun lalu.`
 ` Saya akan memandu Anda.`
 ` Silakan, lewat sini."`
-`Kami menuju Guest House yang rapi dan elegan.`
+`Kami menuju guesthouse yang rapi dan elegan.`
 `{n}Ini akan menjadi tempat tinggal sementara kami untuk satu malam.`
 `".........................................."`
-`Dari balik pagar tanaman, Kanon mengawasi para tamu masuk ke Guest House.`
+`Dari balik pagar tanaman, Kanon mengawasi para tamu masuk ke guesthouse.`
 `Lalu, matanya tertuju pada karung pupuk berat yang ditumpuk di gerobak.`
 `Di pikirannya, dia terus mengulangi kesalahan tadi.`
 `{n}Battler, besar dan kuat, mengangkat karung yang tidak bisa dia angkat dengan mudah, seolah hanya bulu.`
@@ -445,20 +445,20 @@
 `........................"`
 `Kanon menunduk, sedikit menggigit bibir bawahnya...`
 `"Aku ingat taman mawar, tapi...`
-`Aku tidak ingat Guest House ini sama sekali.`
+`Aku tidak ingat guesthouse ini sama sekali.`
 ` Dibangun baru-baru ini ya?"`
-`"Toraian" (Rumah Tamu) tertulis di tiang gerbang, tapi karena semua menyebutnya Guest House, aku ikut saja.`
-`Guest House bergaya Barat yang masih baru ini berdiri menghadap taman mawar, dengan desain megah yang selaras dengan taman.`
+`"Toraian" (Rumah Tamu) tertulis di tiang gerbang, tapi karena semua menyebutnya guesthouse, aku ikut saja.`
+`Guesthouse bergaya Barat yang masih baru ini berdiri menghadap taman mawar, dengan desain megah yang selaras dengan taman.`
 `"Benar!`
 ` Dibangun tahun lalu.`
 ` Sejak itu kami selalu menginap di sini."`
 `"Hehe, ya, 'karena orang lebih suka tempat ini daripada rumah tua jelek yang sudah ada sejak dulu.`
 ` Aku ingin kamarku di sini!"`
 `"Uu!`
-` Aku juga mau!`
-` Aku juga mau!"`
+` Maria juga mau!`
+` Maria juga mau!"`
 `...Rumahku bisa dibilang mewah juga, tapi kembali kusadari betapa biasa-biasa saja dibanding rumah kepala keluarga.`
-`Sungguh mengejutkan mereka membangun Guest House bagus seperti ini untuk tamu yang datang setahun sekali.`
+`Sungguh mengejutkan mereka membangun guesthouse bagus seperti ini untuk tamu yang datang setahun sekali.`
 `"Eva-sama, Hideyoshi-sama.`
 ` Silakan gunakan kamar ini.`
 ` Rudolf-sama, Kyrie-sama, silakan gunakan kamar di sini."`
@@ -539,7 +539,7 @@
 `{n}Tekanan di pundaknya pasti berbeda dengan kami para sepupu dari keluarga cabang.`
 `".........Uu?`
 ` Jessica onee-chan, berat?`
-` Jika aku pegang, apakah akan lebih ringan?"`
+` Jika Maria pegang, apakah akan jadi lebih ringan?"`
 `"Hm?`
 ` Ahahahaha, terima kasih.`
 ` Tidak apa-apa, ini tidak akan dibebankan padamu, Maria-chan."`
@@ -557,7 +557,7 @@
 `"Kurasa kita para sepupu akan berkumpul di satu tempat juga.`
 ` Jadi aku minta dibuatkan kamar yang agak besar."`
 `"Uu!`
-` Aku juga paling suka di sini!`
+` Maria juga paling suka di sini!`
 ` Di sini lebih baik daripada bersama Mama!`
 ` Uu-uu!"`
 `"Oke, kamu juga lebih suka di sini, Maria!`
@@ -577,7 +577,7 @@
 ` Lebih baik biarkan anak-anak bersantai di sini.`
 ` Lagipula, jika yang terburuk terjadi, ini mungkin kesempatan terakhir mereka bermain di luar."`
 `"Uu!`
-` Aku juga mau ikut!"`
+` Maria juga mau ikut!"`
 `"Maria, kamu tunggu di sini untuk Ibu, oke?`
 ` Kamu bersikap baik dan tunggu di sini."`
 `"......Uu."`
@@ -608,8 +608,8 @@
 `"Ah, tidak ada.`
 ` Cuma mau tanya sesuatu."`
 `"Uu!`
-` Tanya aku juga!`
-` Tanya aku juga!"`
+` Tanya Maria juga!`
+` Tanya Maria juga!"`
 `"......Hm~?`
 ` Hmhuhuhuhu.`
 ` Apa ya yang George nii-san tanyakan ke Kumasawa-san tapi tidak ke aku~?`
@@ -622,8 +622,8 @@
 `"Hei Maria, tidak adil kalau cuma kita yang tidak tahu, ka~n?!`
 ` Kita juga ingin dengar apa yang mereka bicarakan, ya~?!"`
 `"Uu!`
-` Battler dan aku juga ingin tahu!`
-` Battler dan aku juga ingin tahu!"`
+` Battler dan Maria juga ingin tahu!`
+` Battler dan Maria juga ingin tahu!"`
 `""Uu-uu-uu-uu!!!"`
 `Aku bermain-main sambil bilang "uu-uu" bersama Maria.`
 `"Tidak, sungguh...ini bukan hal besar, ahahaha..."`
@@ -631,7 +631,7 @@
 ` Kamu payah bohong, ngaku saja!`
 ` Maria, gelitik sisi kanannya, aku gelitik kiri!"`
 `"Uu!`
-` Aku kanan, Battler kiri!`
+` Maria di kanan, Battler di kiri!`
 ` Uu!"`
 `"Tunggu sebentar!!`
 ` Tunggu kalian berdua...!!`
@@ -646,7 +646,7 @@
 ` Sudah setahun sejak terakhir ke rumah induk.`
 ` Katanya dia ingin menyapa pelayan baru atau yang sudah berhenti, paham?"`
 `"......Uu?`
-` Sapa, aku juga mau sapa!"`
+` Sapa, Maria juga mau sapa!"`
 `"Lah, itu kan bukan hal yang perlu disembunyikan, Aniki.`
 ` ......Hmm~~m?`
 ` Bukan itu kan??`
@@ -849,7 +849,7 @@
 `Tiba-tiba mereka merasakan kehadiran seseorang dan berbalik.`
 `Seorang pria tua berdiri di sana.`
 `{n}Genji, pelayan kepala.`
-`"..................Apa yang kamu lakukan di sini?`
+`"..................Apa yang Anda lakukan di sini?`
 ` ...Shannon, cepat kembali ke dapur."`
 `"Y-ya.`
 ` ......Permisi......"`

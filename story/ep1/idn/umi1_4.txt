@@ -58,7 +58,7 @@
 `...Ini sensitif, tapi Kakek sangat kaya.`
 `{n}Saat dia meninggal, kekayaannya akan dibagi-bagi, dan pasti memicu perselisihan serius.`
 `Semakin banyak pihak yang terlibat, semakin rumit pembagiannya.`
-`...Pembahasan seperti ini pasti termasuk dalam konferensi keluarga.`
+`...Pembahasan seperti ini kemungkinan besar juga termasuk dalam konferensi keluarga.`
 `{n}...Tapi itu urusan orang tua, bukan kami anak-anak.`
 `......Terakhir, meski tidak hadir, perkenalkan Kakek kami.`
 `Orang yang seharusnya duduk di kursi kehormatan itu adalah Ushiromiya Kinzo ({p:0:金蔵}).`
@@ -91,7 +91,7 @@
 `Seperti bersepeda menuruni bukit tanpa rem.`
 `Lalu melompat ke sepeda lain, dan lagi!`
 ` Seperti pertunjukan gila.`
-` Pasti semua orang mengira Kakek tidak punya kemampuan bisnis.`
+` Barangkali semua orang mengira Kakek tidak punya kemampuan bisnis.`
 `Tapi dengan keberuntungan dan keajaiban yang tak terduga, memanfaatkan setiap kesempatan,`
 ` sebelum disadari dia sudah menjalin hubungan kuat dengan pasukan Sekutu.`
 `Saat itu MacArthur dan GHQ menguasai Jepang.`
@@ -145,7 +145,7 @@
 ` memenuhi ruang belajarnya dengan buku-buku, bahan kimia, dan peralatan sihir yang mencurigakan.`
 `Ini adalah sisa-sisa tahun seorang yang sukses, jadi orang di sekitarnya "dengan hangat" membiarkannya menikmati waktu sesuai keinginannya...begitu katanya, tapi...`
 `.........Mustahil itu benar.`
-` Mereka pasti hanya menjauh karena merasa "ini mengganggu, lebih baik tidak terlibat".`
+` Mereka kemungkinan hanya menjauh karena merasa "ini mengganggu, lebih baik tidak terlibat".`
 `Yah, ...masa perang itu era untuk mengambil risiko besar, dengan banyak peluang.`
 `Aku ingin lihat Kakek mencoba sukses di zaman sekarang.`
 `Dia tidak akan punya peluang, mungkin hanya akan mengikuti pendidikan wajib ke perguruan tinggi dengan santai,`
@@ -172,9 +172,9 @@
 ` Dan kebetulan Ibu sedang mencari pelayan untuk bekerja di sini."`
 `Sambil membersihkan piring kosong, Gohda menceritakan masa lalunya yang berliku dengan tetap tersenyum.`
 `"......Dunia ini memang sulit.`
-` Tapi justru karena itu aku mendapat kesempatan menunjukkan kemampuan memasakku lagi untuk keluarga Ushiromiya."`
-`"Meski aku juga menikmati senyum banyak orang,`
-` sangat menyenangkan bisa melakukan pekerjaan detail hanya untuk memuaskan sedikit orang yang aku layani.`
+` Tapi justru karena itu saya mendapat kesempatan menunjukkan keahlian memasak saya lagi bagi keluarga Ushiromiya."`
+`"Meski saya juga menikmati senyum banyak orang,`
+` sangat menyenangkan bisa melakukan pekerjaan detail hanya untuk memuaskan sedikit orang yang saya layani.`
 ` Semua ini berkat kesempatan yang Ibu berikan."`
 `Gohda-san membungkuk hormat ke Bibi Natsuhi.`
 `"Itu karena kau yang paling berbakat di antara semua pelamar.`
@@ -641,12 +641,12 @@
 ` Itu kan alat penting untuk bisnismu?`
 ` Aku paham kau tidak bisa menguncinya terus sampai hari pembukaan.`
 ` Bangunan bisa rusak jika tidak dipakai dan diangin-anginkan sesekali."`
-`"Tapi tetap saja mewah banget untuk Guest House yang hanya dipakai setahun sekali.`
+`"Tapi tetap saja mewah banget untuk guesthouse yang hanya dipakai setahun sekali.`
 ` Benar kan, Rosa?"`
 `"..................Benar.`
 ` Jika memang sebagus itu, pasti akan laris sekali saat dibuka nanti."`
 `"Oh...`
-`.........hotel yang kau maksud tadi ternyata Guest House itu ya..."`
+`.........hotel yang kau maksud tadi ternyata guesthouse itu ya..."`
 `"Gedung yang luar biasa, bukan?`
 ` Seperti kata Rosa, pasti akan populer jika dibuka."`
 `Penginapan yang mereka tempati sebenarnya bukan dibangun sebagai guesthouse.`

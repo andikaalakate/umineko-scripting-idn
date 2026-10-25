@@ -8,8 +8,8 @@
 ` Meski sudah enam tahun, kamu tidak berubah sama sekali.`
 ` Meski tubuhmu jadi raksasa, dalam hati masih anak kecil."`
 `"Uu!`
-` Aku juga anak kecil!`
-` Aku juga anak kecil!"`
+` Maria juga anak kecil!`
+` Maria juga anak kecil!"`
 `"Yah, kamu tidak akan jadi anak kecil selamanya kan, Maria?`
 ` Maksudku, nanti akan tumbuh jadi gadis muda yang manis, kan?`
 ` Dan saat itu terjadi, dada rata itu akan selevel Jessica, tahuu~?"`
@@ -21,8 +21,8 @@
 `"J-jangan, Maria-chan!`
 ` Janji begitu tidak boleh, itu buruk, buruk, buruk!"`
 `"Uu?`
-` Aku sudah janji, jadi biar dia pegang!`
-` Aku tepati janjiku!`
+` Maria sudah janji, jadi biar dia pegang!`
+` Maria selalu tepati janji!`
 ` Selalu tepati, uu!!"`
 `"...Mariaa, kamu benar-benar gadis yang tulus dan baik...`
 ` Suami nanti pasti sangat beruntung."`
@@ -192,12 +192,12 @@
 ` tapi itu sungkem yang memiliki perasaan, meski tidak dipoles sampai tingkat yang sama.`
 `"Genji-san, sudah lama sekali!`
 ` Kamu terlihat sehat."`
-`"Terima kasih, aku cukup baik...`
-` ......Dan kamu, Battler-sama, kulihat sudah menjadi pemuda yang luar biasa.`
-` .........Bahkan bisa kukatakan kamu agak mirip Tuan Besar saat muda."`
+`"Terima kasih, saya cukup baik...`
+` ......Dan Anda, Battler-sama, saya lihat sudah menjadi pemuda yang luar biasa.`
+` .........Bahkan bisa saya katakan Anda agak mirip Tuan Besar saat muda."`
 `"Aku mirip Kakek?`
 ` Kalau begitu berarti Kakek cukup populer saat muda, ihihi!"`
-`".........Dari sini, aku akan menggantikan Shannon dan menemani kalian.`
+`".........Dari sini, saya akan menggantikan Shannon dan menemani kalian.`
 ` Silakan, lewat sini."`
 `Shannon-chan membungkuk dalam dan melepas kami.`
 `Meninggalkan aula pintu masuk, kami menuju ruang makan di bawah bimbingan Genji-san.`
@@ -290,7 +290,7 @@
 `".........Hmpf, bikin merinding."`
 `"........................Nyonya.`
 ` ...Bagi Tuan Besar, ini potret penting.`
-` ......Aku harus meminta dengan sangat agar kamu tidak mengatakan hal seperti itu di depannya."`
+` ......Saya harus meminta dengan sangat agar Anda tidak mengatakan hal seperti itu di depannya."`
 `".........Aku tahu itu.`
 ` Kamu tidak bisa membuatku mengatakannya bahkan jika memohon."`
 `Jessica berpaling, setelah melotot sebentar ke potret.`
@@ -315,7 +315,7 @@
 `{n}Aku buru-buru mengejar mereka...`
 `Kami berjalan ke pintu ganda besar yang menuju ruang makan.`
 `Genji-san mengetuk.`
-`"......Aku sudah membawa anak-anak.`
+`"......Saya sudah membawa anak-anak.`
 ` Permisi..."`
 `Pintu dibuka dan kami diundang masuk.`
 `Ruang makan, yang berteriak "kaya raya", menampilkan meja super panjang yang jelas dirancang tanpa tujuan lain selain membuat tamu sadar akan pangkat mereka,`
@@ -490,14 +490,14 @@
 `...Nanjo melihat pertama ke punggung Krauss yang menghilang di tangga, lalu ke pintu ruang belajar, dan dia menghela napas dalam-dalam.`
 `"......Maaf, Genji-san.`
 ` Tolong."`
-`"Ya, ......serahkan padaku."`
+`"Ya, ......serahkan kepada saya."`
 `"Jika memungkinkan, jangan beri dia alkohol.`
 ` ......Itu kebiasaan yang terlalu kuat."`
 `"Apakah Genji belum datang?!!!`
 ` Siapa yang berani menahan Genji?!!`
 ` Ahh, di mana Genji, panggil Genji!!!"`
 `"Sekarang,`
-` ......serahkan padaku."`
+` ......serahkan kepada saya."`
 `"...Mm.`
 ` .........Maaf."`
 `Nanjo memberikan anggukan kecil dan turun tangga...`
@@ -508,7 +508,7 @@
 ` Mengapa kau membuatku menunggu begitu lama?!!`
 ` Tidak ada orang lain di sana, kan?!"`
 `"Ya.`
-` Aku sendirian."`
+` Saya sendirian."`
 `Kinzo kembali ke kursinya di ruang belajar dan menekan saklar kuno di meja.`
 `...Setelah sedikit penundaan, suara berat pintu yang terbuka bisa terdengar.`
 `Kinzo percaya bahwa keluarganya mungkin mencoba masuk ke ruang belajarnya.`
@@ -537,7 +537,7 @@
 `Ada lilin yang meleleh dengan cara yang mencurigakan dan mengambil bentuk yang aneh, dan segala macam benda aneh lainnya, mungkin ada hubungannya dengan sihir hitam.`
 `Rasi bintang yang menutupi globe langit akan membuat siapa pun yang mengenal langit malam dengan baik mengangkat alis.`
 `Ilustrasi yang tertera dalam buku-buku kuno, yang dibiarkan terbuka sembarangan, berkisar dari yang religius dan mistis...`
-`hingga yang setan dan mengerikan, serta diagram aneh dari berbagai lingkaran sihir.`
+`hingga yang setan dan mengerikan, serta diagram aneh dari berbagai Magic Circle.`
 `Dan di atas segalanya, bau manis dan beracun yang memenuhi ruangan,`
 ` yang bagi mereka yang masuk untuk pertama kalinya pasti akan menjadi serangan mendalam pada indra penglihatan, penciuman, dan semua indra mereka, membuat mereka kehilangan pegangan pada kenyataan...`
 `Di dalam ruang belajar itu, Genji, dengan tangannya yang terlatih, menyiapkan minuman biasa Kinzo.`
@@ -578,7 +578,7 @@
 `Namun, dia tidak mengejeknya; itu santai, seperti senyuman pada kebiasaan buruk teman dekat yang tidak bisa dihilangkan.`
 `".........Kita sudah tua, kau dan aku.`
 ` Aku lupa usiaku sejak lama."`
-`"Bahwa aku diizinkan untuk hidup seperti ini sampai hari ini semuanya berkat kau, Tuan Besar."`
+`"Bahwa saya diizinkan untuk hidup seperti ini sampai hari ini semuanya berkat Anda, Tuan Besar."`
 `Kinzo memberikan senyuman tipis, seolah mengatakan dia tidak perlu pujian.`
 `".........Kau telah melayaniku dengan sangat baik selama bertahun-tahun.`
 ` ......Putra-putraku menyebutku eksentrik.`

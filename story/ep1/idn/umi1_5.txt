@@ -64,7 +64,7 @@
 `{i:Pada suatu hari takdir, aku bertemu Penyihir Emas }{f:7:Beatrice}{i:.}`
 `Lalu dia terus bercerita tentang bagaimana dia meneliti alkimia dan ritual pemanggilan iblis untuk menjadi penyihir besar.`
 `...Dan entitas yang dipanggil dalam ritual itu adalah Penyihir Emas {f:5:Beatrice}.`
-`Dia lalu membuat kontrak dimana, sebagai ganti jiwanya, dia akan menerima kekayaan dan kehormatan.`
+`Dia lalu membuat kontrak di mana, sebagai ganti jiwanya, dia akan menerima kekayaan dan kehormatan.`
 `Penyihir itu kemudian memberi Kakek sepuluh ton emas.`
 `Kakek menggunakan emas ini sebagai jaminan untuk menyiapkan dana besar,`
 ` lalu menggunakannya untuk melipatgandakan kekayaannya dan menghidupkan kembali keluarga Ushiromiya...`
@@ -627,7 +627,7 @@
 `".........Hmph.`
 ` Kenapa kalian semua terburu-buru?`
 ` ...Atau mungkin kalian takut sesuatu?`
-` .........Rosa, maukah kau beritahu setidaknya padaku?`
+` .........Rosa, maukah kau beri tahu setidaknya padaku?`
 ` ...Diam-diam, tanpa sepengetahuan yang lain."`
 `"...............Aku, aku tidak......"`
 `"Sudahlah, Aniki.`
@@ -679,7 +679,7 @@
 `Singkatnya, jika seseorang atau kelompok memegang saham mayoritas, mereka bisa bebas mengubah manajemen.`
 `Bahkan bisa menjadikan diri sendiri sebagai presiden direktur.`
 `Banyak perusahaan mengambil langkah defensif seperti meminta karyawan atau orang dekat membeli banyak saham,`
-` untuk mencegah pengambilalihan bermusuhan.`
+` membeli banyak sertifikat saham, untuk mencegah kelompok bermusuhan mengamankan suara mayoritas dan mengancam posisi mereka.`
 `Tapi karena perusahaan Hideyoshi baru go public, mereka belum sempat memperkuat pertahanan.`
 `Atau mungkin Hideyoshi terlalu asyik mengurus bisnis sampai lalai akan bahaya go public.`
 `Sulit mengatakan apakah dia manajer baik yang terampil atau bodoh yang lengah...`
@@ -874,7 +874,7 @@
 ` Dengan begitu mereka memberi kekuatan pada sihirku!!`
 ` Mengerti?!"`
 `"............Ya.`
-` ...Aku akan mencoba."`
+` ...Saya akan berusaha."`
 `Lama sekali, Kinzo terus bergumam pada dirinya sendiri, gelisah sambil memegangi kepala.`
 `Kanon tetap di tempatnya, waspada dan tidak bergerak, menunggu perintah berikutnya dari tuannya.`
 `...Akhirnya Kinzo menyadari hal ini.`
@@ -883,7 +883,7 @@
 ` Kau boleh ambil beberapa sebagai hadiah."`
 `"......Tidak usah.`
 ` Lagipula,`
-` .........aku hanya furnitur."`
+` .........saya hanya furnitur."`
 `"............Hmm.`
 ` ......Jadi furnitur tidak makan permen?`
 ` ...Benar juga.`
@@ -910,12 +910,12 @@
 ` ...Kenapa Kinzo-san menulis sesuatu yang begitu provokatif, ya?"`
 `Nanjo menatap potret {f:5:Beatrice}.`
 `{n}......Sebenarnya pandangannya tertuju pada piring berisi epitaf di bawah potret.`
-`"...............Aku tidak mampu memahami pikiran Tuan Besar.`
+`"...............Saya tidak mampu memahami pikiran Tuan Besar.`
 ` Kurasa sangat dalam."`
 `"......Seingatku, setiap kali Kinzo-san bermain catur, dia selalu membuat langkah berdasarkan perhitungan jauh ke depan.`
 ` Ya, terkadang bahkan langkah yang tidak bisa dipahami.`
 ` ......Bagi orang biasa sepertiku, mustahil menembus apa pun yang dia rencanakan..."`
-`"Secara pribadi aku menduga ini semacam wasiat dari Tuan Besar.`
+`"Secara pribadi saya menduga ini semacam wasiat dari Tuan Besar.`
 ` .........Kemungkinan besar dia bermaksud mempercayakan aset dan kepemimpinan keluarga pada siapa pun yang berhasil memahaminya."`
 `"......Berharap bahaya jika orang luar seperti aku memecahkannya...`
 `akan memaksa keempat saudara itu bekerja sama memecahkan teka-teki.`
@@ -934,11 +934,11 @@
 `...hahaha, sungguh sulit.`
 ` Aku yakin ini akan terus memberiku hiburan sepanjang sisa hidupku.`
 ` Bagaimana denganmu, Genji-san?"`
-`".........Aku hanya furnitur yang melayani Tuan Besar.`
-` Emas dan aset tidak berguna bagiku."`
+`".........Saya hanya furnitur yang melayani Tuan Besar.`
+` Emas dan aset tidak berguna bagi saya."`
 `"Wah, wah, kau sungguh rendah hati.`
 ` ...Mungkin itulah mengapa Kinzo-san sangat mempercayaimu."`
-`"Jika begitu, aku tersanjung..."`
+`"Jika begitu, saya tersanjung..."`
 `Saat Nanjo tertawa kecil, dia kembali menatap epitaf itu.`
 `"...Lihatlah sungai sweetfish yang mengalir melalui kampung halamanku tercinta. `
 `Engkau yang mencari Tanah Emas, ikutilah alirannya ke hilir untuk menemukan kunci..." `
@@ -958,9 +958,9 @@
 `{n}Pada senja ketujuh, cungkil lutut dan bunuh. `
 `{n}Pada senja kedelapan, cungkil kaki dan bunuh. `
 `{n}Pada senja kesembilan, sang penyihir akan bangkit kembali, dan tak ada yang tersisa hidup. `
-`{n}Pada senja kesepuluh, di akhir perjalanan, engkau akan memperoleh kekuatan harta Tanah Emas, sekali dan untuk terakhir kalinya.} `
+`{n}Pada senja kesepuluh, perjalanan berakhir, dan engkau kan mencapai Kampung Halaman Emas.}`
 `{e:070:Sang penyihir akan memuji yang bijak, dan menganugerahkan empat harta. `
-`{n}{n}Satu, seluruh emas Tanah Emas. `
+`{n}{n}Satu adalah seluruh emas milik Tanah Emas.`
 `{n}Satu, kebangkitan semua jiwa yang telah mati. `
 `{n}Satu, kebangkitan cinta yang telah hilang. `
 `{n}Satu, untuk menidurkan sang penyihir selamanya. `

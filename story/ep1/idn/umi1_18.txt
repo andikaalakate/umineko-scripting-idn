@@ -1,7 +1,7 @@
 `"Hei, semuanya, selamat karena telah menyelesaikan "Umineko no Naku Koro ni"! `
 `Kawan, aku masih tidak menyangka apa yang terjadi setelah cerita berakhir!" `
 `"Lalu apa yang terjadi? `
-`Bukankah itu temasuk "bad ending", dimana Waktu berakhir sebelum pelaku berhasil terungkap?" `
+`Bukankah itu temasuk "bad ending", di mana Waktu berakhir sebelum pelaku berhasil terungkap?" `
 `"Uu-. `
 `Itu bukan bad ending. `
 `Uu-." `
@@ -32,20 +32,20 @@
 `"...Meskipun begitu, pada akhirnya, saya tidak bisa memberikan pukulan yang tepat.” `
 `"Tetap saja, ...aku pikir kematian Kanon-kun adalah petunjuk besar. `
 `Lagipula, karena itu, keberadaan orang ke-19 menjadi jelas." `
-``"Itu benar. `
+`"Itu benar. `
 `Pada saat itu, lokasi setiap orang telah diketahui. `
 `Jadi akan mustahil untuk siapapun selain orang ke 19 dapat membunuh Kanon." `
 `"Uu-! `
 `Aku sudah katakana bahwa itu {f:5:Beatrice}, berkali-kali. `
 `Uu-!" `
-`"...Aku tidak ingin mempercayainya, tapi tu memuktikan bahwa pelaku merupakan seorang penyihir bernama {f:5:Beatrice}." `
+`"...Aku tidak ingin mempercayainya, tapi tu membuktikan bahwa pelaku merupakan seorang penyihir bernama {f:5:Beatrice}." `
 `"Itu benar... `
 `Ada banyak hal aneh yang terjadi...yang tidak bisa dilakukan oleh manusia..." `
-`"Uu-. Hanya penyihir yang bisa membunuh BIbi Eva di ruang tertutup. `
+`"Uu-. Hanya penyihir yang bisa membunuh Bibi Eva di Locked Room. `
 `Manusia tidak mungkin bisa melakukannya! `
 `Uu-!" `
-`"...Bukan hanya keberadan orang ke-19 yang jelas adanya, tetapi juga sangat jelas bahwa orang itu memiliki kekuatan yang tidak bisa dibayangkan oleh manusia." `
-`"JIka demikian , aku rasa tidak ada salahnya memanggil orang tersebut {f:5:Beatrice}." `
+`"...Bukan hanya keberadaan orang ke-19 yang jelas adanya, tetapi juga sangat jelas bahwa orang itu memiliki kekuatan yang tidak bisa dibayangkan oleh manusia." `
+`"Jika demikian, aku rasa tidak ada salahnya memanggil orang tersebut {f:5:Beatrice}." `
 `"...Kita mungkin bertemu dengannya di akhir. `
 `...Bertemu dengan Penyihir Emas." `
 `"Sudah ku bilang, {f:5:Beatrice} itu ada. `
@@ -112,9 +112,9 @@
 `Mungkin dari awal kita harus menyelesaikan teka-teki epitaf, seperti yang {f:5:Beatrice} katakan." `
 `"Ya, itu sudah sangat terlambat. `
 `Meski begitu, mari kita coba menyelesaikannya sekarang dan melihat apakah sang penyihir akan memaafkan kita. `
-`Ayo, mari kita coba selesaikan tka-teki epitaf. `
-`...Itu sesuatu seperti, "Lihatlah sungai ikan manis yang mengalir melalui kota kelahiran tercinta saya."..." `
-`Maria menaruh memo di atas meja dan membuka halaman dimana teka-teki tertulis. `
+` Ayo, mari kita coba pecahkan teka-teki epitaf ini.`
+` ......Coba lihat, "Lihatlah sungai sweetfish yang mengalir melalui kampung halamanku tercinta"..."`
+`Maria menaruh memo di atas meja dan membuka halaman di mana teka-teki tertulis. `
 `Semua orang melihatnya, mereka mulai terlibat dalam hal itu dan mulai menebak-nebak isi dari teka-teki tersebut.. `
 `Dikelilingi oleh aroma teh hitam dan kue vanilla, mereka menghabiskan waktu dengan senang dan nyaman... `
 `"......Tunggu sebentar, semuanya." `
@@ -147,7 +147,7 @@
 `...ya, `
 `sulit membayangkan bagaimana cara mereka melakukan hal sekejam itu. `
 `Namun itu kan gudang dari kebun mawar, bukan? `
-`Aku yakin ada banyak alat yang aneh disana. `
+`Aku yakin ada banyak alat yang aneh di sana. `
 `Sebut saja mereka menggunakan semacam alat elektrik seperti penggiling dan gergaji listrik." `
 `"......It- `
 `Itu... `
@@ -167,14 +167,14 @@
 `Normalnya, jendela juga ikut terkunci. `
 `Apa kau berpikir manusia dapat membunuh orang tuaku?" `
 `"...Ya, `
-`...memang benar kita mengabaikan trik tersebut selama cerita bejalan. `
+`...memang benar kita mengabaikan trik tersebut selama cerita berjalan. `
 `Bagaimanapun, ada kemungkinan besar pelaku memiliki kunci. `
 `Dan mungkin saja dia melihat ke dalam melalui celah pintu dari rantai. `
 `...Aku tahu ini sedikit berlebihan, tetapi mungkin ada perangkat yang bisa digunakan melalui celah tersebut. `
 `...Mungkin mereka menancapkan sesuatu ke dalamnya...?" `
-`"...Hmmmm, ya, meskipun pintunya dirantai, Ini merupakan faktor penting dalam membuat ruangan tertutup... `
-`...Namun, mungkin saja ada trik ruangan tertutup yang dapat mereka gunakan. `
-`Jika kau melihat beberapa trik ruang tertutup di novel misteri yang ada di perpustakaan, kau mungkin bisa menemukan trik yang sesuai. `
+`"...Hmmmm, ya, meskipun pintunya dirantai, Ini merupakan faktor penting dalam membuat Locked Room... `
+`...Namun, mungkin saja ada trik Locked Room yang dapat mereka gunakan. `
+`Jika kau melihat beberapa trik Locked Room di novel misteri yang ada di perpustakaan, kau mungkin bisa menemukan trik yang sesuai. `
 `...Ngomong-ngomong, saat ini aku tidak bisa memikirkan salah satunya, ...tetapi pernyataanku membuktikan bahwa manusia dapat melakukannya jika dia berusaha keras." `
 `"Bukankah argumenmu terdengar tidak rasional...? `
 `Sedikit konyol untuk menyatakan bahwa itu dapat dilakukkan oleh manusia, meskipun kamu tidak bisa menjelaskan bagaimana caranya..." `
@@ -195,7 +195,7 @@
 `"...Kihihihihihihihihihihihi, rasanya seperti manusia dalam zaman kegelapan `
 `Seperti orang bodoh yang menyatakan bahwa surga mengelilingi bumi... `
 `Mereka yang mengatakan bahwa bumi tidak berputar, meskipun mereka tidak bisa menjelaskannya." `
-`"......A-Argumen sperti itu membuatku kesal. `
+`"......A-Argumen seperti itu membuatku kesal. `
 `Jadi ini maksudmu. `
 `...Jika aku tidak bisa menjelaskan bahwa manusia dapat melakukannya, `
 `maka aku harus menerima bahwa pelakunya adalah penyihir?" `
@@ -210,9 +210,9 @@
 `saat saya mati di ruang pemanggang, sya dibunuh oleh orang ke-19 yang seharusnya tidak ada. `
 `...Bisakah kamu menjelaskan bagaimana cara manusia melakukannya? `
 `Pada saat itu, lokasi dari 18 orang telah diketahui. `
-`Meski bgitu, saya dibunuh." `
+`Meski begitu, saya dibunuh." `
 `"Kita telah membahas itu sebelumnya, bukan...?! `
-`Sbagai contoh Kumasawa baa-chan. `
+`Sebagai contoh Kumasawa baa-chan. `
 `Dia mengatakan bahwa dia mengikuti tepat di belakangmu dan menuju ke ruang pembakaran, tetapi kita tidak tahu apakah dia berbohong atau tidak. `
 `Dari apa yang kita tahu, dia mungkin masuk ke ruang pembakaran bersamamu lalu mengejutkanmu! `
 `Atau mungkin, saat kau memasuki ruang pembakaran, kau mengaktifkan sejenis jebakan, yang mungkin telah disiapkan untuk menyerangmu dengan salah satu dari pisau es tersebut." `
@@ -231,7 +231,7 @@
 `Kanon-kun, Bagaimana jika semuanya hanyalah aktingmu??! `
 `I-Itu dia, kau hanya berakting!! `
 `Bibi Eva dan paman Hideyoshi juga berakting. `
-`Mereka membuat ruang tertutup mereka sendiri, dan berpura-pura mati!" `
+`Mereka membuat Locked Room mereka sendiri, dan berpura-pura mati!" `
 `".........Battler. `
 `.........Apa... kau... `
 `umm, `
@@ -242,10 +242,10 @@
 `Lihat, bukankah itu trik klasik dalam cerita misteri untuk membuat salah satu korban berpura-pura mati?!" `
 `"Trik klasik...?" `
 `"D-Dengan kata lain, `
-`saat Kanon-kun dibunuh, kita semua tahu dimana keberadaan orang lain. `
+`saat Kanon-kun dibunuh, kita semua tahu di mana keberadaan orang lain. `
 `Dan asumsikan jika Kumasawa baa-chan berbohong. `
 `Tetapi itu hanya menghitung orang yang bertahan hidup. `
-`...Bagaimana jika pelaku berpura-pura mati lalu menyamar diantara korban agar kita kehilangan jejaknya, kemudian dia berakting? Ini menjelaskan semuanya!" `
+`...Bagaimana jika pelaku berpura-pura mati lalu menyamar di antara korban agar kita kehilangan jejaknya, kemudian dia berakting? Ini menjelaskan semuanya!" `
 `"......Hah...? `
 `Jadi, kau ingin mengatakan bahwa bibi Eva atau salah satu dari korban adalah pelakunya...? `
 `Namun bukankah Dokter Nanjo mengonfirmasi seluruh kematiannya?" `
@@ -271,14 +271,14 @@
 `Jadi mereka bisa membukanya dari dalam... `
 `...Itu dia, setelah kita keluar ruangan,mungkin pertama mereka melompat dari jendela menuju ruang pembakaran! `
 `...A-Apakah itu terlalu berlebihan...?! `
-`Atau mungkin Dokter Nnjo melakukan kesalahan aat memeriksa mayat?!" `
+`Atau mungkin Dokter Nanjo melakukan kesalahan saat memeriksa mayat?!" `
 `"Lihat, dia mengatakannya sendiri, bukan? `
 `Dia mengatakan bahwa ada kemungkinan dia salah dalam memeriksa mayat! `
 `Jika kau menyamarkannya dengan baik atau menyiapkan tubuh pengganti, kau bisa memalsukan kematianmu sendiri!! `
 `Mari kita kesampungkan metode atau trik yang mereka gunakan... dan lihatlah, tidak sulit untuk menyangkal bahwa orang ke-19 itu ada, bukan?! `
 `Bukan penyihir, kan? `
 `Setidaknya hanya itu yang mustahil!!" `
-`"...Aku tidak tahu mengapa kamu begitu kers kepala mengatakan bahwa salah satu diantara kita adalah pelakunhya. `
+`"...Aku tidak tahu mengapa kamu begitu keras kepala mengatakan bahwa salah satu di antara kita adalah pelakunhya. `
 `Kihihihihihihihihihi. Dengan kata lain, kau ingin mencurigai salah satu saudaramu...?" `
 `"Bukan itu maksudku... `
 `Hanya saja, uh, aku tidak bisa menerima adanya orang ke-19...dan meskipun salah satunya melakukan hal tersebut, Saku rasa kita harus menyusun argumen dari sudut pandang bahwa pelakunya adalah manusia. `
@@ -292,7 +292,7 @@
 `Jessica, tidakkah kamu ingin membalas dendam Kanon-kun, dan Kanon-kun, tidakkah kamu ingin membalaskan dendam Shannon-chan?! `
 `Shannon-chan, stidknya kamu harus tahu siapa yang membunuhmu. `
 `Kenapa semua orang langsung menyerah dan memutuskan bahwa pelakunya adalah penyihir?! `
-`Apa yang slah dengan kalian semua?!" `
+`Apa yang salah dengan kalian semua?!" `
 `Battler yang bodoh dan pemarah mencoba memaksakan ketidaktahuannya pada orang lain dan berteriak pada mereka. `
 `...Namun, semua orang hanya menatapnya dengan iba, diam-diam mengasihaninya. `
 `Pada saat itu, Maria tertawa dan menunjuk kesalahan Battler. `
@@ -303,7 +303,7 @@
 `Apa selanjutnya? `
 `Bagaimana manusia dapat melakukannya? `
 `Maksudku, secara praktik? `
-`Aku tebak kamu akan mengatakan "aku tidak bisa memikirkannya ekarang" atau "dengan semacam alat". ...Menggunakan kata-kata abstrak untuk menghindari topik." `
+`Aku tebak kamu akan mengatakan "aku tidak bisa memikirkannya sekarang" atau "dengan semacam alat". ...Menggunakan kata-kata abstrak untuk menghindari topik." `
 `"...Yang sangat ingin kutahu, Battler. `
 `Mengapa kamu tidak percaya pada {f:5:Beatrice}? `
 `Dia itu ada, jadi mengapa kamu tidak percaya?" `
@@ -316,9 +316,9 @@
 `"...Battler-sama, `
 `Saya mengerti perasaanmu, tetapi..." `
 `"...{f:5:Beatrice} memang "ada"." `
-`"Battler-kun, ...menapa kamu tidak mempercayainya? `
+`"Battler-kun, ...mengapa kamu tidak mempercayainya? `
 `Padahal sudah banyak bukti yang ada." `
-`"Aku tidak menerima rgumen ang mengatakan bahwa penyihir dalah dalang dibalik emua ini hanya arena aku tidak bisa menjelaskannya. `
+`"Aku tidak menerima argumen yang mengatakan bahwa penyihir dalah dalang dibalik semua ini hanya arena aku tidak bisa menjelaskannya. `
 `Apakah berarti jika kamu tidak bisa menjelaskan mengapa lampu pijar bisa bersinar, maka itu ulah dari sihir? `
 `Itu tidak benar, bukan?! `
 `Tidak ada yang tidak bisa dijelaskan tanpa sihir!! `
@@ -327,7 +327,7 @@
 `Bukankah begitu?!" `
 `"......Ki, hihihihihihihihihihihi. `
 `Ya, `
-`...Tidak mengherankan, sepertinya kamu tidk akan percaya apapun yang terjadi, Battler. `
+`...Tidak mengherankan, sepertinya kamu tidak akan percaya apapun yang terjadi, Battler. `
 `...Bahkan jika satu orang tidak mempercayainya, "Keajaiban" tidak akan terjadi.. `
 `...Jadi, jika kau tidak berpikir kembali tentang teorimu, keajaiban...sihir tidak akan berhasil." `
 `"Hehe... `
@@ -340,7 +340,7 @@
 `Maafkan aku jika aku terus seperti ini, tapi semua yang kalian lakukan itu sia-sia. aku menolaknya. `
 `{i:Kalian semua terus mendesakku, dan itulah sebabnya semuanya jadi sia-sia}. `
 `"......Mengapa?" `
-`"Maaf, tapi mengapa kita tidak memutar papan permainan sekali lagi...? `
+`"Maaf, tapi mengapa kita tidak memutar Game Board sekali lagi...? `
 `Jika kamu ingin memaksaku menerima adanya penyihir, ada cara yang mudah. `
 `...Dan itu bukan seperti "itu pasti perbuatan penyihir karena manusia mustahil dapat melakukannya"! `
 `Hal yang perlu kalian tunjukkan ialah saat penyihir melakukannya dengan sihir." `
@@ -361,7 +361,7 @@
 `"Si‐ `
 `Siapa... `
 `...kamu...?" `
-`"......Jadi kamu bahkan tidak tahu siapa tuan rumah dar pesta teh yang kamu kunjungi. `
+`"......Jadi kamu bahkan tidak tahu siapa tuan rumah dari Tea Party yang kamu kunjungi. `
 `...Sungguh konyol. `
 `*terkekeh-kekeh*...!" `
 `"...Beliau adalah {f:5:Beatrice}-sama, Penyihir Emas yang telah hidup selama ribuan tahun." `
@@ -393,7 +393,7 @@
 `...Tidak peduli seberapa keras kami mengacaukan duniamu, `
 `{i:kau tidak akan pernah mempercayai kami.} `
 `{i:selain itu, Sihir itu tidak akan berhasil}. `
-`...Aku menerima prilaku eperti itu `
+`...Aku menerima perilaku seperti itu `
 `*terkekeh-kekeh*...!" `
 `"Aku tidak memngerti apa yang kau katakan, ihihi! `
 `Sungguh baik sekali kau bersusah payah menampakkan diri kepada kami, `
@@ -410,7 +410,7 @@
 `...*terkekeh-kekeh*!" `
 `"Jika kau ingin berbicara omong kosong, bicaralah sesukamu...! `
 `Aku menolak keberadaanmu. `
-`Selruh peristiwa dapat dijelaskan oleh "trik manusia"...!! `
+`Seluruh peristiwa dapat dijelaskan oleh "trik manusia"...!! `
 `Tidak ada tempat bagi sihir ataupun penyihir yang melakukannya!!" `
 `"Luar biasa! `
 `...Betapa cocoknya hal ini untuk menghilangkan kebosananku selama seribu tahun. `
@@ -426,7 +426,7 @@
 `Asap itu dengan cepat menyelimuti sekitar mereka, `
 `...dan mereka tiba-tiba berada di lorong mansion. `
 `Pintu di depan mereka, sedikit terbuka tapi terkunci dengan rantai, itu karena... `
-`Itu benar, itu adalah  pintu menuju ruangan dimana Eva dan Hideyoshi dibunuh. `
+`Itu benar, itu adalah  pintu menuju ruangan di mana Eva dan Hideyoshi dibunuh. `
 `"...T-trik yang cemerlang..." `
 `"Baiklah. `
 `Tunjukkan padaku apa yang bisa kamu lakukan melalui celah kecil ini, Battler." `
@@ -456,25 +456,25 @@
 `Aku akan mengingat janji itu. `
 `...Penyihir yang lemah mencium bokong iblis demi mendapatkan kekuatan. `
 `Karena tidak ada sumpah yang lebih memalukan. `
-`Hanya dengan mendengarnya saja, aku semaki ingin memaksamu menyerah. `
+`Hanya dengan mendengarnya saja, aku semakin ingin memaksamu menyerah. `
 `...*terkekeh-kekeh*...!" `
 `Tanpa menghiraukan ocehan tak berguna Battler, {f:5:Beatrice} sekali lagi mengguncang pipa emas itu. `
 `...Benar, pipa emas itu adalah tongkat sihir kesayangannya. `
 `"Ayo, bangunlah, anak-anak. `
-`Saya adalah pemandu Api Penyucian. `
-`Ampuni dosa-dosa mematikan dan peganglah Tujuh Tombak." `
-`Dipandu oleh kata-kata ajaib itu, yang terdengar seperti perintah, tujuh tombak berkumpul. `
-`...Mereka adalah pilar-pilar dari tujuh iblis yang melambangkan dosa-dosa mematikan dari orang-orang berdosa. `
+` Akulah pemandu Api Penyucian.`
+` Genggamlah Tujuh Pasak yang telah mengampuni dosa-dosa mematikan."`
+`Dipandu oleh kata-kata sihir yang terdengar bak mazmur itu, tujuh pasak pun berkumpul.`
+`{n}...Itulah pasak-pasak milik tujuh iblis yang melambangkan dosa mematikan insan berdosa.`
 `"Beelzebub dan Asmodeus. `
 `Datanglah, ampuni dosa-dosa. `
 `Bebaskan roh-roh orang berdosa...!" `
 `"Apa...?!" `
 `Beelzebub dan Asmodeus menanggapi panggilan {f:5:Beatrice}. `
-`Kedua tombak iblis itu tersedot melalui celah pintu, seperti bola biliar yang dipukul oleh tongkat biliar. `
+`Kedua pasak iblis itu melesat bagai bola biliar yang disodok tongkat, lalu tersedot menembus celah pintu.`
 `Kemudian, beberapa suara yang tersebar memantul melalui dinding, menghasilkan suara seperti burung pelatuk. `
 `Dan pada akhirnya, terdengar suara yang menyenangkan. `
 `...Itu adalah suara kecil yang memuaskan, seperti suara yang terdengar saat seseorang memotong kayu bakar dan kapak yang jatuh dengan rapi dan mudah menembus kayu. `
-`Itu adalah suara dua paku yang menancap ke dalam dahi Eva dan Hideyoshi. `
+`Itulah bunyi saat kedua pasak menancap jauh ke dalam dahi Eva dan Hideyoshi.`
 `"...Tepat di tengah. `
 `Ingin melihatnya...?" `
 `Mereka pasti mendengar dua suara seperti dua dahi yang terbelah. `
@@ -486,10 +486,10 @@
 `"Aku bisa membunuh mereka. `
 `...Aku bsa membunuh mereka seperti ini...! `
 `*terkekeh-kekeh*!" `
-`Tiba-tiba, mereka tidak lagi berada di lorong, tetapi duduk di pesta teh yang mereka mulai. `
+`Tiba-tiba, mereka tidak lagi berada di lorong, tetapi duduk di Tea Party yang mereka mulai. `
 `...Semua orang kecuali Battler duduk dengan patuh, ...tetapi Kanon mengerang, darah segar menggantung dari mulutnya. `
-`Betapa kasarnya perbuatan itu di sebuah pesta teh. `
-`Tongkat Satan tertancap di dalam dada Kanon. `
+`Betapa kasarnya perbuatan itu di sebuah Tea Party. `
+`Pasak Satan tertancap jauh ke dalam dada Kanon.`
 `"..................u... `
 `...gah `
 `..." `
@@ -508,10 +508,10 @@
 `...tolong, ampuni dia... `
 `Saya rasa Kanon-kun sudah cukup menerima dosanya...!" `
 `"Baiklah. `
-`AKu berbaik hati kepada mereka yang menghormatiku. `
+`Aku berbaik hati kepada mereka yang menghormatiku. `
 `...*terkekeh-kekeh*...!" `
 `"Jangan mempermainkanku!!! `
-`Kau pikir aku akan menerima keberadaanmu hanya dngan akting murahan ini?! `
+`Kau pikir aku akan menerima keberadaanmu hanya dengan akting murahan ini?! `
 `Persetan dengan penyihir ribuan tahun! `
 `Trik buatanmu tidak berumur ribuan tahun, itu hanyalah kumpulan trik klasik dari genre misteri selama satu abad! `
 `Tidak ada yang namanya sihir!! `
@@ -548,7 +548,7 @@
 `semua karena kau tidak mempercayainya, aaaaaaaaaah, `
 `...sihirnya `
 `...sihirnya mencaiiiiiiiir!!" `
-`Unuk pertama kali dalam hidupnya, ...Battler mendengar suara, seperti pemecahan buah delima. `
+`Untuk pertama kali dalam hidupnya, ...Battler mendengar suara, seperti pemecahan buah delima. `
 `Semprotan merah bahkan mengenai wajah Battler... `
 `Wajah Shannon yang malang terbelah dua, ...dan momen-momen mengerikan terakhirnya di gudang itu terulang kembali. `
 `"U-Uwaaaaaaaaaaaaaaaaaaaaaaaaahh, Shannon, Shannon!! `
@@ -592,11 +592,11 @@
 `...Battler. `
 `......Cepat, percayalah da {f:5:Beatrice}... `
 `...Jika tidak, `
-`...seluruh ihir... `
+`...seluruh sihir... `
 `...akan mencair..." `
 `"M-Maria, Itu juga ada di seluruh tubuhmu....!!!" `
-`"AKu membangkitkan seluruh kematian dengan sihir. `
-`...NAmun selama kau tidak mempercayainya, sihir itu tidak akan memiliki kekuatan sejatinya. `
+`"Aku membangkitkan seluruh kematian dengan sihir. `
+`...Namun selama kau tidak mempercayainya, sihir itu tidak akan memiliki kekuatan sejatinya. `
 `*terkekeh-kekeh*! `
 `Namun aku yakin orang sepertimu tidak akan menyerah dengan hal seperti ini, bukan...?" `
 `"Ba‐ `
@@ -619,7 +619,7 @@
 `"...Battler, `
 `jangan menangis. `
 `...{f:5:Beatrice} akan membangkitkan mereka kembali. `
-`Jadi idak ada yang perlu ditangisi... `
+`Jadi tidak ada yang perlu ditangisi... `
 `......Jadi, `
 `......meskipun kita mati, kita akan... `
 `...tetap... `
@@ -628,12 +628,12 @@
 `Battler yang bodoh menyaksikan dan berteriak. `
 `"Aku tidak akan memaafkanmu, tidak akan pernah!! `
 `Penyihiur?! Sihir?! `
-`Aku akan engorbankan iwa dan raga untu menolakmu...!! `
+`Aku akan mengorbankan iwa dan raga untuk menolakmu...!! `
 `Tidak peduli apa yang terjadi, aku tidak akan menerimamu!! `
 `Sekarang kmu sudah sejauh ini membuatku kesal, Iaku tidak akan pernah memaafkanmu!!" `
 `"Aku tidak akan, tidak akane, tidak akan pernah memaafkanmu!! `
 `Kau akan menyesal telah membuatku, Ushiromiya Battler, sebagai musuhmu!! `
-`Aku akan menolakmu apun yang trjadi!! `
+`Aku akan menolakmu apa pun yang terjadi!! `
 `Tidak peduli betapa membingungkannya, semuanya bisa dijelaskan oleh "manusia"!!! `
 `Aku akan menghapus seluruh keberadaanmu di dunia ini!!!" `
 `"Bagus sekali! Battler, benar kan...? `
@@ -643,12 +643,12 @@
 `Dan pelajari betapa rendahnya manusia!! `
 `Mari kita lihat apakah kemampuan manusia selama ratusan tahun dapan mengalahkan seribu tahunku!! `
 `Itulah yang membuat memaksamu menyerah menjadi begitu menyenangkan...!!" `
-`"Jadi beritahu aku, kau yang bernama Battler! `
-`Bagaimana engan surat dari Maria? `
+`"Jadi beri tahu aku, kau yang bernama Battler! `
+`Bagaimana dengan surat dari Maria? `
 `Bagaimana keenam orang bisa terbunuh? `
 `Bagaimana dengan tirai? `
 `stempel tanda terima? `
-`Ruang tertutup dengan rantai? `
+`Locked Room dengan rantai? `
 `Kanon di ruang pembakaran? `
 `Genji dan yang lainnya di ruang tunggu?! `
 `Natsuhi yang bunuh diri?! `

@@ -8,7 +8,7 @@
 `"......Beato, `
 `kau tak perlu menunjukkan permusuhan seperti itu. `
 `...Aku hanyalah seorang penyihir pengembara. `
-`Aku tak datang dengan niat melanggar aturan wilayahmu." `
+`Aku tak datang dengan niat melanggar aturan Territory-mu." `
 `"...*kekeh*kekeh* Permusuhan? Aku tak punya yang seperti itu. `
 `...Aku hanya sangat peduli memastikan penyihir legendaris, Lady {f:5:Bernkastel}, dilayani dengan baik." `
 `"...Kau salah paham. `
@@ -35,7 +35,7 @@
 `...Dari sudut pandangmu, kekuatanku hanyalah kekuatan sepele. `
 `Ini jelas hanya pujian kosong." `
 `"...Anggap saja ini sanjungan sebagai ganti biaya tinggal di sini. `
-`...Aku adalah pengelana yang kabur, melintasi {ruby:kakera:fragmen}, terus berlari dari kebosanan.`
+`...Aku adalah pengelana yang kabur, melintasi {ruby:kakera:Fragment}, terus berlari dari kebosanan.`
 `...Aku hanya mampir karena kudengar kau memulai sesuatu yang menarik. `
 `Tak perlu khawatir, aku akan pergi begitu kau tak lagi menarik." `
 `"*kekeh*kekeh*...! `
@@ -87,7 +87,7 @@
 `"Untuk mengalahkannya, kau harus mengungkap aturan dunia ini dan membongkarnya." `
 `"Mungkin ini bisa diibaratkan seperti mempelajari aturan catur dengan menonton permainan." `
 `"Pertama, perhatikan papan caturnya dengan baik. `
-`Lalu, pelajari gerakan dan peran bidaknya. `
+`Lalu, pelajari gerakan dan peran Piece-nya. `
 `Kemudian, cari syarat yang dibutuhkan untuk menang dalam permainannya." `
 `"Saat kau berhasil mengungkap semua itu, hatinya akan terbuka. `
 `Setelah itu, kau bisa merobeknya atau menghancurkannya sesukamu." `
@@ -109,7 +109,7 @@
 `"Aku adalah penyihir paling kejam di dunia. `
 `Siapa pun lawannya, akan kubuat menyerah dengan pasti." `
 `"...Bahkan jika itu {f:5:Beatrice}, Penyihir Tanpa Akhir, oke...?" `
-`"Kau adalah bidak permainanku. `
+`"Kau adalah Piece permainanku. `
 `Lakukan yang terbaik. `
 `Kadang-kadang aku akan memberimu nasihat, di luar penglihatannya." `
 `"Jangan membuatku bosan, oke...?" `
