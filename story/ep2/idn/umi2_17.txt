@@ -6,7 +6,7 @@
 `tapi dia tidak memiliki keinginan untuk melawan. `
 `Dia merasa tidak perlu mengunci pintu untuk menghalau pelakunya. `
 `Dia ingin orang itu datang ke padanya secara terbuka, tepat di depannya. `
-`...Jika itu pembunuh, dia ingin menanyakan trik ruangan tertutup sebagai kado perpisahan. `
+`...Jika itu pembunuh, dia ingin menanyakan trik Locked Room sebagai kado perpisahan. `
 `Jika itu penyihir, dia berharap setidaknya akan mati dengan sihir yang mengesankan. `
 `...Namun, ironisnya, tidak ada di antara mereka berdua yang datang menemuinya... `
 `Battler membuka lemari minuman-minuman keras dan menikmati minuman tersebut sepuasnya. `
@@ -30,18 +30,18 @@
 `...Teori itu mungkin bisa menjelaskan banyak trik... `
 `"Apakah kamu akan memberikan ritus terakhirku?" `
 `"......Tidak. `
-`...Aku minta maaf jika aku menggangumu." `
+`...Saya mohon maaf apabila saya mengganggu Anda." `
 `"...Hei, hei, meminta maaf tanpa mengatakan apa yang kamu inginkan terasa sangat mengerikan. `
 `...Apa maumu? `
-`...Apakah kamu akan mengatakan kalau orang yang di bawah umur dilarang minum alkohol ? Aku akan mati juga.` ...Kumohon, biarkan aku melakukan apa yang kuinginkan, sekarang ini semua akan berakhir." `
-`"......Battler-sama, apakah kamu begitu menyukai alkohol... `
-`sehingga kamu menghabiskan sisa waktumu yang sedikit untuk meminumnya?" `
+` ...Kumohon, biarkan aku berbuat sesukaku, setidaknya di saat-saat terakhir ini."`
+`"......Battler-sama, apakah Anda begitu menyukai alkohol... `
+`sehingga Anda menghabiskan sisa waktu Anda yang sedikit untuk meminumnya?" `
 `Kata-kata itu...menusukku... `
 `...Itu tidak benar. `
 `"............... `
 `Aku hanya...tidak kuat jika tidak minum. `
 `...Aku bahkan tidak bisa merasakan alkohol..." `
-`"...Kamu seperti Tuan Besar. `
+`"...Anda seperti Tuan Besar. `
 `Benar, darah Tuan Besar mengalir kuat di dalam dirimu..." `
 `"Maksudmu Kakek, sang peminum berat, minum untuk melupakan kesedihannya selama ini...? `
 `Pertama kali aku mendengar itu." `
@@ -50,17 +50,17 @@
 `hanya tersisa untuk penebusan dosanya." `
 `"...Apa yang kamu tahu?" `
 `"......Upacara {f:5:Beatrice} telah selesai ketika senja kesembilan berakhir. `
-`...Aku yakin aku bisa mengatakan semuanya padamu." `
+`...Saya yakin kini saya bisa menceritakan semuanya kepada Anda." `
 `"...Ap-Apa maksudmu...?" `
 `Seketika mabukku hilang. `
 `Aku menurunkan kakiku dari meja dan mendengarkan apa yang akan dikatakan Genji... `
 `"Battler-sama, `
-`...Aku akan membawamu ke ruang kerja Tuan Besar. `
+`...Saya akan mengantar Anda ke ruang kerja Tuan Besar. `
 `...Mungkin akan lebih baik mendengar langsung dari Tuan Besar dan..." `
 `"Dari Kakek...dan...? `
 `H-Hei, apa maksudmu...?!!" `
 `"...Ayo, ke sini. `
-`Aku akan membawamu, `
+`Saya akan mengantar Anda, `
 `Battler-sama." `
 `Setelah Genji-san memintaku mengikutinya, dia mulai berjalan di sepanjang koridor. `
 `Aku membuang semua rasa mabukku dan pergi mengejarnya... `
@@ -69,17 +69,17 @@
 `Dia berbalik dan berkata. `
 `"......Battler-sama, `
 `...mulai dari sini, `
-`......kamu mungkin akan melihat hal yang tidak bisa kamu mengerti." `
+`......Anda mungkin akan melihat hal yang tidak bisa Anda mengerti." `
 `"Jangan kira itu akan menakutiku. `
 `......Aku sudah melihat banyak hal yang tidak masuk akal sampai membuatku muak." `
-`"......Kumohon, terimalah apa yang kamu lihat... `
-`dan terimalah apa yang kamu dengar." `
+`"......Saya mohon, terimalah apa yang Anda lihat... `
+`dan terimalah apa yang Anda dengar." `
 `"Kenapa? `
 `Apa? `
 `...Pertanyaan seperti itu tidak perlu. `
 `...Anda akan mengetahui kebenaran, itu saja. `
-`Aku menyerahkan semuanya kepadamu, Battler-sama, `
-`Entah anda akan menerima, mempercayai, atau menolak." `
+`Saya menyerahkan keputusan itu kepada Anda, Battler-sama, `
+`Entah Anda akan menerima, mempercayai, atau menolak." `
 `".................." `
 `Genji-san memeriksa untuk terakhir kalinya apakah aku siap untuk mengetahui kebenaran. `
 `Senja kedelapan telah berakhir. `
@@ -90,20 +90,20 @@
 `...Tidak peduli seberapa berat untuk menerimanya. `
 `".........Ya. `
 `...Bahkan jika iblis atau penyihir muncul, ...Aku siap." `
-`"......Benar, anda seperti Tuan Besar saat muda. `
+`"......Benar, Anda seperti Tuan Besar saat muda. `
 `...Battler-sama, rajinlah belajar. `
-`Di masa depan, anda pasti memiliki ambisi yang besar. `
-`Dan ketika saatnya tiba, pastikan anda tidak akan pernah menyesal karena kurangnya belajar dan berlatih." `
+`Di masa depan, Anda pasti memiliki ambisi yang besar. `
+`Dan ketika saatnya tiba, pastikan Anda tidak akan pernah menyesal karena kurangnya belajar dan berlatih." `
 `"......Aku juga bahagia, jika aku punya kesempatan untuk belajar dengan rajin." `
 `"..............." `
 `Diamnya Genji-san terasa seperti menguatkan perasaan pasrah yang aku rasakan... `
 `Dan kemudian, ......pintu ke ruang kerja Kakek, dikelilingi dengan aroma manis, membuatku menghela napas. `
 `Genji-san mengambil kunci emas dengan ukiran elegan dari kantungnya. `
-`Kunci utama ada di Bibi Rosa, tapi dia menyimpan kunci ke ruang kerja ini di kantungnya. `
+`Master Key ada di Bibi Rosa, tapi dia menyimpan kunci ke ruang kerja ini di kantungnya. `
 `Dia memasukkannya ke lubang kunci, ......dan membuat suara klik yang keras. `
 `"......Tuan Besar, `
-`Ini aku, Genji. `
-`Aku telah membawa Battler-sama." `
+`Ini saya, Genji. `
+`Saya telah membawa Battler-sama." `
 `Tidak ada balasan, tapi tampaknya izin untuk masuk ke dalam telah diberikan... `
 `"Masuklah, Battler-sama. `
 `...Ayo, masuk." `
@@ -124,7 +124,7 @@
 `Ada seseorang di depan Kakek. `
 `...Dia dalam bayangan, jadi aku tidak bisa melihat dengan jelas... `
 `"...Tuan Besar, `
-`Aku telah membawa Battler-sama." `
+`Saya telah membawa Battler-sama." `
 `"......Battler, ya? `
 `Aku sibuk berpikir sekarang... `
 `Diamlah sementara..." `
@@ -165,13 +165,13 @@
 `Untuk menghargai itu, Aku mengizinkanmu untuk menemuiku. `
 `...Jadi, apa yang akan kamu tanyakan? `
 `Apa yang akan kamu tanyakan? `
-`...Pintu ke Taman Emas segera akan dibuka. `
+`...Pintu ke Tanah Emas segera akan dibuka. `
 `Segera, kami akan mengadakan pesta makan malam untuk merayakan kebangkitanku, di mana aku akan menyambut penyihir-penyihir. `
 `...Sementara itu, Aku akan menjawab pertanyaanmu, sebanyak yang kamu mau." `
 `"...A-Ada beberapa hal yang ingin aku tanyakan!! `
 `Apa yang terjadi di pulau ini?! `
 `Dan kenapa kejadian seperti ini terjadi?! `
-`Aku ingin menanyakan tentang ruang tertutup juga!! `
+`Aku ingin menanyakan tentang Locked Room juga!! `
 `Tentang kapel?! `
 `Tentang kamar Jessica?! `
 `Dan ruang pelayan?! `

@@ -12,7 +12,7 @@
 `"Konfersi keluarga bukan untuk bermain. `
 `Kita akan bertemu Kakek, jadi kamu harus berpakaian yang bagus." `
 `Meskipun tidak sepenuhnya penuh, di dalam kereta cukup ramai, dengan hampir semua kursi terisi oleh penumpang. `
-`Maria membuat keributan diantara mereka, menghentak-hentakkan kakinya di kursi sementara Rosa menatapnya dengan kesal. `
+`Maria membuat keributan di antara mereka, menghentak-hentakkan kakinya di kursi sementara Rosa menatapnya dengan kesal. `
 `Rosa telah memperingatinya untuk mengecilkan suaranya, tapi Maria tidak mendegarkannya sama sekali. `
 `...Saat Maria seperti ini, tidak peduli seberapa banyak kamu mencoba menjelaskan situasi atau menenangkannya, dia tidak akan mendengarkan. `
 `Dulu, Rosa biasa memanjakan Maria dan mengalah saat seperti ini. `
@@ -117,7 +117,7 @@
 `......Aku melakukannya lagi... `
 `......lagi..." `
 `Saat panas yang mengerikan di kepala Rosa memudar, `
-`...dia tau dia telah menyerahkan jiwanya pada kejahatan lagi. `
+`...dia tahu dia telah menyerahkan jiwanya pada kejahatan lagi. `
 `"Mama, Mama! `
 `Mama, kembalilah...! `
 `Uu-! `
@@ -252,8 +252,8 @@
 `...Genji dan Dokter Nanjo di pihak kita. `
 `...Aku tidak akan pernah membiarkan saudara-saudara serakah itu melakukan kontak dengan Ayah." `
 `"Halo, Gohda di sini. `
-`...Ya, serahkan padaku! `
-`Aku tidak sabar untuk menggunakan kealihanku dalam pekerjaan besar tahun ini." `
+`...Ya, serahkan kepada saya! `
+`Saya tidak sabar untuk menggunakan keahlian saya dalam pekerjaan besar tahun ini." `
 `Di dapur, bahan-bahan beraneka ragam dikumpulkan dan persiapan awal segera dimulai. `
 `Meskipun masih pagi, bahan-bahan untuk makan malam sudah di dalam panci dan sednag dikukus. `
 `Biasanya, dia harus mengerjakan urusan lain, tapi di hari konferensi keluarga, dia bisa mengabdikan dirinya untuk memasak sepenuhnya. `
@@ -267,22 +267,22 @@
 `Aku akan menyerahkan semuanya padamu.. `
 `...Juga, apa Kumasawa ada di sana?" `
 `"Kumasawa-san? `
-`Aku kebetulan melihatnya tadi, tapi dia tidak ada di sini. `
-`Mungkin dia pergi menyiapkan barang-barang di rumah tamu." `
+`Saya kebetulan melihatnya tadi, tapi dia tidak ada di sini. `
+`Mungkin dia pergi menyiapkan barang-barang di guesthouse." `
 `"...Apa dia bermalas-malasan lagi? `
 `...Tidak, tidak apa-apa. `
 `Silakan lanjutkan pekerjaanmu." `
-`"Ya, serahkan segalanya padaku, Gohda...!" `
+`"Ya, serahkan segalanya kepada saya, Gohda...!" `
 `Genji meletakkan kembali gagang telepon, menghela napas. `
 `Genji menghela napas sekali lagi, memikirkan Kumasawa, yang mungkin bersembunyi lagi meskipun keadaan sesibuk ini, `
 `dan Gohda yang sombong, yang hanya bersemangat melakukan apa pun pada hari di mana dia bisa pamer. `
 `"Permisi. `
-`Persiapan untuk semua kamar di rumah tamu sudah selesai." `
+`Persiapan untuk semua kamar di guesthouse sudah selesai." `
 `"...Kami menerima instruksi dari Nona untuk menyiapkan kamar untuk empat orang, agar anak-anak bisa bermalam bersama, ....jadi apa yang harus kita lakukan?" `
 `"...Kudengar Battler-sama akan datang untuk pertama kalinya dalam enam tahun. `
 `Mungkin, Nona ingin begadang sampai larut malam dengan ketiga sepupunya. `
 `...Lakukan persiapannya. `
-`Kamu tidak perlu memberitahu Nyonya." `
+`Kamu tidak perlu memberi tahu Nyonya." `
 `"Begitu. `
 `Tentu saja." `
 `"...Jadi, malam ini, kita akan jaga malam, diikuti langsung dengan jaga pagi. `
@@ -304,7 +304,7 @@
 `"Kanon, `
 `dengan sungguh-sungguh, `
 `kita akan menerima {i:tamu yang sangat penting} hari ini. `
-`' Pastikan kamu siap." `
+` Pastikan kamu siap."`
 `"...Ya pak." `
 `"......Shannon, ada masalah? `
 `...Kamu tampak gelisah. Apa kamu punya janji sebelumnya saat ini?" `
@@ -512,7 +512,7 @@
 `"Yup. `
 `Lagipula, Tidak akan bisa hidup enak kecuali dompet dan hatimu sama-sama kaya. `
 `Tentu, aku akan mengosongkan hari untuk itu. `
-`Silahkan buat reservasi." `
+`Silakan buat reservasi." `
 `"Oke. `
 `Jangan berpikir untuk melewatkannya." `
 `"Ya, Aku mengandalkanmu. `
@@ -555,7 +555,7 @@
 `Oke, bagaimana dengan kabar baiknya?" `
 `"Aku berhasil menghubungi para eksekutif dari pihak lain. `
 `Aku menjelaskan situasi kita, `
-`kami telah memberitahu mereka bahwa kami tidak memiliki niat untuk merusak citra produk mereka, dan berhasil mendapatkan kesepahaman. `
+`kami telah memberi tahu mereka bahwa kami tidak memiliki niat untuk merusak citra produk mereka, dan berhasil mendapatkan kesepahaman. `
 `Mereka akan mengirimkan persyaratan mereka dalam beberapa hari ke depan, dan jika persyaratan itu terpenuhi, mereka berjanji akan menarik tuntutan mereka. `
 `Ini adalah ajuan mereka menurut orang nomor dua di dewan direksi mereka." `
 `"Bagaimana kesanmu?" `
@@ -665,7 +665,7 @@
 `"Hoh. `
 `...Acara apa?" `
 `"...Mungkin ini lebih dekat dengan pertaruhan daripada acara. `
-`...Lagi pula, sihir tanpa menggambil resiko tidak akan pernah bisa menghasilkan keajaiban." `
+`...Lagi pula, sihir tanpa menggambil risiko tidak akan pernah bisa menghasilkan keajaiban." `
 `Nanjo telah mendengar Kinzo mengatakan ini berkali-kali sebelumnya. `
 `Kamu bisa menyebutnya kalimat favorit Kinzo. `
 `...Kinzo tampaknya percaya bahwa sihir dan keajaiban bisa terjadi jika kamu mempertaruhkan nasibmu sendiri dengan risiko dan berhasil menang... `
@@ -712,7 +712,7 @@
 `Aku sibuk." `
 `"Genji di sini. `
 `Semuanya telah sampai." `
-`"Terus? `
+`"Memangnya apa hubungannya denganku? `
 `Berikan saja teh atau semacamnya." `
 `"...Tentu. `
 `Akan ku lakukan." `
@@ -722,7 +722,7 @@
 `...Mungkinkah ada tamu yang bisa membuat Kinzo keluar dari ruangannya "ketika waktunya tiba", seperti yang dia katakan? `
 `Kinzo hanya memikirkan satu orang, tetapi itu adalah tamu yang tidak akan muncul... `
 `Nanjo menatap lukisan sang penyihir dengan ekspresi datar, tidak tahu apakah dia tersenyum atau sedih, lalu menatap ke langit yang berwarna abu-abu... `
-`Jadi, apa semua bidaknya sudah di tempat...? `
+`Jadi, apa semua Piece-nya sudah di tempat...? `
 `Haruskah kita menyusunnya lagi dan memulai permainan baru? `
 `"Apakah ada sanggahan dari mu...?" `
 `"...Tidak, tidak ada." `

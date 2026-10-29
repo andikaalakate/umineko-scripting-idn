@@ -7,13 +7,13 @@
 ` ...uuuuu......" `
 ` "George-kun, Diam sebentar.! `
 ` Pembunuhan baru saja terjadi di depan matamu, kan?! `
-` Apa kau meliat pelakunya?! `
+` Apa kau melihat pelakunya?! `
 ` Atau tidak?!!" `
 ` "...S-soal itu, umm, `
 ` ...bagaimana cara saya menjelaskannya...?! `
 ` G-Genji-san." `
 ` "......Kami bahkan tidak bisa menjelaskan apa yang terjadi di depan mata kami." `
-` "Itu tepat, umm, ...tejadi di depan mata kami! `
+` "Itu tepat, umm, ...terjadi di depan mata kami! `
 ` {i:Itu} Benar-benar terjadi di depan kami! `
 ` Tetapi, `
 ` ...itu, umm, `
@@ -49,7 +49,7 @@
 ` ...ke pintu belakang." `
 ` "...I-itu benar. `
 ` Seseorang datang ke pintu belakang. `
-` Lalu, karena aku penasaran, aku membuka pintu..." `
+` Lalu, karena saya penasaran, saya membuka pintu..." `
 ` "Seseorang di pintu belakang? `
 ` Siapa itu?!" `
 ` "Biarkan mereka menyelesaikannya! `
@@ -82,9 +82,9 @@
 ` Teoriku benar!!" `
 ` "..."pada awalnya", yang berarti impresimu berubah beberapa saat kemudian, bukan...?" `
 ` "Ya. `
-`......Aku tidak bisa menjelaskannya dengan kata-kata apa yang sudah terjadi. `
+`......Saya tidak bisa menjelaskannya dengan kata-kata apa yang sudah terjadi. `
 `...Dia membunuh Dokter Nanjo dan Kumasawa, ...lalu menghilang. `
-` Pada saat itu, aku yakin dia bukan Kanon..." `
+` Pada saat itu, saya yakin dia bukan Kanon..." `
 ` "Ya! `
 ` Itu benar! `
 ` Seperti yang Genji-san katakan!! `
@@ -114,11 +114,11 @@
 ` menyelesaikan pemeriksaannya dan mengatakan bahwa dia ingin memeriksa kedua mayat tersebut. `
 ` Itu adala hal yang ingin aku lakukan juga. `
 ` Saksi-saksi tidak dapat memahami apa pun, tetapi mereka telah terguncang. `
-`...Jika seseorang diantara kita yang tidak berada di tempat kejadian memeriksa mayat, kita mungkin akan menemukan sesuatu. `
+`...Jika seseorang di antara kita yang tidak berada di tempat kejadian memeriksa mayat, kita mungkin akan menemukan sesuatu. `
 ` ......Namun agak mengejutkan mengetahui bahwa Bibi Rosa juga khawatir dengan mayat-mayat itu. `
 ` Bahkan pada titik ini, aku masih ingin menggunakan petunjuk apa pun yang bisa ku temukan untuk mengungkapkan pelaku dan kebenaran sendiri. `
 ` Tetapi, itu berbeda dengan kasus Bibi Rosa. `
-` ...Bukankah Bibi Rosa mengutamakan eselamatan timbang encari pelakunya? `
+` ...Bukankah Bibi Rosa mengutamakan keselamatan timbang mencari pelakunya? `
 ` Aku sangat tidak mengerti mengapa dia repot-repot meninggalkan barikade kami di ruang tamu, hanya karena dia ingin memeriksa mayat-mayat itu. `
 ` "Kita semua akanmergi ke ruang pelayan bersama. `
 ` Jika kita bergerak bersama, kita akan aman. `
@@ -128,16 +128,16 @@
 ` Aku sedang menyelesaikan teka-teki {f:5:Beatrice}. `
 ` Uu-..." `
 ` "Teka-teki {f:5:Beatrice}? `
-` Apa itu? Tunjukkan padak." `
+` Apa itu? Tunjukkan padaku." `
 ` "...Bibi Rosa, apakah kau, ...umm, akan membawa Maria-chan juga?" `
-` Kelihatannya George-aniki menolak ide untuk membawa Maria tke tempat kejadian yang penuh darah. `
-` ...Namun mempertimbangkan Maria yang akan ditinggal sendirian, akan mebih baik untuk membawanya dengan kita. `
-` ...Pada akhirnya, Itu hanyalah humanisme yang tidak bertanggung jawab dari Aniki. `
-` Kami memutuskan untuk membawa semua orang, termasuk Maria, would untuk pergi ke ruang pelayan. `
+`Kelihatannya George-aniki masih agak enggan membawa Maria ke TKP penuh darah itu.`
+`...Namun bila menimbang kenyataan bahwa Maria bakal ditinggal sendirian di sini, tentu jauh lebih aman membawanya ikut serta bersama kita.`
+`......Pada akhirnya, itu cuma sikap humanisme Aniki yang kurang bertanggung jawab.`
+`{n}Kami memutuskan bahwa kami semua, termasuk Maria, akan pergi ke kamar pelayan.`
 ` Kasur pelayan dipenuhi dengan bercak darah. `
 ` ...Tidak, bukan hanya kasur. `
 ` Seluruh ruangan dipenuhi dengan cat yang mengerikan dari bercak-bercak darah yang tak terhitung jumlahnya. `
-` Adegan mengerikan seerti itu sudah cukup untuk memberi kita gambaran tentang pemandangan menjijikkan yang mereka coba gambarkan... `
+`Pemandangan mengerikan itu saja sudah cukup memberi gambaran wujud menjijikkan yang hendak mereka ceritakan...`
 ` "...Uu-. `
 ` Aaku juga ingin melihatnya!" `
 ` "Maria-chan, tunggu di sini enganku." `
@@ -150,7 +150,7 @@
 ` ...Retinaku sudah terpatri dengan ruangan ini. `
 ` ...Dengan kata lain, sudah terlambat bagiku.... `
 ` "......Huh..." `
-` "D-dimana mereka...?!" `
+` "D-di mana mereka...?!" `
 ` Tepat setelah mereka memasuki ruangan, Gohda-san dan Shannon-chan gemetaran. `
 ` ...Kami terkejut, situasi mengerikan seperti apa yang baru saja muncul sehingga membuat mereka gemetar lagi. `
 ` "Apa yang terjadi? `
@@ -171,7 +171,7 @@
 ` Bukankah kau tidak membuka pintu saat masuk tadi?, Gohda-san?!" `
 ` "...Jadi aa maksudnya ini? `
 ` ...Bukankah ini sama seperti yang ada di kamar Jessica?! `
-` Seseorang lagi-lagi menghilang dari ruangan tertutup?! `
+` Seseorang lagi-lagi menghilang dari Locked Room?! `
 ` Sungguh konyol!!" `
 ` "Saya juga tidak mengerti apa yang baru saja terjadi!! `
 ` Saat kami meninggalkan ruangan, kami yakin telah menguncinya, ......!! `
@@ -180,7 +180,7 @@
 ` Begitu juga dengan Shannon. `
 ` "Dua mayat telah menghilang! `
 ` Ditambah, mereka menghilang di dalam ruangan terkunci! `
-` Bahkan jika Kanon-kun pelakunya, dia seharusna tidak memiliki master key lagi!!" `
+` Bahkan jika Kanon-kun pelakunya, dia seharusnya tidak memiliki Master Key lagi!!" `
 ` "Itu tidak benar...! `
 ` Kanon-kun bukanlah pelakunya...!!" `
 ` "...Shannon... `
@@ -188,15 +188,15 @@
 ` Kanon-kun bukanlah pelakunya. `
 ` Ini pasti ulah seseorang yang terlihat mirip dengannya." `
 ` "Tidak. `
-` Kanon-kun mungkin memiliki master key. `
-` ...Lagipula, master key miliknya ditemukan di dalam saku mayat Jessica. `
+` Kanon-kun mungkin memiliki Master Key. `
+` ...Lagipula, Master Key miliknya ditemukan di dalam saku mayat Jessica. `
 ` ...Lalu siapa yang mengambilnya?" `
 ` "!! `
 ` I-itu benar! `
 ` Itu adalah Dokter Nanjo...!!" `
 ` Itu benar. `
-` Pada saat itu, Dokter Nanjo lah yang memeriksa pakaian Jessica dan menemukan master key miliknya...! `
-` Jadi, Jika seseorang memiliki kesempatan untuk memeriksa mayat Dokter Nanjo, mereka akan dengan mudah mengambil kembali master key miliknya... `
+` Pada saat itu, Dokter Nanjo lah yang memeriksa pakaian Jessica dan menemukan Master Key miliknya...! `
+` Jadi, Jika seseorang memiliki kesempatan untuk memeriksa mayat Dokter Nanjo, mereka akan dengan mudah mengambil kembali Master Key miliknya... `
 ` BibiRosa bawah kasur dan di dalam lemari. `
 ` ...Saat imi, Aku juga mengerti maksudnya. `
 ` Jika kamu mengasumsikan ada dua pelaku, ini mudah untuk dijelaskan. `
@@ -204,29 +204,29 @@
 ` Dia menghabisi Dokter Nanjo dan melarikan diri ke suatu tempat.. `
 ` Orang kedua...kemungkinan ialah orang yang ke-19, {f:5:Beatrice}, yang lokasinya belum diketahui. `
 ` Orang tersebut sebelumnya bersembunyi di bawah kasur pelayan, dan saat mayat Dokter Nanjo disemayamkan di sini, mereka menunggu Genji-san dan yang lainnya pergi. `
-` Kemudian, mereka merangkak keluar, mengambil kembali master key dari Dokter Nanjo, dan membawa keluar kedua mayat untuk suatu alasan. `
-` Jika mereka kemudian mengunci pintu dengan master key, itu akan membuat ruangan menjadi tertutup. `
+` Kemudian, mereka merangkak keluar, mengambil kembali Master Key dari Dokter Nanjo, dan membawa keluar kedua mayat untuk suatu alasan. `
+` Jika mereka kemudian mengunci pintu dengan Master Key, itu akan membuat ruangan menjadi tertutup. `
 ` "*terkekeh-kekeh* `
 ` Kamu menyusunnya dengan cukup cepat, berdasarkan penalaranmu dari kamar Jessica. `
-` Dengan metode itu, kau bisa menciptakan ruangan tertutup bahkan tanpa sihir. `
+` Dengan metode itu, kau bisa menciptakan Locked Room bahkan tanpa sihir. `
 ` Haruskah aku memberi kamu nilai kelulusan? `
 ` Bagaimanapun, ini cukup menarik, ...ada satu hal yang tidak boleh kau lupakan." `
-` "...Jika pelakunya mengambil master key seperti ucapanmu, `
+` "...Jika pelakunya mengambil Master Key seperti ucapanmu, `
 ` ......pelaku tersebut... `
-` mereka {i:harus mengetahui bahwa Nanjo mengambil master key dari tubuh Jessica}." `
+` mereka {i:harus mengetahui bahwa Nanjo mengambil Master Key dari tubuh Jessica}." `
 ` "...Kau tidak perlu mengatakannya... `
 ` Kau mungkin mencoba mengatakan bahwa itu adalah informasi yang hanya diketahui oleh orang-orang di tempat itu, pada waktu itu..." `
 ` "...Hah! `
-` Ruang tertutup ketiga ini dipecahkan begitu cepat sehingga kamu terjebak dan mencoba membuat komentar menyakitkan seperti itu. `
+` Locked Room ketiga ini dipecahkan begitu cepat sehingga kamu terjebak dan mencoba membuat komentar menyakitkan seperti itu. `
 ` Tidak ada seni dalam mengulang konten yang sama berulang kali..." `
 ` Mungkin aku berhasil menggertak, tapi gerakan penyihir itu benar-benar menyakitkan... `
 ` ...Aku bisa merasakan bahwa aku mulai retak di bawah hal yang paling ingin aku tolak. `
 ` Orang ini mencoba mendekati aku dari dua arah. `
-` Di satu sisi, ada serangan frontal, di mana dia mencoba memaksaku untuk percaya bahwa ada penyihir yang menggunakan trik ruang tertutup yang hanya bisa dilakukan oleh penyihir. `
+` Di satu sisi, ada serangan frontal, di mana dia mencoba memaksaku untuk percaya bahwa ada penyihir yang menggunakan trik Locked Room yang hanya bisa dilakukan oleh penyihir. `
 ` ...Dan di sisi lain, ada serangan dari belakang, di mana dia mencoba memancingku untuk menginginkan keberadaan penyihir... dengan memperkuat kecurigaanku terhadap orang-orang terdekatku. `
-` Di ruang tertutup pertama, kapel, dia menggunakan serangan frontal, tapi itu tidak berpengaruh padaku. `
-` Jadi di ruang tertutup kedua, dan sekarang di ruang tertutup ketiga, dia pasti mengubah arah serangannya... `
-` Bagaimanapun, fakta bahwa dia {i:telah} merubah arah serangannya membuktikan bahwa pertahananku memiliki efek. `
+` Di Locked Room pertama, kapel, dia menggunakan serangan frontal, tapi itu tidak berpengaruh padaku. `
+` Jadi di Locked Room kedua, dan sekarang di Locked Room ketiga, dia pasti mengubah arah serangannya... `
+` Bagaimanapun, fakta bahwa dia {i:telah} mengubah arah serangannya membuktikan bahwa pertahananku memiliki efek. `
 ` ...Dan dia pasti sudah menyerah dengan serangan frontal karena jelas dia tidak bisa menang dengan itu... `
 ` ......Aku mencoba menenangkan kegelisahanku dengan memikirkan berbagai hal. `
 ` Tapi ternyata, penyihir itu sudah lama menembus pikiranku. `
@@ -274,25 +274,25 @@
 ` Mereka akan dikembalikan kepadamu pada waktunya, jadi mohon maafkan aku. `
 ` ...Selain itu, kunci-kunci ini milikmu, jadi aku mengembalikannya kepadamu sekarang.." `
 ` Saat Rosa membacanya dengan lantang, isi amplop tersebut tergeletak terbuka di telapak tangannya. `
-` Itu adalah dua master key. `
-` Master key yang ditemukan Nanjo di saku Jessica, yang semula milik Kanon, dan master key Kumasawa. `
+` Itu adalah dua Master Key. `
+` Master Key yang ditemukan Nanjo di saku Jessica, yang semula milik Kanon, dan Master Key Kumasawa. `
 ` "Apa-apaan itu...?! `
 ` Jadi begitu maksudmu ya...? `
 ` Sialan, lagi-lagi kau! `
 ` Kau memaksaku mencurigai para pelayan yang memiliki kunci?!" `
 ` "Aku tidak akan menyebutnya dengan warna merah, oke...? `
-` AKu tidak akan membantah adanya kemungkinan setelah mereka mengunci pintu dan kelua, seseorang bersembunyi di dalam ruangan, oke...? `
+` Aku tidak akan membantah adanya kemungkinan setelah mereka mengunci pintu dan keluar, seseorang bersembunyi di dalam ruangan, oke...? `
 ` *terkekeh-kekeh*!" `
 ` "...Jika mereka bersembunyi di bawah kasur, mereka masih memungkinkan untuk membawa mayat ke suatu tempat. `
 ` Tetapi mereka tidak akan bisa mengunci pintu! `
-` Master key yang mereka susah payah dapatkan itu ditinggal tepat di sini! `
+` Master Key yang mereka susah payah dapatkan itu ditinggal tepat di sini! `
 ` ...Itu benar, aku hampir lupa. `
 ` Bagaimana dengan kunci khusus untuk ruangan ini?, "kunci ruang pelayan"?!" `
 ` "Baiklah. `
 ` {p:1:Kunci-kunci tersebut berada di kotak kunci di tengah ruang pelayan.}. `
 ` DI sana ada beberapa kunci ruang pelayan, tetapi {p:1:semua itu berada di dalam kotak kunci}." `
 ` "Yang berarti situasi ini sama persis seperti di kamar Jessica... `
-` Bukan berarti para pelayan akan membawa kunci yang tidak diperlukan saat mereka sudah memiliki master key. `
+` Bukan berarti para pelayan akan membawa kunci yang tidak diperlukan saat mereka sudah memiliki Master Key. `
 ` Aku terima bahwa semua kunci disimpan di kotak kunci..." `
 ` "Aspek-aspek lainnya juga tetap tidak berubah. `
 ` {p:1:Untuk masuk dan keluar ruangan mustahil dilakukan kecuali melalui pintu tunggal dan jendela tunggal}. `
@@ -303,11 +303,11 @@
 ` {p:1:Keduanya juga terkunci}. `
 ` {p:1:Pintu dan jendela mustahil digunakan untuk masuk atau keluar dalam keadaan terkunci}. `
 ` Jadi, mustahil untuk melepas dan membuat celah untuk memasukkan sesuatu melaluinya sementara kunci masih berfungsi. `
-` Dan tentu saja, {p:1:mustahil untuk membuka kunci pintu tanpa kunci pelayan atau master key}." `
+` Dan tentu saja, {p:1:mustahil untuk membuka kunci pintu tanpa kunci pelayan atau Master Key}." `
 ` "...Sungguh merepotkan harus membacakan semua ini setiap saat. `
 ` Suatu saat nanti, aku harus memikirkan kalimat yang bisa menggabungkan semua ini dan menyingkatnya." `
 ` "Tetapi kamu tidak bisa mengatakan kembali bahwa seseorang bersembunyi di ruangan ini! `
-` ...Namun, hanya dari itu saja tidak akan menggagalkan trik ruang tertutup... `
+` ...Namun, hanya dari itu saja tidak akan menggagalkan trik Locked Room... `
 ` Aaah, sialan, sialan!! `
 ` Percuma, percuma, ini semua percuma...!" `
 ` "*terkekeh-kekeh*! `
@@ -315,10 +315,10 @@
 ` Ayolah, tunjukkan teori anehmu itu." `
 ` "...Memutarbalikkan...papan catur. `
 ` ......Apa yang akan kulakukan jika aku pelakunya? `
-` Aku membawa myat ke suatu tempat. `
+` Aku membawa mayat ke suatu tempat. `
 ` ...Aku meninggalkan surat. `
 ` ......Aku mengunci pintu dari dalam. `
-` ...Lalu aku hanya perlu meninggalkan uangan dengan suatu cara. `
+` ...Lalu aku hanya perlu meninggalkan ruangan dengan suatu cara. `
 ` ......Sialan, aoa itu memungkinkan?! `
 ` Kau telah mengatakannya dengan merah bahwa kau tidak bisa keluar kecuali melalui pintu dan jendela...! `
 ` .........Ah-" `
@@ -329,7 +329,7 @@
 ` ...Itu dia. `
 ` Ini bukanlah pertanyaan, inilah jawabannya... `
 ` "Beato, `
-` ...Sebelum aku memintamu mengulang Kembali ucapanmu, aku ingin memastikan {i:definisi dari into rahasia} yang kau gunakan." `
+` ......Sebelum meminta pengulangan, aku ingin memastikan {i:definisi dari pintu-pintu rahasia} yang kaumaksud itu."`
 ` "Apa yang kau pikirkan? `
 ` Baiklah, aku akan menjelaskannya. `
 ` Pintu rahasia merujuk pada pintu masuk atau keluar yang tidak bisa dikenal oleh mereka yang tidak tahu. `
@@ -337,11 +337,11 @@
 ` "...Dengan kata lain, jika kau tidak bisa keluar dengan itu,maka itu tidak termasuk pintu rahasia?" `
 ` "Hoh. `
 ` ......Jadi itu permainanmu." `
-` "Aku dipaksa berpikir untuk mengetahui cara agar pelaku mampu melarikan diri dari ruang tertutup. `
+` "Aku dipaksa berpikir untuk mengetahui cara agar pelaku mampu melarikan diri dari Locked Room. `
 ` ...Rupanya itu salah. `
 ` Sang pelaku tidak melarikan diri! `
 ` Jadi, mereka memutuskan untuk bersembunyi sampai kami semua keluar!" `
-` Selama ruang tertutup kedua berlangsung, aku mencoba menerapkan teori ini kepada Kanon-kun. `
+` Selama Locked Room kedua berlangsung, aku mencoba menerapkan teori ini kepada Kanon-kun. `
 ` ...tetapi setelah mengetahui bahwa "Kanon-kun telah dibunuh" dalam merah, aku menyerah. `
 ` Setelah itu, aku menyatakan bahwa orang ketiga mungkin masih ada di dalam ruangan, sebelum melarikan diri melalui pintu rahasia. `
 ` Kemudian, untuk pertama kali, aku dihadapkan dengan kalimat merah yang mengatakan bahwa "tidak ada pintu rahasia". `
@@ -351,14 +351,14 @@
 ` Jadi, jika kita memiliki sesuatu semacam "rak tersembunyi" atau "lemari rahasia", sebagai contoh, itu tidak termasuk ke dalam "pintu rahasia"! `
 ` Itu berarti, orang ketiga dari kamar Jessica bersembunyi di sana, menunggu kami semua keluar! `
 ` Heh, sungguh menyedihkan, itu hanyalah permainan kata-kata! `
-` Sepertinya teknik tersebut cukup untuk mengatasi bahkan ruang tertutup ketiga. `
+` Sepertinya teknik tersebut cukup untuk mengatasi bahkan Locked Room ketiga. `
 ` Jika ada rak tersembunyi di Bawah Kasur atau semacamnya, itu sudah cukup. `
 ` Sang pelaku bersembunyi i suatu tempat, menunggu kami semua keluar. `
 ` ......Sang pelaku pun masih terjebak di dalam ruangan hingga sekarang!! `
 ` Yang berarti...pada saat ini! `
 ` Sang pelaku masih bersembunyi di ruang pelayan, sambio menahan napas...!!! `
 ` Itu berarti......sial... `
-` Meskipun kita tersiksa oleh ruang tertutup sebanyak tiga kali, `
+` Meskipun kita tersiksa oleh Locked Room sebanyak tiga kali, `
 ` ...pada saat ini, kita berhasil memojokkan pelakunya!! `
 ` "Akhirnya aku bisa mengerti. `
 ` ...Terimalah ini, Beato!! `
@@ -373,7 +373,7 @@
 ` Terima yang satu ini!! `
 ` Ulangi ucaanku!!" `
 ` Aku tidak tahu bagaimana mereka bersembunyi di dalam ruangan. `
-` Namun jika mereka bersembunyi, maka ini telah menjawan trik ruang tertutup kedua, kamar Jessica, disaat yang bersamaan!! `
+` Namun jika mereka bersembunyi, maka ini telah menjawan trik Locked Room kedua, kamar Jessica, disaat yang bersamaan!! `
 ` Akhirnya aku berhasil mengejarnya! `
 ` Dengan ini, Aku bisa menjelaskan semuanya! `
 ` Penyihir itu tidak ada, dan aku tidak perlu menuduh siapapun lagi!! `
@@ -396,8 +396,8 @@
 ` {p:1:Kau tidak kompeten}!" `
 ` "*terkekeh-kekeh*, {p:1:hiiihhi{0}hi{0}hhi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hihihi}!!" `
 ` "...B-bodohnyaaaa... `
-` Jadi, ......ini benar-benar...rang tertutup......? `
-` Padahal aku sudah menemkan jalan keluranya. `
+` Jadi, ......ini benar-benar...Locked Room......? `
+` Padahal aku sudah menemukan jalan keluarnya. `
 ` Jika kau bersembunyi, ...maka itu dapat menjelaskan semuanhya. `
 ` Padahal aku baru saja berpikir berhasil menyelesaikan trikmu, ......sial..." `
 ` "......N-Nnngyaaaaaaaaaaaaahhhhhhhhhh!!" `
@@ -422,7 +422,7 @@
 ` Tidak ada satupun yang bersembunyi! `
 ` Tidak ada pintu rahasia, dan tidak ada jalan untuk keluar pada saat pintu atau jendelanya terkunci!! `
 ` Aapa kau baru saja membuktikan bahwa semua itu mustahil?! `
-` Apakah Bukti Iblis... `
+` Apakah Devil's Proof... `
 ` telah terpenuhi... `
 ` dengan serangan frontal?! `
 ` Mustahil, `
@@ -442,7 +442,7 @@
 ` e `
 ` er `
 ` ???" `
-` "Kau sebut itu sihir?! Aku akan memuktikan bahwa penyihir itu tidak ada!! `
+` "Kau sebut itu sihir?! Aku akan membuktikan bahwa penyihir itu tidak ada!! `
 ` Aku tidak akan mempercayaimu!! `
 ` Kau menggunakan sihir... `
 ` mengejek dan membunuh semua orang hanya untuk kesenangan? `
@@ -469,16 +469,16 @@
 ` Dokter Nanjo sudah mengonfirmasi bahwa dia telah mati! `
 ` Apa itu berarti bahwa Dokter Nanjo merupakan rekannya?! `
 ` Itu salah!! `
-` Aju juga telah memastikan kematian Jessica! `
+` Aku juga sudah memastikan bahwa Jessica benar-benar mati!`
 ` Memang benar, aku belum pernah memeriksa mayat sebelumnya, tapi dia benar-benar mati! `
 ` Aku rasa dia sudah mati!! `
-` Tidak, itu pasti sesuatu yang aku pikirkan, tapi tunggu sebentar... `
+` Tidak, dia mungkin, pastinya, tentu saja, setidaknya kurasa begitu—tapi harusnya iya, tidak, tidak......`
 ` ...dia sudah mati!! `
 ` Dia sudah mati!!! `
 ` "Jessica terlibat dalam hal itu. `
 ` Dan Nanjo, yang memeriksa mayatnya, juga ikut terlibat. `
 ` *terkekeh-kekeh*!! `
-` Dan itu membuat ruang tertutup ketiga terdengar konyol, bukan?" `
+` Dan itu membuat Locked Room ketiga terdengar konyol, bukan?" `
 ` Ya, itu sangat sederhana. `
 ` Dokter Nanjo memang terlibat, dengan kata lain, dia berada di pihak sang pelaku, ...yang berarti...yang berarti... `
 ` dari awal ia tidak pernah mati?! `
@@ -487,7 +487,7 @@
 ` ...Tidak, bukan begitu! `
 ` Para pelayan yang setuju merahasiakannya, Genji-san dan Gohda-san, bahkan Shannon-chan, mereka juga ikut terlbat! `
 ` Lalu, orang yang mengambil kunci dari tas Maria adalah Jessica... `
-` tiak, itu pasti George-aniki! `
+` tidak, itu pasti George-aniki! `
 ` Lagipula, jika Shannon-chan berada di pihak sang pelaku, itu akan membuat George-aniki berada di pihak yang sama!! `
 ` Tunggu, tunggu sebentar, mereka serigala... `
 ` Mereka semua serigala!! `
@@ -505,11 +505,11 @@
 ` "{p:1:Jika kau menerimaku, seluruh teka-teki akan terselesaikan}. `
 ` {p:1:Drengan kekuataku, segala jenis uang tertutup dapat dihancurkan}!!" `
 ` "Battler, tidakkah kau ingin menyerahkan dirimu pada seseorang yang berkuasaa?? `
-` {p:1:aku akan menjadikanmu sebagai pion favoritku}. `
+` {p:1:aku akan menjadikanmu sebagai furnitur favoritku}. `
 ` {p:1:Aku akan sangat encintaimuh dan membuatmu sebagai mainanku hingga au berubah menjadi abu}..." `
 ` "{p:1:*terkekeh-kekeh*hihihi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hya{0}hya{0}hya{0}hha{0}hha{0}ha{0}ha{0}ha{0}hha{0}ha{0}ha{0}hha{0}hha{0}hha{0}hha{0}hha{0}hhahha}!!!" `
 ` ".........Sekarang, semuanya sudah jelas. `
-` Tidak ada lagi alsan untuk ragu." `
+` Tidak ada lagi alasan untuk ragu." `
 ` "Huh...? `
 ` ...Apa yang kau katakan...?" `
 ` "Kau selalu mengatakan bahwa mereka berdua telah mati, tetapi mereka tidak ada di sini. `
@@ -519,14 +519,14 @@
 ` Seperti yang Bibi Rosa katakan, dia menatap kami semua dengan ekspresi marah. `
 ` 'A- `
 ` Apa... `
-` Maksud anda lelucon...?!" `
+` Maksud Anda lelucon...?!" `
 ` "Aku sudah mengatakannya di kamar Jessica-chan. `
 `...Kau tidak bisa mempercayai siapapun selain dirimu sendiri dan mereka yang mayatnya telah ditemukan. `
-` Dan semenjak kita tidak dapat menemukan edua mayat tersebut, kita belum bisa mengonfirmasi bahwa mereka telah dibunuh." `
+` Dan semenjak kita tidak dapat menemukan kedua mayat tersebut, kita belum bisa mengonfirmasi bahwa mereka telah dibunuh." `
 ` "...T-tolong tunggu sebentar, Bibi Rosa. `
 ` Apa maksudmu...?!" `
 ` "Dokter Nanjo dan Kumasawa-san tidak mati, mereka masih hidup! `
-` Kita dibuat percaya bahwa mereka telah dibunuh, tetapi mereka asti bersemmbunyi di suau tempat di mansion ini. `
+` Kita dibuat percaya bahwa mereka telah dibunuh, tetapi mereka pasti bersembunyi di suatu tempat di mansion ini. `
 ` Semua tu agar mereka dapat menyerang kita!!" `
 ` "Bagaimana kau bisa tahu?! `
 ` Apa kau curiga bahwa Gohda-san dan yang lainnya berbohong?!" `
@@ -554,7 +554,7 @@
 ` Untuk berpikir bahwa kau akan membalas hutang budi selama sepuluh tahun dengan pengkhianatan!! `
 ` Aku akan menarik pelatuk ini tanpa belas kasihan!!" `
 ` "Bagaimana...... `
-` ......bagaimana bisa anda...? `
+` ......bagaimana bisa Anda...? `
 ` ...ini... `
 ` terlalu kejam..." `
 ` "...B-bibi Rosa!! `
@@ -572,11 +572,11 @@
 ` Aku tidak peru menjadi seperti George-aniki... `
 ` untuk menyadari bahwat Shannon-chan merasa ditusuk di dalam hatinya, membuatnya terlihat menangis darah... `
 ` "Shannon-san, berdirilah... `
-` ...Rosa-sama, memang benar saya, Gohda, belum bekerja selama bertahun-tahun, dan aku mengerti bahwa aku belum mendapatkan kepercayaanmu..." `
-` "...Bagaimanapun...bisakah anda untuk setidaknya percaya pada Shannon-san...?! `
+` ...Rosa-sama, memang benar saya, Gohda, belum bekerja selama bertahun-tahun, dan saya mengerti bahwa saya belum mendapatkan kepercayaan Anda..." `
+` "...Bagaimanapun...bisakah Anda untuk setidaknya percaya pada Shannon-san...?! `
 ` Dia telah mengorbankan selama 10 tahun bekerja pada keluarga Ushiromiya...! `
-` Saya tidak meminta anda mempercayai saya...! `
-` Namun stidaknya, bisakah anada percaya pada Shannon-san...?!!" `
+` Saya tidak meminta Anda mempercayai saya...! `
+` Namun setidaknya, bisakah Anda percaya pada Shannon-san...?!!" `
 ` ...Tetapi...bahkan aku sudah tidak mengerti lagi!! `
 ` Aku tidak pahamd!! `
 ` Kita tidak bisa menemukan jawbannya tanpa mencurigai mrerka!!! `
@@ -596,8 +596,8 @@
 ` ...Berdasarkan argumen Rosa-san, jika mereka menemukan mayatnya, maka mereka terbukti tidak bersalah. `
 ` Tapi itu hanya berlaku untuk para mayat. `
 ` Bahkan jika para penyintas mencari ke keseluruhan mansion dan menemukan mayat-mayat itu, pada akhirnya, ketidakbersalahan mereka sendiri tidak akan pernah terbukti. `
-` “Mereka menculik Dokter Nanjo dan Kumasawa-san, membunuh mereka di tempat lain, dan mengunci ruangan tertutup dengan master key mereka sendiri.” `
-` kecuali ruangan tertutup itu bisa dibobol dengan metode lain selain itu, `
+` “Mereka menculik Dokter Nanjo dan Kumasawa-san, membunuh mereka di tempat lain, dan mengunci ruangan tertutup dengan Master Key mereka sendiri.” `
+` kecuali Locked Room itu bisa dibobol dengan metode lain selain itu, `
 ` ...tidak mungkin membuktikan ketidakbersalahan mereka... `
 ` ...Tetapi......itu tidak mungkin dilakukan!! `
 ` Mereka hanya punya satu kesempatan untuk membuktikan ketidakbersalahan mereka. `
@@ -608,39 +608,39 @@
 ` Jadi semua sudah jelas, bukan...? `
 ` "...Rosa-sama, `
 ` kami furnitur siap melayani keluarga Ushiromiya. `
-` ...Baik anda percaya atau tidak, itu bukan urusan kami. `
-` Terlepas dari penilaian apa pun yang anda berikan, kami akan terus melayani hingga akhir hayat." `
+` ...Baik Anda percaya atau tidak, itu bukan urusan kami. `
+` Terlepas dari penilaian apa pun yang Anda berikan, kami akan terus melayani hingga akhir hayat." `
 ` "Kau sangat layak sebagai seorang pelayan. `
 ` ...Aku sangat mengerti alas an Ayah sangat mempercayaimu. `
 ` Sangat mengharukan bahwa aku harus mencurigaimu." `
 ` "............" `
-` Genji-san memasukan tangan ke dalam sakunya dan mengambil master key. `
+` Genji-san memasukan tangan ke dalam sakunya dan mengambil Master Key. `
 ` ...Kemudian, ia meletakkannya di atas meja yang ada di dekatnya. `
 ` "...Saya yakin hal ini diberikan kepada saya sebagai tanda kepercayaan. `
 ` Jika kepercayaan itu telah hilang, saya pikir wajar saja jika saya mengembalikannya." `
 ` "......... `
 ` ...Keputusan yang bijak. `
-` Master key ini merupakan alasan utama kalian dicurigai selama ini. `
+` Master Key ini merupakan alasan utama kalian dicurigai selama ini. `
 ` Mungkin terdengar sederhana bahwa melepaskan hal-hal tersebut dapat menghilangkan kecurigaan itu, `
 ` tetapi aku tidak berpikir itu hal yang buruk." `
 ` "......Kalian berdua." `
 ` Genji-san menatap Gohda-san dan Shannon-chan. `
-` ...Mereka berdua mengangguk dan meletakkan master key mereka di atas meja. `
-` Bibi Rosa meletakkan dua master key yang keluar dari amplop. `
-` Dengan ini, kelima master key telah terkumpul di tempat ini. `
+` ...Mereka berdua mengangguk dan meletakkan Master Key mereka di atas meja. `
+` Bibi Rosa meletakkan dua Master Key yang keluar dari amplop. `
+` Dengan ini, kelima Master Key telah terkumpul di tempat ini. `
 ` Dengan kata lain, ini adalah bukti bahwa semua pelayanan para pelayan hingga hari ini telah dibatalkan, `
 ` bahkan kehormatan terakhir yang seharusnya mereka dapatkan pun telah dirampas dari mereka... `
 ` "Maria, serahkan tasmu." `
 ` "...Uu-! `
 ` Berikan!!" `
-` Bibi Rosa mengambil paksa tas Maria, memasukkan maser key ke dalamnya, dan ia menunjukkannya salah satunya agar semua orang dapat melihatnya. `
-` Dia menunjukkan kepada kami bahwa ia memiliki seluruh master key. `
+` Bibi Rosa mengambil paksa tas Maria, memasukkan Master Key ke dalamnya, dan ia menunjukkannya salah satunya agar semua orang dapat melihatnya. `
+` Dia menunjukkan kepada kami bahwa ia memiliki seluruh Master Key. `
 ` "...A-Apa kau puas, Bibi Rosa? `
-` ...Sekarang kau memiliki semua master key. `
+` ...Sekarang kau memiliki semua Master Key. `
 ` ...Apakah itu tidak memuaskanmu?!!" `
 ` "Ya, aku puas. `
 ` Bahkan jika aku tidak mempercayai semua orang, setidaknya aku mempercayai diriku sendiri!" `
-` "Aku memiliki senapan dan master key untuk diriku sendiri! `
+` "Aku memiliki senapan dan Master Key untuk diriku sendiri! `
 ` Sekarang, aku tidak perlu mencurigai siapapun. `
 ` Bukankah kalian senang? `
 ` Mulai sekarang kalian tidak perlu dicurigai lagi! `
@@ -653,11 +653,11 @@
 ` Dia tidak memerlukan kunci. `
 ` ...Tidak peduli siapapun yang memiliki kunci tersebut. `
 ` Kihihihihihihihihihihihihihi...!" `
-` "Bukanah sudah ku katakan untuk berhenti tertawa seperti itu?!! `
+` "Bukankah sudah ku katakan untuk berhenti tertawa seperti itu?!! `
 ` ...? `
 ` Ada apa, Battler-kun?" `
 ` ...Aku memotong pembicaraan mereka berdua. `
-` ...Tidak, bukkan hanya itu. `
+`...Tidak, bukan begitu.`
 ` ...Aku sedang berlutut...dan memeluk kepala Maria. `
 ` ...Aku...menangis. `
 ` "Cukup...hentikan, Bibi Rosa... `
@@ -673,7 +673,7 @@
 ` ulah sang penyihir... `
 `...Penyihir yang... `
 ` melakukannya... `
-` ...Segala jenis trik dan ruang tertutup... `
+` ...Segala jenis trik dan Locked Room... `
 ` ......Itu hanyalah, hanya... `
 ` ...berarti bahwa {f:5:Beatrice} itu benar-benar ada, `
 ` ......dan ia memang seorang penyihir... `
@@ -693,7 +693,7 @@
 ` ......Penyihir itu "ada". `
 ` Mereka "ada". `
 ` Dan akan "datang" suatu saat nanti." `
-` "......Kamu pecaya pada Beato, jadi kamu akan diundang ke Tanah Emas. `
+` "......Kamu percaya pada Beato, jadi kamu akan diundang ke Tanah Emas. `
 ` ...Secepatnya. `
 ` ...Itu akan terjadi secepatnya. `
 ` Jadi tidak ada yang perlu dikhawatirkan lagi. `
@@ -711,27 +711,27 @@
 ` Setelah Maria mengusap pipiku dengan lembut saat air mataku terus menetes, `
 ` ...ia mencium keningku, selembut bulu. `
 ` Untuk sejenak, ...senyum Maria, yang dulu terasa menakutkan,  kini tampak seperti senyum seorang malaikat... `
-` "Kami telah mengembalikan master key, ...tetapi kesetiaan kami kepada keluarga Ushiromiya tidak akan berubah. `
+` "Kami telah mengembalikan Master Key, ...tetapi kesetiaan kami kepada keluarga Ushiromiya tidak akan berubah. `
 ` ......Mulai sekarang, kami tidak akan masuk ke ruang tamu tanpa izin. `
 ` Rosa-sama, tolong kunci ruang tamu dari dalam." `
 ` "...Kau sungguh sangat bisa diandalkan. `
 ` Ketika topan berlalu, ...jika suara burung camar kembali ke pulau ini lagi, `
 ` ......aku bertanya-tanya apakah kita bisa saling mempercayai lagi." `
-` “...Jika anda bersedia memberikan kepercayaan anda kembali pada kami, tak ada kebahagiaan yang lebih besar dari itu.” `
+` “...Jika Anda bersedia memberikan kepercayaan Anda kembali pada kami, tak ada kebahagiaan yang lebih besar dari itu.” `
 ` "aku paham. `
 ` ...Kita pasti bisa saling memercayai satu sama lain. `
 ` ...Saat burung dara menangis." `
 ` "......Alangkah baiknya kita meninggalkan ruangan ini sampai polisi tiba. `
 ` Rosa-sama, jika berkenan tolong kunci ruangan ini. `
 ` ...Kami akan Kembali ke dapur. `
-` Jika anda membutuhkan sesuatu, tolong perintahkan kami kapanpun." `
+` Jika Anda membutuhkan sesuatu, tolong perintahkan kami kapanpun." `
 ` "Terima kasih. `
 ` ......Jika kau serigala, `
 ` betapa beraninya kau berbicara. `
 ` ...Dan jika kamu domba, `
 ` ......maka aku menyesal telah melemparkanmu ke dalam kandang serigala." `
 ` "...Furnitur mempercayakan nasibnya kepada keluarga besar. `
-` ...Jika saya bisa mendapatkan kembali kepercayaan anda dengan mengorbankan hidup saya ini, `
+` ...Jika saya bisa mendapatkan kembali kepercayaan Anda dengan mengorbankan hidup saya ini, `
 ` saya akan menganggapnya sebagai kehormatan besar." `
 ` "............ `
 ` Saya harap kalian semua dapat tetap aman hingga badai berlalu, jika hal itu memungkinkan. `
@@ -747,8 +747,8 @@
 ` ...Wajahnya sangat memalukan, `
 ` ...tetapi itu kembali ke wajah Gohda-san yang kita kenal. `
 ` "......Saya juga akan menunggu di dapur. `
-` ...Jika anda butuh sesuatu, tolong hubungi saya kapanpun. `
-` ......Jika anda menginginkan makanan hangat, saya, Gohda, akan menyiapkan yang terbaik untuk anda." `
+` ...Jika Anda butuh sesuatu, tolong hubungi saya kapanpun. `
+` ......Jika Anda menginginkan makanan hangat, saya, Gohda, akan menyiapkan yang terbaik untuk Anda." `
 ` "......Terima kasih. `
 ` Aku tidak sabar menunggu sarapan buatanmu besok. `
 ` ...Dan kapalnya mungkin akan dating di tengah hari besok. `
@@ -766,7 +766,7 @@
 ` "...Aku...akan ikut bersama mereka." `
 ` "...Tidak apa-apa, George-sama... `
 ` Tolong, kembalilah ke ruang tamu. `
-` Sudah tidak ada lagi master key. `
+` Sudah tidak ada lagi Master Key. `
 ` Jadi, jika kau bersama Rosa-sama di ruang tamu, kau tidak akan terancam oleh siapapun." `
 ` "Kau benar. `
 ` ...Begitulah keadaan yang seharusnya terselesaikan, bukan? `
@@ -805,8 +805,8 @@
 ` ......Baiklah, Shannon. `
 ` Mari kita pergi." `
 ` "Ya... `
-`...Rosa-sama, jika anda berkenan. `
-` Jika anda memiliki permintaan, tolong panggil saya kapanpun." `
+`...Rosa-sama, jika Anda berkenan. `
+` Jika Anda memiliki permintaan, tolong panggil saya kapanpun." `
 ` "......Maafkan aku karena telah mengatakan hal yang jahat. `
 ` ......Aku tidak berharap kau memaafkanku hingga besok pagi. `
 ` Namun saat pagi datang, izinkan aku meminta maaf kembali." `
@@ -824,7 +824,7 @@
 ` Kenapa kau... `
 ` ...mengatakan... `
 `...hal seperti itu...?" `
-` "Hanya ada 5 master key? `
+` "Hanya ada 5 Master Key? `
 ` Siapa yang akan mempercayai itu? `
 ` Sudah jelas ada semacam kunci duplikat. `
 ` ...Seolah-olah kita bisa mempercayai mereka hanya karena mereka mengeluarkan kunci dari saku mereka....!!" `
@@ -836,21 +836,21 @@
 ` Mereka telah menunjukkan bahwa mereka bersedia melangkah sejauh ini, dan kau masih tidak bisa mempercayai mereka?! `
 ` Ini kejam, ...terlalu kejam...!" `
 ` "Itu adalah bukti sang iblis! `
-` Seluruh master key hanya ada 5?! `
-` Mustahil embuktikan hal semacam itu!! `
-` Kau bisa menunjukkan bahwa da 5 master key yang diletakkan di sana! `
+` Seluruh Master Key hanya ada 5?! `
+` Mustahil membuktikan hal semacam itu!! `
+` Kau bisa menunjukkan bahwa da 5 Master Key yang diletakkan di sana! `
 ` Tetapi au tidak bisa membuktikan adanya lebih dari 5 master key!! `
 ` Hanya iblis dan penyihir yang dapat membuktikan hal semacam itu, bukan?!" `
 ` "Uwaaaaaaaaaaaaaaaaaaaaaaaaaaaahh!!! `
 ` Cukup hentikan, hentikan...!! `
 ` Tolong, {f:5:Beatrice}, tunjukkan dirimu sekarang, `
-` dan katakana pada bibi Rosa dengan merah bahwa "hanya ada 5 master keys"!! `
+` dan katakana pada bibi Rosa dengan merah bahwa "hanya ada 5 Master Key"!! `
 ` Tolong, aku mohon, hal ini hanya bisa dibuktikan oleh iblis, oleh penyihir sepertimu! `
 ` Tolong, Beato, tunjukkan dirimu dan katakan pada Bibi Rosa bahwa itu semua total keseluruhan master key, `
 ` dan dengan begitu tidak perlu mencurigi siapapun lagi...!!!" `
 ` " `
-` {p:1:Master key hanya ada 5}. `
-` {p:1:Master key hanya ada 5}." `
+` {p:1:Master Key hanya ada 5}. `
+` {p:1:Master Key hanya ada 5}." `
 ` ...*terekeh* Bagaimana? `
 ` Tidak peduli berapa banyak aku mengatakannya, itu tidak akan sampai di telinga Rosa. `
 ` Lagipula, keliatannya masih ada orang yang menyangkal keberadaanku, bukan? `
@@ -860,21 +860,21 @@
 ` Jadi aku mohon, tolong hntikan!! `
 ` Cepat hentikan! Hentikan!! `
 ` Aaaaaaaaaaaaaagggghhh!!" `
-` "Hanya dengan kata-kata tidak akan cukup, tunjukkan denan aksimu. `
+` "Hanya dengan kata-kata tidak akan cukup, tunjukkan dengan aksimu. `
 ` Berjanjilah dari lubuk hatimu bahwa kau akan menjadi furniturku." `
 ` "Bisakah kau melakukannya? `
-` Lepaskan bajum, telanjanglah, kemudian letakkan tanganmu di tanah samil merangkak. `
+` Lepaskan bajumu, telanjanglah, kemudian letakkan tanganmu di tanah sambil merangkak. `
 ` Pakaian adalah bukti kemanusiaan seseorang. `
 ` Mulai sekarang, kau akan menjadi furniturku, jadi wajar jika kau akan kehilangan hal itu!!" `
 ` "Lalu bersujudlah, buat lidahmu menjalar di sepatuku. `
 ` Bisakah kau melakukannya? `
 ` Kau bisa melakukannya, bukaaaaaan?? `
 ` Saat kau melakukannya, aku akan muncul dan mengatakannya dalam merah! `
-` Aku akan mengatakan pada Rosa bahwa {p:1:hanya ada 5 master key}!!" `
+` Aku akan mengatakan pada Rosa bahwa {p:1:hanya ada 5 Master Key}!!" `
 ` "Oh, tentu saja, kau tidak akan pernah melepaskan kebanggaanmu yang sombong itu. `
 ` Tapi kau sudah berbuat baik, kau sudah berbuat lebih dari cukup, dan kau mulai merasakan sensasi yang menggelikan itu, bukan? `
-` Untuk sejenak, kau mugkin berpikir bahwa menjilati sepatuku tidaklh seburuk itu, bukan? `
-` Lalu kaau langsung menyangkalnya dan merasa malu, bukaaaaaaaan?? `
+` Untuk sejenak, kau mungkin berpikir bahwa menjilati sepatuku tidaklah seburuk itu, bukan? `
+` Lalu kalau langsung menyangkalnya dan merasa malu, bukaaaaaaaan?? `
 ` Hanya dengan melihat ekspresimu serasa seperti di surga!!" `
 ` "Wajahmu yang terlihat menyedihkan, terlihat bagus di dalam cermin, `
 ` kau akan sadar betapa rendahnya dirimu, sambil telanjang dan menjilati sepatuku, kaaaaan? `

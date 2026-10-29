@@ -66,7 +66,7 @@
 `*batuk*batuk*, *batuk*batuk*batuk*!!" `
 `Jessica melempar berbagai bantal kepadanya. `
 `Tapi dipertengahan, dia terkena serangan asma dan mulai sesak napas cukup parah. `
-`Shannon bergegas lari ke meja samping terdekat dan mulai mencari-cari diatas meja. `
+`Shannon bergegas lari ke meja samping terdekat dan mulai mencari-cari di atas meja. `
 `Sebuah keranjang lucu diletakkan di sana, dan di dalamnya ada bronkodilator milik Jessica. `
 `Shannon mengambil dan menyerahkannya pada Jessica. `
 `Serangan asma Jessica selalu datang tiba-tiba. `
@@ -153,7 +153,7 @@
 `"...*kekeh*kekeh* Maaf, maafkan aku. `
 `Ini sama seperti dokter. `
 `Kamu bergantung pada mereka ketika kamu khawatir tentang kesehatan mu, tapi setelah kamu sembuh, kamu lupa berterima kasih pada mereka. `
-`...Aku belum pernah diberi ucapan terimakasih sebagai penyihir, jadi aku tidak tahan dan bertindak sedikit kasar. `
+`...Aku belum pernah diberi ucapan terima kasih sebagai penyihir, jadi aku tidak tahan dan bertindak sedikit kasar. `
 `Maafkan aku." `
 `"......Rasa terima kasih yang kurasakan tidak pernah luput dari ingatanku. `
 `...Berkat kekuatanmu aku dapat mencapai kebahagiaan, {f:5:Beatrice}-sama. `
@@ -207,7 +207,7 @@
 `"Umm, ......ini. `
 `Aku benar-benar berterima kasih. `
 `Aku percaya kamu melakukan lebih dari cukup untuk ku, jadi aku mengembalikan ini." `
-`Benda yang diletakan Shannon dengan perlahan diatas meja...adalah bros kupu-kupu berwarna emas. `
+`Benda yang diletakan Shannon dengan perlahan di atas meja...adalah bros kupu-kupu berwarna emas. `
 `"Tidak ada gunanya mengembalikan itu. `
 `Jika kamu terus memegangnya, hubungan mu akan tetap terjaga selamanya." `
 `"...Mungkin kekuatan sihir yang menyatukan kami, `
@@ -241,7 +241,7 @@
 `Dia sendiri pernah seperti itu di masa lalu...tidak, mungkin dia masih seperti itu sampai sekarang. `
 `{f:5:Beatrice} jelas seorang penyihir, dengan kekuatan yang aneh, dan menakutkan. `
 `Kebanyakan orang mungkin tidak ingin dekat dengannya jika mereka bisa menghindarinya. `
-`Tentu, bahkan mereka yang bergantung pada kekuatan aneh terkadang merasa ketakutan daripada rasa terimakasih. `
+`Tentu, bahkan mereka yang bergantung pada kekuatan aneh terkadang merasa ketakutan daripada rasa terima kasih. `
 `...Pasti menyakitkan bagi penyihir itu karena hal ini terjadi berulang kali. `
 `Sejak dia mulai berpikir seperti itu, `
 `...Shannon telah mencoba berhenti takut akan {f:5:Beatrice}. `
@@ -281,7 +281,7 @@
 `"Dan kemudian......Tuan memanggil {f:5:Beatrice}-sama dengan kekuatan sihir nya..." `
 `"Tepat. `
 `...Yah, Aku hanya menjawab panggilannya karena iseng. `
-`Lagi pula, di jaman dimana sihir telah lama ditolak, ada seorang laki-laki yang tanpa bakat, namun begitu putus asa untuk berhasil. `
+`Lagi pula, di jaman di mana sihir telah lama ditolak, ada seorang laki-laki yang tanpa bakat, namun begitu putus asa untuk berhasil. `
 `Kupikir aku akan mampir, dan mengejeknya, dan saat itu keburuntungan ku habis. `
 `*kekeh*kekeh*kekeh*." `
 `Pemilihan katanya menunjukkan seberapa kacaunya ini baginya. `
@@ -291,14 +291,14 @@
 `...Lalu, Aku memberikannya segunung emas."`
 `"Dan kemudian Tuan...menggunakan emas itu, dan sukses dalam bisnis...dan mengembangkan kekayaannya hingga seperti sekarang ini." `
 `"Tepat. bakatnya dalam sihir sangat sedikit, tapi sepertinya dia punya bakat dalam bisnis, dan judi. `
-`...Atau mungkin karena keberanian, dan kegilaannya yang membuatnya mengambil resiko untuk seluruh taruhan yang tak masuk akal. `
+`...Atau mungkin karena keberanian, dan kegilaannya yang membuatnya mengambil risiko untuk seluruh taruhan yang tak masuk akal. `
 `...Kegilaan terkadang bertindak seperti kekuatan sihir. `
 `Begitu, Jika kamu melihat seperti itu, mungkin tidak adil mengatakan kalau dia sama sekali tidak memiliki bakat sihir. `
 `*kekeh*kekeh*..." `
 `Shannon merasa dia sedang melamun. `
 `Ketika semua orang di keluarga Ushiromiya tahu cerita tentang bagaimana Kinzo mengidolakan ilmu hitam, memanggil seorang penyihir, dan menerima emas itu, pada kenyataannya, itu hanya ocehan yang tidak dipercayai siapapun. `
 `Dan sekarang, Shannon mendapatkan konfirmasi langsung oleh penyihir itu sendiri... `
-`Dia merasa sedikit bingung dengan rahasia penting yang hanya dia tau sendiri. `
+`Dia merasa sedikit bingung dengan rahasia penting yang hanya dia tahu sendiri. `
 `"Setelah Kinzo mendapatkan harta yang luar biasa, dia menyadari setiap mimpi yang bisa dipuaskan dengan hal material dapat didapatkan di dunia manusia. `
 `......Dan pada akhirnya, dia mencari kebenaran dunia ini." `
 `"Kebenaran...dunia ini?" `
@@ -311,7 +311,7 @@
 `Aku benar-benar tidak menyangka dia menunjukkan kekuatan seperti itu." `
 `"...Dan karena itu, Aku dalam keadaan seperti ini. `
 `Aku telah terikat di pulau ini selama beberapa dekade, tanpa memiliki teman untuk minum teh bersama. `
-`...Tidak peduli kepada siapa aku mencoba berbicara, suara ku tidak mencapai mereka, dan tidak peduli kemana aku pergi, aku tidak bisa melakukan apapun. `
+`...Tidak peduli kepada siapa aku mencoba berbicara, suara ku tidak mencapai mereka, dan tidak peduli ke mana aku pergi, aku tidak bisa melakukan apapun. `
 `Sungguh dekade yang membosankan." `
 `Saat dia tertawa mengejek dirinya sendiri, ia mengetuk cangkir teh denga jarinya. `
 `Mengeluarkan bunyi seperti bunyi keramik. `
@@ -324,7 +324,7 @@
 `Pada saat itu, perkataannya meraih Shannon, yang tidak pernah lupa menunjukkan rasa hormat kepada penyihir itu. `
 `Dan Shannon membantu penyihir itu mendapatkan kembali kekuatannya, walau hanya sedikit. `
 `...Hasilnya, memungkinkan bagi penyihir itu untuk meminum teh dengan Shannon seperti sekarang... `
-`"...{f:5:Beatrice}-sama, kaca apa yang kamu suruh aku pecahkan saat itu?" `
+`"...{f:5:Beatrice}-sama, cermin apa sebenarnya yang Anda suruh saya pecahkan waktu itu?" `
 `"Aaah, itu. `
 `......Dulu sekali, tampaknya banyak hal yang terjadi di pulau-pulau sekitar area ini. `
 `Karena itu, kekuatan jahat berkumpul di sini dan mulai menarik gangguan jahat. `
@@ -340,7 +340,7 @@
 `Katakanlah makanan barat yang ku pesan sedang dibuat di dapur. `
 `Namun, ketika mereka mencoba menata mejanya, area tempat duduk tamu bergaya jejepangan dengan hidangan khas jepang. `
 `Jadi, dapur tidak dapat menyajikan piring yang tidak pada tempatnya, dan tidak peduli seberapa lama aku menunggu, makanan barat ku tidak akan tiba. ..Seperti itu." `
-`"Jadi, kamu menghancurkan tempat duduk tamu bergaya Jepang dan menjadikan area tersebut kosong untuk sementara waktu. `. `
+`"Jadi, kamu menghancurkan tempat duduk tamu bergaya Jepang dan menjadikan area tersebut kosong untuk sementara waktu. `
 `Karena itu, makanan yang ku pesan akhirnya tiba, dan kekuatanku kembali, bisa dibilang begitu. `
 `Namun, sejauh ini, hanya minuman pembuka yang tiba. `
 `Masih akan cukup lama sebelum hidangan utama. `
@@ -370,7 +370,7 @@
 `....Dia tertawa kecil, dan meletakkan cangkir tehnya yang kosong.. `
 `"...Sepertinya benda-benda yang tersimpan di matamu bukan lagi hanya kerikil hitam. `
 `Bagaimana rasanya? `
-`...Apa kamu merasakan bagaimana rasanya furintur terlahir kembali sebagai manusia?" `
+`...Apa kamu merasakan bagaimana rasanya furnitur terlahir kembali sebagai manusia?" `
 `"......Ya. `
 `...Aku tidak pernah tahu kalau dunia sebaik ini." `
 `Sejak dimulai nya hubungannya George, Wajah Shannon terus lebih bersinar. `
@@ -391,25 +391,25 @@
 `...Tapi dia mulai berubah, sedikit demi sedikit. `
 `Shannon mengerti itu. `
 `Mengenal cinta sama dengan mendapatkan jiwa. `
-`...Sama seperti dilahirkan kembali, dari furinut menjadi manusia. `
+`...Sama seperti dilahirkan kembali, dari furnitur menjadi manusia. `
 `Tidak ada yang salah dari perkataan {f:5:Beatrice}. `
 `...Dengan mengenal cinta, Shannon telah belajar apa artinya menjadi manusia. `
 `"...Ini merupakan cemilan yang tidak biasa. `
 `Sebuah waktu yang dipergunakan dengan baik. `
 `Ini mungkin saatnya untukmu kembali bekerja, `
-`jadi ayo akhiri pesta teh kita sekarang. `
+`jadi ayo akhiri Tea Party kita sekarang. `
 `...Lagipula, ada orang yang tidak suka melihat kita minum bersama." `
 `"Huh?" `
 `Penyihir itu menggambil sendok teh, membaliknya dengan jarinya, dan melemparkannya ke udara. `
 `...Setelah itu, sendok dilemparkan dengan jari-jari yang tak terlihat...dan terbang lurus ke semak-semak terdekat. `
 `Semak-semak itu bergoyang-goyang, dan Kanon keluar dari sana. `
-`...Sepertinya sudah cukup lama dia disana, melihat pesta teh mereka. `
+`...Sepertinya sudah cukup lama dia di sana, melihat Tea Party mereka. `
 `Dia menggenggam sendok itu di tangannya. `
 `...Kalau saja dia tidak menangkapnya dalam sejekap, sendok itu akan mengenai dahinya dengan keras dan mulai mengeluarkan darah. `
 `"............" `
 `"Jangan khawatir. `
-`Pesta teh kami telah selesai, Kanon." `
-`"Sudah berapa lama kamu disana? `
+`Tea Party kami telah selesai, Kanon." `
+`"Sudah berapa lama kamu di sana? `
 `Jika kamu memanggil kami, Aku akan menuangkan teh untuk mu juga..." `
 `"Aku pikir kamu tidak mau menggangu pembicaraan sepasang wanita, bukan? `
 `*kekeh*kekeh*!" `
@@ -417,7 +417,7 @@
 `Kanon tetap diam, tetapi tampaknya ada tatapan yang tidak menyenangkan di matanya. `
 `...Di luar, dia berperilaku dengan hormat. `
 `Tapi tidak seperti Shannon, Kanon tidak mempercaya penyihir itu. `
-`Ketika pipa rokok {f:5:Beatrice} menghantam meja , perlengkapan teh berubah menjadi kupu-kupu emas, yang secara bersamaan terbang ke atas . `
+`Ketika pipa rokok {f:5:Beatrice} menghantam meja, perlengkapan teh berubah menjadi kupu-kupu emas, yang secara bersamaan terbang ke atas . `
 `Kemudian mereka menyebar ke segala arah, dan pembersihan sudah selesai. `
 `"Tadi menyenangkan, Shannon. `
 `...Ayo kita bertemu lagi jika ada kesempatan. `
@@ -427,7 +427,7 @@
 `Kanon mengatakannya dengan suara kecil, tapi sepertinya penyihir itu mendengar dengan jelas. `
 `Beatrice terkikik, tetapi tidak menjawab. `
 `"Shannon, `
-`katakan lagi tentang George di pesta teh kita selanjutnya. `
+`katakan lagi tentang George di Tea Party kita selanjutnya. `
 `tidak ada camilan yang lebih manis dari kehidupan cinta seseorang. `
 `*kekeh*kekeh*kekeh* `
 `Sampai jumpa lagi." `
@@ -545,7 +545,7 @@
 `"............" `
 `Setelah berbicara seperti itu, dia tidak bisa membuangnya begitu saja. `
 `Kanon tidak tahu apa yang harus dia lakukan, dan dia berdiri bingung sejenak, bros itu masih di telapak tangannya. `
-`Shannon meletakkan telapak tangannya diatas tangan Kanon, dan bros itu menjadi hangat oleh kedua tangan mereka. `
+`Shannon meletakkan telapak tangannya di atas tangan Kanon, dan bros itu menjadi hangat oleh kedua tangan mereka. `
 `"Jimat ini memiliki kekuatan sihir. `
 `...Aku yakin itu akan mengajarkanmu emosi yang penting, Kanon-kun." `
 `"...Tidak ada yang bisa dipelajari dari sihir itu." `
@@ -568,7 +568,7 @@
 `Karena embusan angin, dia tidak bisa menangkap poin utama dari apa yang baru saja dikatakan Shannon. `
 `Jadi Shannon mengatakannya sekali lagi. `
 `...Elemen utama dunia ini. `
-`Dia bicara sekali lagi tentang dunia dimana elemen itu eksis, dimana lautan berwarna biru tua. `
+`Dia bicara sekali lagi tentang dunia di mana elemen itu eksis, di mana lautan berwarna biru tua. `
 `"Aku yakin kamu juga dapat melihat lautan biru. `
 `Lagipula-" `
 `Tanpa cinta, itu tidak bisa "dilihat". `
@@ -579,7 +579,7 @@
 `Dia mungkin meninggalkan kerjanya karena perubahan suasana hatinya, `
 `tetapi bukan berarti pikiran yang memenuhi kepalanya berbeda dari pikiran yang dia miliki saat berada di dalam ruang kerja.. `
 `Kanon tidak peduli kapanpun waktunya, berbicara dengan Kinzo saat dia tidak ingin diajak bicara akan selalu mengganggu penelitiannya. `
-`"Diluar sini mendung. `
+`"Di luar sini mendung. `
 `Akankah menjadi lebih buruk?" `
 `"Ya. `
 `Menurut laporan cuaca, hujan dapat datang kapan saja. `
@@ -603,10 +603,10 @@
 `Ooooooooohhhhhhh......" `
 `Saat Kanon mendengarkan suara tangisan tuannya sambil membelakanginya, ia menoleh sekali. `
 `Ketika dia menoleh, `
-`......tepat dibelakang tuannya yang sendirian. `
-`...ada bayangan seorang penyihir yang seharusnya tak disana. `
+`......tepat di belakang tuannya yang sendirian. `
+`...ada bayangan seorang penyihir yang seharusnya tak di sana. `
 `Itu adalah...sang penyihir. `
-`Seketika, merasa bahwa penyihir itu berencana untuk mencelakai Kinzo , `
+`Seketika, merasa bahwa penyihir itu berencana untuk mencelakai Kinzo, `
 `Kanon berlari ke arah Kinzo dan mencoba membentuk perisai dengan tubuhnya. `
 `Tapi ketika dia melihat ekspresi wajah penyihir itu, `
 `...emosi itu lenyap. `
@@ -614,8 +614,8 @@
 `...kesedihan... `
 `...atau mungkin kasihan. `
 `"Kamu bodoh, Kinzo... `
-`...Tak bisakah kamu "melihatku", meskipun aku disini?" `
-`Tepat dibelakang Kinzo, saat dia menyebut nama penyihir itu berulang kali, keinginan untuk bertemu kembali dengannya lebih dari apapun, ialah penyihir itu sendiri. `
+`...Tak bisakah kamu "melihatku", meskipun aku di sini?" `
+`Tepat di belakang Kinzo, saat dia menyebut nama penyihir itu berulang kali, keinginan untuk bertemu kembali dengannya lebih dari apapun, ialah penyihir itu sendiri. `
 `Namun, Kinzo tidak menyadari apapun. `
 `...Ketika {f:5:Beatrice} mencoba meletakkan tangannya di pundaknya, dia tidak menyadari apapun. `
 `"...Kenapa, kenapa tanganku tak bisa meraih senyumanmu {f:5:Beatrice}?! `

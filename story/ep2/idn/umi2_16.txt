@@ -11,7 +11,7 @@
 `Genji pasti menganggap itu sebagai suatu kebajikan, ketika takdir yang menunggunya tidak dapat dihindari, `
 `dia mengerjakan tugasnya secara sistematis sampai akhir. `
 `Kedalaman hatinya mungkin akan tersembunyi selamanya, sampai dia mengatakannya sendiri... `
-`Dia telah mengembalikan kunci utama pada Rosa, jadi tempat yang bisa dia akses sangat terbatas. `
+`Dia telah mengembalikan Master Key pada Rosa, jadi tempat yang bisa dia akses sangat terbatas. `
 `Semua yang bisa dia lakukan hanyalah berjalan di lorong, memeriksa apakah jendela telah tertutup. `
 `Mungkin itu membuat patrolinya lebih cepat dari biasanya. `
 `"............ `
@@ -40,7 +40,7 @@
 `...Maria memegang tanganku dengan tangan kecilnya dan bicara dengan lembut, mencoba memberiku semangat. `
 `Karena tugas Aunt Rosa mempersiapkan senjata dan berjaga, maka tugasku adalah membersihkan sofa. `
 `Ketika selesai, Aku melihat ke arah Bibi Rosa, yang mengarahkan moncong senjata di atas bahaku, dan membuka pintu. `
-`"Genji-san, dimana mayat mereka...?" `
+`"Genji-san, di mana mayat mereka...?" `
 `"......Di halaman. `
 `Saya akan menunjukkan jalannya." `
 `"Battler-kun, tunggu! `
@@ -57,7 +57,7 @@
 `Genji-san memegang payung, tapi Bibi Rosa mengabaikannya. `
 `...Mungkin dia ingin mengatakan kalau senjata itu butuh dua tangan, dan akan berbahaya kalau dia membawa payung. `
 `Genji-san tidak perlu menunjukkan arahnya. `
-`Tepat di tengah halaman, ...kami bisa melihat dimana Dokter Nanjo dan Kumasawa-san... `
+`Tepat di tengah halaman, ...kami bisa melihat di mana Dokter Nanjo dan Kumasawa-san... `
 `Bibi Rosa memasuki halaman tanpa membuka payung. `
 `...Jadi Genji dan Aku juga masuk tanpa membuka payung. `
 `Hanya Maria yang membuka payungnya. `
@@ -79,8 +79,8 @@
 `"...Apa ini? `
 `...Ini sama seperti Jessica-chan. `
 `Aku ingin tahu, Apakah ini semacam ritual mistis?" `
-`"......Aku tidak tahu. `
-`Terakhir kali aku melihat tubuh mereka, tidak ada benda seperti ini. `
+`"......Saya tidak tahu. `
+`Terakhir kali saya melihat tubuh mereka, tidak ada benda seperti ini. `
 `Mungkin ini dilakukan setelah mereka dibawa keluar dari ruang pelayan." `
 `Benda yang menusuk lutut Dokter Nanjo masih menacap tegak, `
 `tapi benda yang menusuk pergelangan kaki Kumasawa-san mungkin sedikit lebih dangkal. `
@@ -108,14 +108,14 @@
 `Jika hal seperti ini telah terjadi, kenapa George-aniki, Gohda-san, and Shannon-chan di sini?! `
 `Kenapa Genji-san sendiri?! `
 `"Apa yang terjadi? `
-`Dimana George-kun dan dua lainnya pergi?!" `
+`Di mana George-kun dan dua lainnya pergi?!" `
 `"......Mereka bilang ingin mencari sesuatu di kamar Nyonya Natsuhi, dan mereka pergi. `
 `Mereka belum kembali." `
 `"Apa...? `
 `Umm, kamu bilang mereka pergi, tapi kapan perginya?!" `
 `"Dua atau tiga jam yang lalu, Seharusnya." `
 `"T-Tidak mungkin...!! `
-`Kenapa kamu ga bilang kepada kita...tunggu, gak, ...kenapa kamu tidak pikir itu mencurigakan ?!" `
+`Kenapa kamu ga bilang kepada kita...tunggu, gak, ...kenapa kamu tidak pikir itu mencurigakan?!" `
 `"...Harus ada setidaknya satu pelayan yang siap berjaga. `
 `Ini tugasku untuk menunggu perintah sampai mereka kembali." `
 `Apakah Genji-san benar-benar serobot ini?! `
@@ -130,27 +130,27 @@
 `tidak, kotor...? `
 `Namun, kondisi ruangan itu tidak seperti biasanya, bahkan tanpa membuka pintu, kami bisa membayangkan apa yang akan kami temukan di dalam. `
 `Saat di depan pintu......bagaimana aku harus mengatakannya? `
-`...Cap tangan, dilukis dengan cat merah seperti lingkaran sihir sebelumnya, `
+`...Cap tangan, dilukis dengan cat merah seperti Magic Circle sebelumnya, `
 `...lalu menggedor pintu, menggaruknya, dan mengotorinya. `
 `...Seperti anak TK yang bermain di lumpur. `
 `Aku tidak tahu apa maksudnya. `
 `...Cat merah menetas ke bawah, walaupun tidak ada yang mengatakannya, kita berpikir itu darah. `
 `"...G-Genji-san, buka pintunya." `
 `Bibi Rosa memegang senjatanya tinggi dan menyuruh Genji-san untuk membuka pintunya. `
-`Genji-san mendekati pintunya tanpa terganggu dengan apa yang ada disitu...dan memutar gagangnya, `
+`Genji-san mendekati pintunya tanpa terganggu dengan apa yang ada di situ...dan memutar gagangnya, `
 `tapi tiba-tiba berbalik, menggelengkan kepalanya. `
 `Terkunci. `
 `Saat itu, hanya ada satu orang di mansion ini yang bisa membuka dan mengunci pintu sesukanya, Bibi Rosa. `
 `Kali ini, Genji-san meminta Bibi Rosa untuk membuka pintunya, bukan sebaliknya. `
-`Setelah mengerut sebentar, Bibi Rosa memberikan kunci utama dan mengatakan padaku untuk membuka pintunya. `
+`Setelah mengerut sebentar, Bibi Rosa memberikan Master Key dan mengatakan padaku untuk membuka pintunya. `
 `"...Battler-kun, bisakah kamu membukakan pintunya untukku kali ini?" `
 `"Mempercayakan Genji-san kali ini tidak akan..." `
 `Bibi Rosa menatapku tajam. `
-`...Berantam disini hanya akan membuat suasana semakin buruk. `
+`...Berantam di sini hanya akan membuat suasana semakin buruk. `
 `Tanpa membantah lagi, Aku mendekati pintu mengerikan itu dan memutar gagangnya. `
 `...Ini tidak terbuka. `
 `Kuncinya mungkin melawan. `
-`Aku memasukkan kunci utama di lubang kunci. `
+`Aku memasukkan Master Key di lubang kunci. `
 `*klak* `
 `Ada sedikit perlawanan. `
 `Bibi Rosa mengatakan untuk berhati-hati, dan aku membuka pintu tanpa berhati-hati . `
@@ -165,14 +165,14 @@
 `meninggalkan ruangan ini dengan berantakan seolah tidak percaya kalau ini kamar Bibi Natsuhi yang rapi. `
 `Tapi hal yang paling awal mataku tangkap adalah... `
 `...mayat Gohda-san terbaring tengkurap tepat di depan pintu... `
-`Tepat di tengah dadanya, seperti tertancap disana untuk membunuh seorang vampir,ada pasak iblis seperti sebelumnya. `
+`Tepat di tengah dadanya, seperti tertancap di sana untuk membunuh seorang vampir,ada pasak iblis seperti sebelumnya. `
 `...Tepatnya seberapa dalam tertancap di dadanya? `
 `...Membayangkan saja bisa membuat dada siapa pun terasa sakit. `
 `"...Bukankah mencongkel dada...adalah senja kelima?" `
 `"......Uu-." `
 `Maria memegang tanganku. `
 `...Ekspresinya terlihat normal, `
-`...tapi mungkin dia takut dengan suasana kamar ini dengan adanya tiga mayat terbaring disana. `
+`...tapi mungkin dia takut dengan suasana kamar ini dengan adanya tiga mayat terbaring di sana. `
 `Dan, di sudut dinding paling jauh, George-aniki terbaring mati. `
 `...Kali ini, salah satu dari pasak-pasak itu menancap di tengah perutnya. `
 `...Bukankah mencongkel perut adalah...senja keenam? `
@@ -205,7 +205,7 @@
 `...Setelah ini, Sang Penyihir Emas {f:5:Beatrice} akan dihidupkan. `
 `...Lalu apa? `
 `...Akhir di senja kesepuluh?" `
-`"...Di senja kesepuluh, di akhir perjalanan, kamu akan mendapatkan kekuatan harta karun Tanah Emas, untuk pertama dan terakhir kali. `
+`"...Pada senja kesepuluh, perjalanan berakhir, dan engkau kan mencapai Kampung Halaman Emas.`
 `...Segera, pintu ke Tanah Emas akan terbuka. `
 `...Segera." `
 `"......Penyihir akan hidup kembali dan tidak seorang pun yang hidup, huh? `
@@ -235,14 +235,14 @@
 `"......Terima kasih. `
 `...Walaupun kamu mengatakan itu untuk menenangkan ku, Aku senang." `
 `Setelah Bibi Rosa selesai memeriksa mayat mereka, dia mengatakan akan menyegel kamar ini, `
-`menyuruh kami keluar, mengambil kunci utama dari ku, dan mengunci pintu lagi. `
+`menyuruh kami keluar, mengambil Master Key dari ku, dan mengunci pintu lagi. `
 `Tampaknya, George-aniki telah memegang kunci ke kamar Bibi Natsuhi. `
 `Dia juga mengambil itu. `
 `......Tunggu sebentar. `
-`Dia punya semua kunci utama sendiri. `
+`Dia punya semua Master Key sendiri. `
 `Kalau kunci kamar Natsuhi terkunci di dalam kamar ini, `
-`...bukankah ini menjadi ruang tertutup lagi? `
-`Lalu apa, apakah ini ruang tertutup keempat...? `
+`...bukankah ini menjadi Locked Room lagi? `
+`Lalu apa, apakah ini Locked Room keempat...? `
 `Jadi kecurigaan antara mereka tiga telah jelas, ...kami kembali ke ruang tamu. `
 `Aku tidak tahu apa yang terjadi. `
 `...Kalau yang mati tidak bersalah, dan semua yang hidup adalah serigala, `
@@ -254,13 +254,13 @@
 `...Aku tidak bisa memikirkan jawabannya... `
 `Kami kembali ke ruang tamu. `
 `...Aku sedikit khawatir, ketika kami pergi, `
-`lingkaran sihir yang menyeramkan atau sesuatu seperti itu tergambar di pintu ruang tamu, `
+`Magic Circle yang menyeramkan atau sesuatu seperti itu tergambar di pintu ruang tamu, `
 `tapi syukur lah, kami tidak menemukan hal seperti itu... `
 `"Terima kasih, Genji-san. `
 `Ini sudah cukup jauh. `
 `Istirahat lah untuk hari ini." `
 `"...Benar. `
-`...Kalau begitu, aku permisi." `
+`...Kalau begitu, saya permisi." `
 `"H-Hei, Bibi Rosa, `
 `...kamu akan meninggalkan Genji-san sendiri di kondisi seperti ini...?" `
 `"...Benar. `
@@ -290,13 +290,13 @@
 `...Dan, ketika hari esok tiba, ayo berbaikan lagi." `
 `Genji-san menggelengkan kepalanya . `
 `"...Hari ini dan besok, `
-`Aku akan terus menjadi pelayan untuk keluarga Ushiromiya. `
+`Saya akan terus menjadi pelayan untuk keluarga Ushiromiya. `
 `...Jika Anda butuh apa pun, katakan lah kapan pun itu. `
-`Kalau begitu, aku permisi." `
+`Kalau begitu, saya permisi." `
 `Setelah mendengar semua itu, tidak ada lagi yang bisa dikatakan. `
 `Genji-san menunduk dengan tulus dan pergi ke arah lorong... `
 `Kalau begitu, kami masuk ke ruang tamu. `
-`...Walaupun Bibi Rosa masih memegang semua kunci utama seorang diri, dia memeriksa isi ruang tamu lagi. `
+`...Walaupun Bibi Rosa masih memegang semua Master Key seorang diri, dia memeriksa isi ruang tamu lagi. `
 `Dia membuka gorden dan memastikan lagi kalau jendela terkunci. `
 `Saat aku melihat itu...bagaimana harus mengatakannya, Aku rasa itu tidak penting lagi. `
 `Jika aku bicara sembarangan, hanya akan menghasilkan keributan lainnya. `
@@ -309,18 +309,18 @@
 `...Ketika aku mencoba melakukan itu, Aku menemukan sesuatu dan berhenti menggerakan kakiku. `
 `"............ `
 `......Apa...ini...?" `
-`Tepat disitu, seolah dikirimkan untukku, ...sebuah amplop bergaya barat. `
+`Tepat di situ, seolah dikirimkan untukku, ...sebuah amplop bergaya barat. `
 `Ini amplop sebelumnya, dengan segel Elang Bersayap Satu. `
 `...Dan belum terbuka. `
 `...T- `
 `Tunggu tunggu tunggu tunggu... `
 `...Apa...ini......? `
 `Siapa yang meletakkannya di sini, dan kapan...? `
-`Sebelum aku pergi melihat mayat bersama-sama, Aku duduk disini sepanjang waktu. `
+`Sebelum aku pergi melihat mayat bersama-sama, Aku duduk di sini sepanjang waktu. `
 `Dan saat itu tidak ada apa pun. `
 `...Dan ketika aku kembali, `
 `amplop itu ada... `
-`disini. `
+`di sini. `
 `"...Tidak apa-apa. `
 `Semuanya masih terkunci dengan aman. `
 `Ruangan ini aman." `
@@ -333,7 +333,7 @@
 `...Lalu...tunggu, siapa yang meletakkan suratnya di sini, dan bagaimana...? `
 `Aku membuka suratnya. `
 `Dua alat tulis keluar. `
-`Halaman pertama...ada lingkaran sihir yang digambar dengan darah. `
+`Halaman pertama...ada Magic Circle yang digambar dengan darah. `
 `Kalau aku bertanya pada Maria, dia mungkin tahu apa maksudnya. `
 `Dan ada tulisan di halaman lainnya. `
 `{e:070:'Apakah kamu ada kemajuan dalam menyelesaikan epitafnya? `
@@ -351,7 +351,7 @@
 `......Huh?! `
 `Battler-kun, surat itu?!" `
 `"T-tunggu, err! `
-`Ini ada disitu. `
+`Ini ada di situ. `
 `Kenapa?! `
 `Walaupun kami sudah memastikan mengunci ruangan ini!! `
 `Kenapa?! `
@@ -376,7 +376,7 @@
 `"Karena hanya kamu yang bisa menaruh amplop itu di sana!! `
 `Benar, semua ini hanyalah tipuan!! `
 `Kamu mengeluarkan amplop itu dari kantungmu, dan bertindak seolah menemukannya. `
-`Untuk membuat ilusi kalau penyihir itu masuk dan menciptakan ruangan tertutup, letakkan surat itu, dan pergi!!" `
+`Untuk membuat ilusi kalau penyihir itu masuk dan menciptakan Locked Room, letakkan surat itu, dan pergi!!" `
 `"......Bodoh, `
 `...a-apa kamu berpikir seperti itu lagi...? `
 `Apakah kamu akan mencurigaiku... `
@@ -407,7 +407,7 @@
 `Tidak ada yang bisa membuktikan kalau kamu adalah Ushiromiya Battler, benar?!" `
 `"Mungkin kamu bukanlah Battler, tapi orang yang menyusup, melakukan hal licik untuk menggambil harta dari keluarga Ushiromiya!! `
 `Bisakah kamu membuktikan kalau kamu adalah Ushiromiya Battler?! `
-`Disini, sekarang?!!!" `
+`Di sini, sekarang?!!!" `
 `"Berhenti, sialan!! `
 `Aku adalah aku! `
 `Ushiromiya Battler!! `
@@ -417,46 +417,46 @@
 `Jika kamu akan berpikir sejauh itu, aku akan membantah! `
 `George-aniki dan yang lainnya ditemukan mati, dan kamar Bibi Natsuhi terkunci! `
 `George-aniki punya kunci ke kamar itu, benar?! `
-`Dan sekarang, satu-satunya orang dengan kunci utama adalah kamu, Bibi Rosa, benar?! `
+`Dan sekarang, satu-satunya orang dengan Master Key adalah kamu, Bibi Rosa, benar?! `
 `Bukankah hanya kamu yang bisa membuka kamar itu?!?!" `
 `"Teoriku seperti ini. `
 `Kamu bersekongkol dengan pelakunya, `
-`dan saat aku lengah, kamu memberikan salah satu dari lima kunci utama kepada mereka!!" `
+`dan saat aku lengah, kamu memberikan salah satu dari lima Master Key kepada mereka!!" `
 `"Aku tidak melakukan itu!! `
 `Lihat, ada lima di sini, benar?!" `
 `"Memangnya apa hubungannya!! `
 `Kamu bisa saja meletakkan kunci itu di lokasi yang sudah kalian tentukan sebelumnya dan menggambilnya, benar?!! `
-`Dan bukankah kamu yang meragukan apakah benar kalau hanya ada lima kunci utama?!" `
-`"Jadi, bagaimana kamu membuktikan kalau bukan kamu yang meletakkan surat itu disana?!! `
+`Dan bukankah kamu yang meragukan apakah benar kalau hanya ada lima Master Key?!" `
+`"Jadi, bagaimana kamu membuktikan kalau bukan kamu yang meletakkan surat itu di sana?!! `
 `{i:Sampai kamu mempunyai bukti kalau bukan kamu yang melakukannya}, kamu tetap serigala!!" `
 `"Diammmmmm!! `
 `Kalau begitu tunjukkan sebuah bukti kepadaku? `
-`Bagaimana kamu menyatakan kalau pelaku membunuh George-aniki dan yang lainnya di ruang tertutup?! `
+`Bagaimana kamu menyatakan kalau pelaku membunuh George-aniki dan yang lainnya di Locked Room?! `
 `Bagaimana mereka menguncinya?!!" `
 `"Benar sekali! `
 `{p:1:Kamar Natsuhi tetap sama, seperti biasanya}! `
 `{p:1:Pintu dan jendela terkunci dari dalam}." `
 `"{p:1:Tidak ada tipuan atau trik, tidak ada jalan rahasia atau tempat untuk bersembunyi}! `
 `{p:1:Kunci Natsuhi berada di kantung George, dan terkunci di dalam kamar}. `
-`{p:1:Dan yang tersisa hanyalah lima kunci utama, dan "Rosa" memegang kelima kunci itu}!" `
+`{p:1:Dan yang tersisa hanyalah lima Master Key, dan "Rosa" memegang kelima kunci itu}!" `
 `"{p:1:Dan ketika aku di sana, ruang tamunya masih sama}. `
 `{p:1:Kunci untuk membuka ruang tamu berada di ruang pelayan}. `
-`{p:1:Jadi membukanya tanpa kunci utama itu mustahil}! {p:1:Pengertian ruang tertutup masih sama seperti sebelumnya} `" `
+`{p:1:Jadi membukanya dengan apa pun selain Master Key itu mustahil}! {p:1:Definisi Locked Room kamar ini tetap sama seperti biasanya}!"`
 `"Ayo, sekarang hanya satu orang tersangkaaaaa, `
 `atau kamu masih pura-pura tidak tahu, Ushiromiya Battleeeeeeeeeeeeeeeeer?!" `
 `"Diammmmmmm!! `
 `Kamu juga diammmmmmmmmmmmmmmmmmmmm!!!" `
-`"Kamulah yang seharusnya diam! Bagaimana kamu bisa mengatakan ada orang lain yang meletakkan suratnya disitu?! `
+`"Kamulah yang seharusnya diam! Bagaimana kamu bisa mengatakan ada orang lain yang meletakkan suratnya di situ?! `
 `Sampai kamu bisa membuktikan itu, kamu tetap serigala!!" `
 `"Kalau aku bisa dicurigai, maka kamu juga bisa dicurigai, jadi cobalah tunjukkan bukti kepadaku, `
 `dan juga, bukankah kamu orang pertama yang masuk ke sini dan mengecek jendelanya, Bibi Rosa?!" `
-`"Lalu, kamu berpikir aku kembali ke tempat dudukku sebelumnya dan diam-diam meletakkan suratnya disana. `
+`"Lalu, kamu berpikir aku kembali ke tempat dudukku sebelumnya dan diam-diam meletakkan suratnya di sana. `
 `Mungkin bagi kita untuk mencurigai kalau ini adalah jebakan yang kamu buat, benar?!" `
 `"Kenapa juga aku menggunakan jebakan seperti ini?!! `
 `Kalau aku serigala, Aku tinggal menembakmu tanpa basa-basi!!" `
 `"Itu tidak membuktikan apa-apa!! `
 `Mungkin kamu memasang jebakan yang berbelit karena kamu tidak bisa membunuh di depan Maria!!" `
-`"Semua kunci utama di tanganmu! `
+`"Semua Master Key di tanganmu! `
 `Jadi apa yang terjadi, kedua ruangan ini, adalah perbuatanmu, benar?!! `
 `Jika kamu bisa mengelak, maka aku ingin dengar penjelasanmu!!" `
 `"Benar, sejak awal kamu sudah mencurigakan, Bibi Rosa! `
@@ -499,7 +499,7 @@
 `semua...kejahatan ini dilakukan oleh {f:5:Beatrice} dengan sihir!!" `
 `"{f:5:Beatriiiiiiiice}, aku mohon, tunjukkan dirimu, `
 `dan katakan pada kami kalau kamulah yang melakukan semua ini, `
-`Maafkan, Maaf kami menjadi saling mencurigai sepert ini!!" `
+`Maafkan, Maaf kami menjadi saling mencurigai seperti ini!!" `
 `"Jadi maafkan kami, `
 `bebaskan kami kami, `
 `bebaskan kami dari neraka mencurigai satu sama lain dan melihat satu sama lain mati!! `
@@ -545,7 +545,7 @@
 `Kalau kamu hanya tersenyum, Aku sudah tidak butuh apa pun... `
 `Aku salah, Aku membuat kesalahan di masa lalu, `
 `...Aku melakukan sesuatu yang tidak bisa ditarik kembali...!" `
-`"Untuk penembusan, Aku telah memberikan sisa hidupku...!! `
+`"Untuk penebusan, Aku telah memberikan sisa hidupku...!! `
 `Untuk meminta maaf padamu, untuk menebus dosaku, `
 `......Aku memberikan... `
 `segalanya...... `
@@ -565,13 +565,13 @@
 `Pertandingan catur yang kamu mainkan denganku, yang masih tetap berlanjut...? `
 `Kinzo, tiba-tiba teringat sesuatu, dia mendekati papan catur. `
 `Posisinya masih sama seperti yang dia mainkan dengan Nanjo hingga kemarin. `
-`...Setelah menjatuhkan semua bidak di papan catur, dia mulai menyusun satu demi satu. `
+`...Setelah menjatuhkan semua Piece di papan catur, dia mulai menyusun satu demi satu. `
 `...Ini susunan untuk permainan yang sedang berlanjut. `
 `"......Benar. Seperti ini. `
 `......Aku menggerakan ratuku. `
 `...Itu gerakan yang bagus. `
 `Mungkin ini sedikit tegang bagimu. `
-`......Aku khawatir apakah kamu akan meninggalkan bidakmu atau tidak, `
+`......Aku khawatir apakah kamu akan meninggalkan Piece-mu atau tidak, `
 `...khawatir untuk waktu yang lama......" `
 `Kinzo menunggu, dengan kursi lawan yang kosong. `
 `...Tentu, segera, musuhnya akan muncul di sana, `

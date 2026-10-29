@@ -17,7 +17,7 @@
 `...Bahwa {i:kau bukan sekadar penonton}." `
 `"............" `
 `"Apakah maksudmu menyembunyikannya? `
-`Dasar orang keterlaluan, datang jauh-jauh ke wilayah orang lain hanya untuk melawannya. `
+`Dasar orang keterlaluan, datang jauh-jauh ke Territory orang lain hanya untuk melawannya. `
 `Kau datang untuk menyaksikan dari pinggir, dan mungkin menekan agar aku kalah. `
 `Kau tebakanku benar, bukan...?" `
 `"......... `
@@ -124,12 +124,12 @@
 `Tapi tolong, jangan kehilangan semangat. `
 `Tolong jangan menyerah pada Beato, apapun yang terjadi. `
 `Memang, permainan anak itu cukup tidak adil. `
-`Aku hanya diberi secuil pandangan pada papan permainan, `
-`tetapi perangkat tak adil dan licik yang dipasang di panggung begitu menjijikkan...hingga kurasa jauh melampaui yang ada di papan permainan {f:5:Lambdadelta}. `
-`Dan yang lebih menakutkan...adalah ketika anak itu menggerakkan bidaknya, dia tak selalu membuat gerakan terbaik. `
+`Aku hanya diberi secuil pandangan pada Game Board, `
+`tetapi perangkat tak adil dan licik yang dipasang di panggung begitu menjijikkan...hingga kurasa jauh melampaui yang ada di Game Board {f:5:Lambdadelta}. `
+`Dan yang lebih menakutkan...adalah ketika anak itu menggerakkan Piece-nya, dia tak selalu membuat gerakan terbaik. `
 `Di sinilah perbedaannya dengan Lambda. `
-`Lambda selalu menggunakan jumlah bidak yang berlebihan untuk membuat gerakan terbaik demi menang. `
-`Tetapi Beato kadang sengaja memberi lawannya gerakan yang 'lebih ringan' ketika memindahkan bidaknya. `
+`Lambda selalu menggunakan jumlah Piece yang berlebihan untuk membuat gerakan terbaik demi menang. `
+`Tetapi Beato kadang sengaja memberi lawannya gerakan yang 'lebih ringan' ketika memindahkan Piece-nya. `
 `Karena, ketika kita kesulitan, kita mencoba mencari strategi lawan dengan melihat gerakan mereka, `
 `ini menciptakan jumlah kebisingan informasi yang sangat besar. `
 `Itu bisa menyebabkan kekacauan yang merepotkan. `
@@ -166,16 +166,16 @@
 `Kukira Bern menghilang ke mana? `
 `*hehe* Apa dia bisa lebih payah lagi?" `
 `Meski begitu. `
-`Seperti biasa, bidak yang dipilih Bern sungguh payah. `
+`Seperti biasa, Piece yang dipilih Bern sungguh payah. `
 `Sama juga dengan catur, kan? `
-`Kalau semua bidakmu pion, peluangmu menang nol, kan? `
-`Kalau semua bidakmu benteng dan gajah, pasti kau tak akan kalah. `
-`...W-Well, terakhir kali, tepat saat aku sedikit merasa kasihan dan bilang dia boleh meletakkan bidaknya di mana saja dia mau, `
+`Kalau semua Piece-mu pion, peluangmu menang nol, kan? `
+`Kalau semua Piece-mu benteng dan gajah, pasti kau tak akan kalah. `
+`...W-Well, terakhir kali, tepat saat aku sedikit merasa kasihan dan bilang dia boleh meletakkan Piece-nya di mana saja dia mau, `
 `bego Bern itu, tanpa menyadari belas kasihku, menempatkan semua pionnya di sisi papanku!! `
 `Ada apa dengan itu? Itu bukanlah suatu kekalahan atau apapun!! `
 `Aaaah, mengingatnya saja membuatku mual. `
 `Karena itu, aku tak bisa tenang sampai melihat wajah Bern yang tak bisa berkata apa-apa. `
-`Dan karena kau, bidaknya Bern, berantakan sedemikian rupa, aku merasa sangat hebat! `
+`Dan karena kau, Piece-nya Bern, berantakan sedemikian rupa, aku merasa sangat hebat! `
 `Lagipula, meski tak kelihatan, gadis itu sungguh benci kalah, `
 `jadi aku yakin dia sedang menggerinda gigi dan menangis sekarang juga. `
 `Betapa payahnya, *hehe*, hoohohohohohohohoh! `
@@ -192,7 +192,7 @@
 `Kenapa? `
 `Karena dia lembek. `
 `Meski dia menata papan sedemikian rupa sehingga bisa menang dalam beberapa langkah lagi, dia sengaja menghindari memojokkanmu. `
-`Dia akan mengambil bidak tak berharga dan menaruh bidak berlebih di papan untuk membuat segalanya semakin timpang. `
+`Dia akan mengambil Piece tak berharga dan menaruh Piece berlebih di papan untuk membuat segalanya semakin timpang. `
 `Singkatnya, dia punya kebiasaan buruk bersenang-senang begitu dia merasa menang. `
 `Hampir semua serangan yang menyakitimu dan Bern...... `
 `terlihat sebagai pemborosan dan berlebihan bagiku. `
@@ -220,7 +220,7 @@
 `adalah super-kertas, dan sangat tebal!`
 `Hohohohoh! `
 `Kelihatannya warnamu mulai kembali. `
-`Beato itu, dia senang menyiksa sesuatu yang dipanggil Rosa. `
+`Beato itu, dia senang menyiksa sebuah Piece bernama Rosa. `
 `Sekilas, kau pikir selera dia sangat kejam, kan? `
 `Salah. `
 `...Dia cuma membunuh waktu, berharap kau berdiri kembali dan kembali. `

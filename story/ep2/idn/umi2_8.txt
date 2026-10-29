@@ -95,13 +95,13 @@
 `"...Dokter Nanjo, kamu sudah lama berteman dengan Kakek, kan?" `
 `"............ `
 `...Pada satu saat selama konferensi keluarga, aku ditanyai serius oleh Krauss-san dan yang lainnya. `
-`...Mereka ingin tahu apakah, dulu, Kinzo-san mungkin punya selingkuhan bernama {f:5:Beatrice} dan anak diluar nikah darinya." `
+`...Mereka ingin tahu apakah, dulu, Kinzo-san mungkin punya selingkuhan bernama {f:5:Beatrice} dan anak di luar nikah darinya." `
 `"Aku mengerti. `
 `Kepala orang tua kita di penuhi dengan masalah warisan. `
 `Jadi tentu saja, jika putri dari wanita selingkuhan itu muncul, itu akan merepotkan mereka." `
 `"Krauss-san dan yang lainnya mungkin bertanya pada Genji-san terlebih dahulu. `
 `Namun, Genji-san adalah seorang pelayan yang telah setia pada Kinzo-san...dan mungkin teman yang lebih dipercaya Kinzo-san daripada diriku. `
-`...Aku tidak yakin dia memberitahu mereka. `
+`...Aku tidak yakin dia memberi tahu mereka. `
 `...Jadi selanjutnya,  mereka pergi bertanya padaku, sebagai teman lamanya..." `
 `"Dan? `
 `......Pada akhirnya, Dokter Nanjo, `
@@ -243,25 +243,25 @@
 `Aku menyangkal, mengatakan kalau mungkin untuk meniru perbuatannya dengan menggunakan cara yang manusia bisa lakukan, dan rajaku berhasil kabur. `
 `...Gagal melakukan itu artinya skakmat, jadi itu adalah analogi yang bagus." `
 `"Battler, `
-`...dalam catur, kamu dan lawanmu memiliki bidak catur yang bergerak dengan cara yang sama. `
+`...dalam catur, kamu dan lawanmu memiliki Piece catur yang bergerak dengan cara yang sama. `
 `Jadi kamu bisa memprediksi gerakan lawanmu. `
 `......Tapi kamu tahu? `
-`Apa yang tidak kamu harapkan...adalah bidak catur lawanmu dapat bergerak dengan cara yang aneh dibanding milikmu. `
-`Kamu berpikir, karena penyihir seharusnya tidak ada, pergerakan dari bidak caturnya {f:5:Beatrice} akan sama seperti milikmu." `
+`Apa yang tidak kamu harapkan...adalah Piece catur lawanmu dapat bergerak dengan cara yang aneh dibanding milikmu. `
+`Kamu berpikir, karena penyihir seharusnya tidak ada, pergerakan dari Piece caturnya {f:5:Beatrice} akan sama seperti milikmu." `
 `".................." `
 `"...Tapi kamu tahu? `
 `......Maaf, Battler, tapi lawan caturmu bukan manusia. `
 `Dia adalah penyihir. `
-`...Dia bisa menggerakkan bidak catur yang manusia sendiri tidak bisa melakukannya. `
+`...Dia bisa menggerakkan Piece catur yang manusia sendiri tidak bisa melakukannya. `
 `......Tepat sekarang, pemikiranmu keliru. `
-`...Battler, kamu suka pemikiran tentang papan caturnya Bibi Kyrie, kan?" `
+`...Battler, kamu suka Chessboard Thinking-nya Bibi Kyrie, kan?" `
 `"......Ya. `
-`Aku suka pemikiran begitu, dimana kamu menempatkan diri di posisi lawanmu." `
+`Aku suka pemikiran begitu, di mana kamu menempatkan diri di posisi lawanmu." `
 `"Dan itulah mengapa kamu akan buntu. `
 `Meskipun lawanmu seorang penyihir, kamu tidak akan menerima itu. `
-`......Jadi kamu tidak mengerti gerakan yang mungkin dilakukan penyihir itu, dan pemikiran papan caturmu tidak akan berhasil. `
+`......Jadi kamu tidak mengerti gerakan yang mungkin dilakukan penyihir itu, dan Chessboard Thinking-mu tidak akan berhasil. `
 `Pengetahuanmu tentang lawanmu keliru. `
-`Premis paling awal dari pemikiran papan catur telah hancur." `
+`Premis paling awal dari Chessboard Thinking telah hancur." `
 `"............Ah, `
 `...jadi itu permainanmu." `
 `"{i:{ruby:sonata:Kamu} tidak bisa menang melawan penyihir}...! `
@@ -276,7 +276,7 @@
 `Tidak terdengar seperti dia mengatakan kalau ingatannya kabur. `
 `"...Bagi kami pelayan, {f:5:Beatrice}-sama adalah Tuan Besar kedua di villa ini. `
 `...Beberapa orang mengatakan kita menyebarkan itu karena pengaruh Tuan Besar, `
-`...bahkan ketika aku mulai bekerja disini, cerita tentang {f:5:Beatrice}-sama sudah dibisikkan." `
+`...bahkan ketika aku mulai bekerja di sini, cerita tentang {f:5:Beatrice}-sama sudah dibisikkan." `
 `"Aku dengar tentang itu sebelumnya. `
 `...Jika kamu tidak menghormati nya, kamu akan dikutuk, dan setidaknya satu pelayan telah benar-benar terkena kecelakaan, kan?" `
 `"Ya, `
@@ -315,7 +315,7 @@
 `......mereka tidak akan pernah menikah sekarang. `
 `Tidak, sejak awal... `
 `...Apakah furnitur sepertinya...memiliki hak untuk menikah? `
-`Bahkan jika penyihir itu tidak datang dan memberitahu kehancuran mereka, ...bukankah hubungan mereka ditakdirkan untuk gagal cepat atau lambat? `
+`Bahkan jika penyihir itu tidak datang dan memberi tahu kehancuran mereka, ...bukankah hubungan mereka ditakdirkan untuk gagal cepat atau lambat? `
 `Apakah dia telah mengalihkan penglihatannya untuk terfokus hanya pada saat yang menyenangkan bersama George, ...dan dengan sengaja menutup mata pada kenyataan yang menyedihkan? `
 `".........Ada apa? `
 `...Kamu terlihat tidak sehat sejak tadi." `
@@ -376,8 +376,8 @@
 `"A-Apa ini tidak apa-apa...? `
 `Apakah tidak apa-apa... umm, hanya menyatakan kalau kita menikah tanpa adanya restu dari Tuhan...?" `
 `"Ya. `
-`Cukup dengan memberitahu Tuhan, Ayah, dan Ibu setelah itu. `
-`Kita akan memberitahu mereka semua bahwa kita sudah menikah. `
+`Cukup dengan memberi tahu Tuhan, Ayah, dan Ibu setelah itu. `
+`Kita akan memberi tahu mereka semua bahwa kita sudah menikah. `
 `.........Tidak akan ada yang bisa membatalkannya." `
 `"......George-san..." `
 `"Aku tidak mengatakan ini karena perasaan sesaat. `
@@ -502,7 +502,7 @@
 `......Tapi kamu tidak akan pernah menemukan tonggeret yang menolak untuk jatuh cinta karena hanya akan berakhir dalam beberapa minggu." `
 `"Aaaaaaaaaaaaagggghhh!! `
 `Aaaaaaaaaaaaaaaaaggghhh!!" `
-`Nampaknya Kanon masih bergumal dengan penyesalannya, tapi sekarang, semuanya bercampur aduk dengan tangisnya... `
+`Tampaknya Kanon masih bergumul dengan penyesalannya, tapi sekarang, semuanya bercampur aduk dengan tangisnya... `
 `"...Penyihir itu hina...!! `
 `....Kenapa dia menanamkan perasaan ini dalam diriku...?! `
 `Kalau saja... kalau saja dia tidak melakukan candaan aneh itu, aku tidak akan mulai memperhatikan Nona...!!!" `
@@ -516,22 +516,22 @@
 `Janji yang kamu perjuangkan dengan keras itu sia-sia. `
 `*terkekeh*terkekeh*terkekeh*terkekeh*terkekeh*! `
 `Baiklah kalau begitu. `
-`Dengan ini, kondisi semua bidak menjadi sama. `
-`Ada 18 bidak! 13 akan dipersembahkan sebagai korban! `
+`Dengan ini, kondisi semua Piece menjadi sama. `
+`Ada 18 Piece! 13 akan dipersembahkan sebagai korban! `
 `Siapakah lima orang yang akan selamat? `
 `......Atau... `
 `Akankah seseorang menghancurkan upacara ini? `
 `Siapa?!! Bagaimana?! `
 `Fuhahahahahahahahahahahahahahahahahaha!! `
 `Ini bukan teka-teki catur. `
-`Ini permainan diatas pijakan yang sama. `
+`Ini permainan di atas pijakan yang sama. `
 `Aku tidak akan menjebakmu secara sepihak. `
 `Kamu bisa dengan panik melarikan diri dari seranganku dan memaksakan hasil yang seri, pertandingan yang tidak sah `
 `Bagaimanapun juga, aku ragu kamu bisa melakukan lebih dari sekadar mengulang-ulang itu saja. `
 `Dan itu mungkin tidak akan terlalu sulit bagimu. `
 `Namun, pertandingan yang tidak sah ini akan berlanjut selamanya... sampai pikiranmu lelah dan mati `
 `Saat itulah kamu akan menerima kekalahanmu dan menyerah padaku!! `
-`Ada alasan mengapa aku mengatakan ini adalah permainan diatas pijakan yang sama. `
+`Ada alasan mengapa aku mengatakan ini adalah permainan di atas pijakan yang sama. `
 `...Itu karena aturan untuk kekalahanku juga telah ditentukan. `
 `Tidak ada hal yang paling membosankan selain memainkan permainan yang kamu sendiri tidak dapat kalah, kan? `
 `Dan bagaimana cara untuk mengalahkanku... `

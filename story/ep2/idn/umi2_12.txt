@@ -15,7 +15,7 @@
 `"T-T-T-Tentu saja kalian sudah menghubungi polisi, kan...?! `
 `Apa yang harus kita lakukan di saat ini, oooh, apa yang harus kita lakukan...?!" `
 `"......Tolong tenang dan dengarkan. `
-`...Sepertinya ada mesin di entah dimana tempatnya yang rusak karena petir tadi malam. `
+`...Sepertinya ada mesin di entah di mana tempatnya yang rusak karena petir tadi malam. `
 `Karena itu, kita tidak bisa menggunakan telepon..." `
 `"Apaaaa?!! `
 `K-Kalau begitu, sampai topannya selesai, kita tidak bisa menghubungi polisi?!" `
@@ -76,7 +76,7 @@
 `Jika orang yang tidak tahu apa-apa melihatnya, mereka mungkin akan mengira itu hanyalah selembar daun emas berbentuk kupu-kupu yang menempel di sana. `
 `Tanpa menyadari apa pun, Rosa terus berjalan menuju ruang kerja Kinzo... `
 `"......Jadi, bagaimana kamu akan menghiburku selanjutnya? `
-`...Masih banyak sekali bidak yang tersisa. `
+`...Masih banyak sekali Piece yang tersisa. `
 `...*kekeh*kekeh*kekeh*kekeh*...!" `
 `Di ruang tamu yang kembali sunyi, satu-satunya suara adalah suara TV yang ditonton Maria sendirian. `
 `Jika ada suara lain yang terdengar, itu adalah suara hujan, yang terus turun tanpa henti sejak tadi malam. `
@@ -128,13 +128,13 @@
 `Hal yang sama berlaku untuk si pelaku. `
 `......Kalau begitu, seharusnya hal yang paling ingin dihindari oleh pelaku adalah kejahatannya terungkap." `
 `"...Begitu. `
-`...Jadi, tidak perlu menggambar lingkaran sihir menyeramkan itu di pintu masuk kapel dan menunjukkan fakta bahwa ada mayat di sana." `
+`...Jadi, tidak perlu menggambar Magic Circle menyeramkan itu di pintu masuk kapel dan menunjukkan fakta bahwa ada mayat di sana." `
 `"Ya, benar. `
 `Dan, jika mereka punya waktu dan tenaga untuk melakukan hal sekejam itu pada enam orang, `
 `seharusnya mereka bisa menyembunyikan keenam mayat itu di tempat yang mustahil ditemukan." `
 `"Aku setuju. Pesta Halloween berdarah itu mungkin tidak ditujukan pada mereka yang meninggal. `
 `...Itu ditujukan pada orang-orang yang pada akhirnya akan menemukannya, yaitu kita. `
-`Mungkin bisa dibilang lingkaran sihir itu ada di sana untuk membantu kita menemukannya." `
+`Mungkin bisa dibilang Magic Circle itu ada di sana untuk membantu kita menemukannya." `
 `"...Pelaku tahu mereka tidak akan bisa melarikan diri dari pulau ini untuk sementara waktu. `
 `...Namun, mereka bertindak seolah-olah ingin kita menemukan mayat-mayat itu di tengah topan ini. `
 `...Apa artinya? `
@@ -229,7 +229,7 @@
 `"Mungkin pelaku menemukan tiga batang itu seperti Paman Krauss. Mungkin itu meyakinkan mereka bahwa legenda itu benar, dan mereka mencoba membuat kita mencari sisanya... `
 `Kurasa itu yang paling cocok." `
 `"......... `
-`...Bidak-bidak catur ini sama sekali tidak beraturan. `
+`...Pieces catur ini sama sekali tidak beraturan. `
 `......Kita tidak tahu apa rencana pelaku, apa yang mereka inginkan, atau apa yang mereka ingin kita lakukan. `
 `......Apa ada gunanya? `
 `Tak peduli apa yang kita pikirkan, apa ada yang bisa kita ketahui sekarang...? `
@@ -240,19 +240,19 @@
 `Tidak adakah yang bisa membacanya? Kihihihihihihihihihi." `
 `Maria tiba-tiba tertawa dengan suara menyeramkan. `
 `...Kukira dia sedang fokus pada TV, tapi ternyata, dia juga ikut mendengarkan. `
-`Tanpa menoleh dari TV, ...dia memberitahu kami apa yang kami lupakan. `
+`Tanpa menoleh dari TV, ...dia memberi tahu kami apa yang kami lupakan. `
 `"{f:5:Beatrice} tidak pernah bilang kalau dia menginginkan emasnya. `
 `...Yang dia tanyakan hanyalah apakah kalian semua mampu memecahkan teka-teki epitaf itu atau tidak. `
-`...Meskipun aku tau pasti dia juga cukup yakin kalian tidak akan pernah bisa memecahkannya. `
+`...Meskipun aku tahu pasti dia juga cukup yakin kalian tidak akan pernah bisa memecahkannya. `
 `...Kihihihihihihihihihihihihihihihihi." `
 `"...Jadi, maksudmu kamu {i:bisa} memecahkannya, Maria?" `
 `"...Aku tidak peduli. `
-`Lagipula, dia akan membawaku ke Taman Emas. ` `
+`Lagipula, dia akan membawaku ke Tanah Emas.  `
 `Jadi aku tidak akan menghalangi {f:5:Beatrice}. `
 `Kihihihihihihihihihihi, `
 `aduh." `
 `Intinya, Kita harus bertanya pada Maria kalau ingin tahu lebih banyak. `
-`...Maria, beritahu kami. `
+`...Maria, beri tahu kami. `
 `......Siapa {f:5:Beatrice} ini? `
 `Apa rencananya?" `
 `"Kihihihihihihihihihihihihihihihihi! `
@@ -298,7 +298,7 @@
 `...Untungnya, dia bilang tidak akan meninggalkan kamarnya, jadi dia seharusnya aman. `
 `Untuk saat ini, kita semua harus berusaha untuk tetap bersama sebisa mungkin." `
 `"...Aku setuju. `
-`Kita bahkan tidak tahu dimana pelaku itu bersembunyi, dan...lagipula, tidak ada bukti hanya ada satu dari mereka. `
+`Kita bahkan tidak tahu di mana pelaku itu bersembunyi, dan...lagipula, tidak ada bukti hanya ada satu dari mereka. `
 `......" `
 `Walaupun itu keluar dari mulutku sendiri, Aku menjadi merinding. `
 `Itu benar. `
@@ -324,10 +324,10 @@
 `Aku akan menjelaskannya padamu." `
 `"Maria, matikan televisi nya. `
 `...Genji-san, `
-`Katakan dimana kamar Jessica-chan. `
+`Katakan di mana kamar Jessica-chan. `
 `Ayo kita pergi bersama." `
 `"...Ya. `
-`Aku akan mengantarmu." `
+`Saya akan mengantar Anda." `
 `"Ayo, semuanya. `
 `Kita akan bergerak bersama. `
 `Ikuti apa yang kukatakan." `
@@ -347,10 +347,10 @@
 `...Jadi bukan suasana yang tepat untuk asal berbicara seperti itu. `
 `"Hei, awas ketinggalan!! `
 `Semuanya bergerak bersama! `
-`Kita tidak tahu kapan atau dimana pelakunya akan muncul tiba-tiba, benar?!" `
+`Kita tidak tahu kapan atau di mana pelakunya akan muncul tiba-tiba, benar?!" `
 `...Tidak, mungkin Sikap Bibi Rosa lebih tepat. `
 `...Karena kakek tidak turun, Bibi Rosa adalah pemimpin kita. `
-`Ini bukan situasi dimana dia bisa tersenyum seperti biasanya. `
+`Ini bukan situasi di mana dia bisa tersenyum seperti biasanya. `
 `...Dan Bibi Rosa adalah seorang ibu juga. `
 `Dia mungkin juga memikirkan itu, kalau dia tidak bisa mengendalikan dirinya, hal buruk mungkin menimpa putrinya. `
 `Pelakunya telah membunuh enam orang tua kami sekaligus. `
@@ -369,11 +369,11 @@
 `Gohda-san dan Genji-san mendekati pintunya... `
 `Dibalik pintu ini...kemungkinan kamar Jessica. `
 `"Ini...sepertinya coretan yang sama seperti di pintu kapel." `
-`"...Nampaknya begitu. `
+`"...Tampaknya begitu. `
 `Sepertinya sudah cukup lama gambar itu dilukis." `
 `"Apa apaan ini...? `
-`...Apakah ini...lingkaran sihir lagi?!" `
-`"...Ini adalah lingkaran sihir bulan pertama. `
+`...Apakah ini...Magic Circle lagi?!" `
+`"...Ini adalah Magic Circle bulan pertama. `
 `...Sihir itu memiliki kekuatan untuk membuka pintu yang tak bisa dibuka." `
 `Gambar di pintu kamar Jessica...coretan menyeramkan yang digambar di pintu kapel juga. `
 `...Pola aneh itu pasti memiliki arti gaib. `
@@ -385,18 +385,18 @@
 `Kita harus segera membawa mereka ke bawah." `
 `"Nona! `
 `Nona!! `
-`Apakah kamu di dalam? `
-`Tolong jawab aku!!" `
+`Apakah Anda di dalam? `
+`Tolong jawab saya!!" `
 `Gohda-san mengetuk dengan kasar dan berteriak, ...tapi tidak ada jawaban. `
 `Dia memeggang gagang pintu dengan bunyi berdecit, tetapi kunci pintu itu menolak. `
 `"...Rosa-sama, sepertinya pintu ini terkunci." `
 `"Tidak ada yang bisa dilakukan. `
 `Tolong buka pintunya." `
-`Genji mengangguk, dan Gohda dengan cepat membuka pintu itu dengan kunci utama. `
+`Genji mengangguk, dan Gohda dengan cepat membuka pintu itu dengan Master Key. `
 `...Dalam pikiranku, pengelihatan mengerikan melayang dan menghilang, satu demi satu. `
-`...Sebuah lingkaran sihir digambar di depan pintu kapel. `
-`Dibelakang itu terbaring enam mayat. `
-`...Jadi, kalau ada lingkaran sihir digambar di pintu kamar Jessica, ...dibelakang pintu itu harusnya...... `
+`...Sebuah Magic Circle digambar di depan pintu kapel. `
+`Di belakang itu terbaring enam mayat. `
+`...Jadi, kalau ada Magic Circle digambar di pintu kamar Jessica, ...di belakang pintu itu harusnya...... `
 `"...J-Jessica-sama!!" `
 `"A-Apa yang terjadi? `
 `Apa dia ada di sana?!" `
@@ -404,9 +404,9 @@
 `Apa yang terjadi?!!" `
 `...Kejam sekali. `
 `...Raut wajah Gohda-san dan teriakannya saat membuka pintu... `
-`seolah sudah memberitahu kami nasib mengenaskan yang menimpa Jessica, bahkan sebelum kami melihatnya... `
+`seolah sudah memberi tahu kami nasib mengenaskan yang menimpa Jessica, bahkan sebelum kami melihatnya... `
 `Semua orang langsung bergegas masuk ke kamar Jessica. `
-`...Pengelihatan itu memberitahu semua orang bahwa ketakutan terburuk mereka benar-benar terjadi... `
+`...Pengelihatan itu memberi tahu semua orang bahwa ketakutan terburuk mereka benar-benar terjadi... `
 `"...Jessicaaaaaaaaaaaaaaa!!!" `
 `"......Sangat...mengerikan... `
 `...D-Dokter Nanjo!!" `
@@ -484,9 +484,9 @@
 `Dia tidak sedang di sekolah, jadi wajar jika Jessica-chan meletakkan kuncinya di sini. `
 `Ada berapa kunci yang bisa membuka pintu ini?" `
 `"H-Hanya yang dimiliki Nona..." `
-`"Tidak bisakah dibuka dengan kunci utama kalian?" `
+`"Tidak bisakah dibuka dengan Master Key kalian?" `
 `"...Bisa." `
-`"Ada berapa banyak kunci utama? `
+`"Ada berapa banyak Master Key? `
 `Apa semua pelayan memegangnya? `
 `Apa ada cadangannya?" `
 `"Ya. `
@@ -498,19 +498,19 @@
 `Tidak ada lagi." `
 `"...Hmm? `
 `Tunggu. `
-`...Kurasa kita sudah membahas soal kunci utama cadangan di permainan sebelumnya, kan?" `
+`...Kurasa kita sudah membahas soal Master Key cadangan di permainan sebelumnya, kan?" `
 `"Benar. `
 `Nah, terkait hal itu, `
-`Aku sadar memiliki beberapa kunci utama yang lokasinya tidak diketahui cukup merugikanku." `
+`Aku sadar memiliki beberapa Master Key yang lokasinya tidak diketahui cukup merugikanku." `
 `"...Mungkin kamu benar. `
-`Karena kamu ingin aku percaya sihir lewat ruang tertutup, kamu akan rugi kalau ternyata ada lebih banyak kunci utama dari yang di duga. `
+`Karena kamu ingin aku percaya sihir lewat Locked Room, kamu akan rugi kalau ternyata ada lebih banyak Master Key dari yang di duga. `
 `...Lagipula, setiap kali ada trik yang melibatkan kunci muncul, `
-`Aku berencana melawannya dengan argumen bahwa pelakunya punya kunci utama yang dulu hilang atau duplikatnya." `
+`Aku berencana melawannya dengan argumen bahwa pelakunya punya Master Key yang dulu hilang atau duplikatnya." `
 `"Ya, itu benar. `
 `Jadi aku memutuskan mengambil langkah untuk membantah argumen itu. `
 `...Akan kuperbarui pengaturannya." `
 `" `
-`{p:1:Satu-satunya kunci utama adalah yang dipegang oleh para pelayan, masing-masing satu}. `
+`{p:1:Satu-satunya Master Key adalah yang dipegang oleh para pelayan, masing-masing satu}. `
 `*kekeh*kekeh*" `
 `"...Main-main denganku. `
 `...Lebih penting lagi, `
@@ -528,13 +528,13 @@
 `"...Hah, ...apa?! `
 `K-Kenapa Kanon-kun?!" `
 `"Kamar ini terkunci. `
-`Dan kunci yang bisa membukanya hanyalah kunci utama yang dipegang setiap pelayan, dan kunci milik Jessica. `
+`Dan kunci yang bisa membukanya hanyalah Master Key yang dipegang setiap pelayan, dan kunci milik Jessica. `
 `...Tapi kunci Jessica-chan ada di dalam sini. `
-`...Yang berarti, kemungkinan kamar ini dikunci dengan salah satu kunci utama." `
+`...Yang berarti, kemungkinan kamar ini dikunci dengan salah satu Master Key." `
 `"......Seperti yang Anda katakan." `
 `"Kalau begitu, seseorang membunuh Jessica, lalu mengunci pintunya! `
-`Orang itu punya kunci utama. `
-`Dan hanya ada lima orang yang punya kunci utama!" `
+`Orang itu punya Master Key. `
+`Dan hanya ada lima orang yang punya Master Key!" `
 `"A-Astaga!! `
 `Bukan saya, bukan saya! `
 `Tidak, saya tidak mungkin melakukan hal seperti itu!" `
@@ -604,7 +604,7 @@
 `Benar-benar pemandangan yang tidak mengenakkan. `
 `"Jadi, pelakunya adalah orang yang mungkin diizinkan masuk ke kamar Jessica-chan saat dia berduka. `
 `Orang yang di biarkannya dengan punggungnya yang tanpa pertahanan, `
-`dan yang punya kunci utama. `
+`dan yang punya Master Key. `
 `Pelakunya hanya mengarah pada satu orang. `
 `...Tidak mungkin ada orang lain selain Kanon-kun." `
 `"...T-Tolong, tunggu...! `
@@ -616,7 +616,7 @@
 `"Bukan saya, Shannon-san! `
 `Ya, bukan saya!" `
 `"Tentu saja, bukan saya juga! `
-`Yang punya hubungan dekat dengan Nona kan Kanon-san... dan setelahnya, kamu, kan?!" `
+`Yang punya hubungan dekat dengan Nona kan Kanon-san... dan setelahnya, Anda, kan?!" `
 `"......Yeah, benar juga, ya? `
 `...Jessica-chan mungkin juga akan membiarkan Shannon-chan masuk ke kamarnya. `
 `Kamu katanya sedang bersama Ayah. `
@@ -665,8 +665,8 @@
 `Mereka mau percaya pada Kanon-kun. `
 `...Tapi kalau begitu, mereka jadi harus mencurigai pelayan yang lain. `
 `Pelaku yang paling gampang adalah tamu misterius, {f:5:Beatrice}. `
-`...Tapi dia hanyalah seorang tamu dan tidak punya kunci utama. `
-`......Jadi, jika {f:5:Beatrice} adalah pelakunya, meskipun ia tidak punya kunci utama... `
+`...Tapi dia hanyalah seorang tamu dan tidak punya Master Key. `
+`......Jadi, jika {f:5:Beatrice} adalah pelakunya, meskipun ia tidak punya Master Key... `
 `...Berarti kita harus menerima argumen bahwa dia benar-benar seorang penyihir, yang mengunci pintu  itudengan kekuatan sihir...? `
 `"......Argumen yang curang... `
 `...Curang, ...curang sekali..." `
@@ -699,7 +699,7 @@
 `...Namun, peribahasa "tidak ada asap kalau tidak ada api" ternyata benar. `
 `...Pokoknya, kita tidak boleh lengah..." `
 `"D-Dokter Nanjo, `
-`...apa maksud anda...?" `
+`...apa maksud Anda...?" `
 `"...Umm, tolong jangan salah paham. `
 `...Bukannya saya ingin menuduh Kanon-san sebagai pelakunya. `
 `...Namun, sampai kita mengetahui kondisinya, ada kemungkinan dia pelakunya, `
@@ -721,7 +721,7 @@
 `...Dengan uang sebanyak itu, kamu bisa bersenang-senang seumur hidup di negara mana pun. `
 `...Dan dengan keinginan seperti itu, mereka bahkan mungkin berniat membunuh kita semua." `
 `"........." `
-`"Karena orang ke-19 tidak punya kunci utama, `
+`"Karena orang ke-19 tidak punya Master Key, `
 `tamu bernama {f:5:Beatrice}, tidak dicurigai untuk kasus pembunuhan Jessica-chan. `
 `Tapi kita tidak bisa mengatakan kalau dia tidak ada hubungannya dengan kejadian ini. `
 `...Lagipula, ini soal emas dalam jumlah sangat besar. `
@@ -793,7 +793,7 @@
 `Orang-orang ini bilang Kamu pelakunya agar mereka bisa berhenti berpikir! `
 `Mereka tidak lagi memikirkan siapa pelaku yang membunuhku!! `
 `Mereka tidak memikirkan kemungkinan bahwa kamu bukan pelakunya!! `
-`Dan setelah ini, setiap kali terjadi sesuatu, mereka akan menggunakan alasan kalau Kanon-kun melakukannya yang tidak tau dimana keberadaannya!! `
+`Dan setelah ini, setiap kali terjadi sesuatu, mereka akan menggunakan alasan kalau Kanon-kun melakukannya yang tidak tahu di mana keberadaannya!! `
 `...Aku tidak tahan!!" `
 `"......Tidak apa-apa. `
 `...Setidaknya kamu tahu yang sebenarnya." `
@@ -857,7 +857,7 @@
 `...tapi maaf, aku tidak percaya sedikit pun kalau Kanon-kun pelakunya." `
 `"...Hoh. `
 `Jadi kamu bicara di saat seperti ini. `
-`Jika Kanon bukan pelakunya, dan itu bukan perbuatanku, bagaimana kamu menjelaskan ruang tertutup di kamar Jessica ini...?" `
+`Jika Kanon bukan pelakunya, dan itu bukan perbuatanku, bagaimana kamu menjelaskan Locked Room di kamar Jessica ini...?" `
 `"......Jujur saja, aku sama sekali tidak punya petunjuk soal itu. `
 `...Serius, kenapa juga aku harus bilang semuanya sia-sia?" `
 `"...Kurasa aku harus bertanggung jawab atas kata-kataku sendiri. `
@@ -888,7 +888,7 @@
 `...Gohda-san itu suka membuat orang lain senang." `
 `"Mana mungkin orang seperti itu bisa membunuh mereka yang memuji masakannya enak, ...bahkan jika setumpuk uang diletakkan di depannya!!" `
 `"Lalu, menurutmu siapa yang membunuh Jessica-chan, Battler-kun? `
-`Menurutmu siapa yang mengurung Jessica di ruangan yang hanya bisa dikunci dengan kunci utama?" `
+`Menurutmu siapa yang mengurung Jessica di ruangan yang hanya bisa dikunci dengan Master Key?" `
 `"Tunggu. `
 `...Sebelum aku berdebat tentang itu, ada sesuatu yang ingin kujelaskan. `
 `Aku tidak ingin bicara soal, jika si anu bukan pelakunya, maka si itu pasti pelakunya. `
@@ -899,39 +899,39 @@
 `...Dan ini sesuatu yang hampir kulewatkan. `
 `...Beato!" `
 `"Ulangi!! `
-`Kalau kamu bisa, coba katakan: "Kanon-kun membawa kunci utama"!!" `
+`Kalau kamu bisa, coba katakan: "Kanon-kun membawa Master Key"!!" `
 `"............Hoh...!" `
-`"...Kanon-kun tidak membawa kunci utama?! `
+`"...Kanon-kun tidak membawa Master Key?! `
 `Bagaimana bisa kamu tahu?!" `
-`"Tadi, aku dengar dari Gohda-san tentang apa yang terjadi. `
-`...Tentang bagaimana Jessica menggeledah ruang VIP, tepat sebelum dia dan Kanon-kun pergi berdua." `
-`"......Gohda-san, kamu hebat bisa mengingatnya. `
-`Kamu telah melindungi kehormatan Kanon." `
-`"...S- `
-`Saya... `
-`...berhasil...?!" `
-`"Aku juga mendengarnya bilang begitu. `
-`Tapi aku tidak terlalu mengerti! `
-`Bisa kamu jelaskan, Battler-kun?!" `
-`"...Benar. `
-`Saat Jessica membuka kunci ruang VIP, `
-`dia meminjam kunci dari Kanon-kun, {i:tapi tidak mengembalikannya}! `
-`Jadi Kanon-kun tidak membawa kunci utama!!" `
-`"*kekeh*kekeh*! `
-`Apa benar begitu? `
-`Memang, Gohda tidak ingat kunci utamanya dikembalikan ke Kanon. `
-`Tapi, bisa saja kuncinya dikembalikan saat Gohda tidak lihat! `
-`Bagaimana itu bisa membuktikan kalau kuncinya benar-benar tidak dikembalikan?! `
-`*kekeh*kekeh*kekeh* Kalau saja kamu bisa memeriksa saku mayat Kanon, kamu pasti bisa memastikannya, tapi kamu tidak bisa!! `
-`Mustahil untuk dibuktikan!!" `
-`"Kamu sama sekali tidak berguna.`
-`"Semuanya sia-sia. `
-`Sebenarnya ini cukup sederhana, kan?" `
+`"Aku dengar penuturan Gohda-san tadi.`
+` Tepat sebelum beliau berpisah dengan Kanon-kun.`
+` ...Bagian saat Jessica menyerbu masuk ke ruang VIP."`
+`".........Gohda-san, Anda mengingatnya dengan sangat baik.`
+` Anda telah melindungi kehormatan Kanon-kun."`
+`"......Sa-,`
+` ......Saya...`
+`yang melakukannya...?"`
+`"Aku juga mendengarnya menceritakan hal yang sama.`
+` Tapi aku tidak begitu paham!`
+` Bisa kau jelaskan, Battler-kun?!"`
+`"......Benar.`
+` Ketika Jessica membuka kunci ruang VIP,`
+` dia meminjam kunci dari Kanon-kun, {i:namun tidak mengembalikannya}!`
+` Jadi Kanon-kun tidak memegang Master Key!!"`
+`"*kekeh*kekeh*!`
+` Memangnya benar begitu?"`
+`"Memang benar Gohda tak punya ingatan bahwa Master Key itu dikembalikan ke Kanon.`
+` Akan tetapi, bisa saja ia mengembalikannya selagi Gohda tidak melihat!`
+` Bagaimana kau sanggup membuktikan hal itu pasti tidak terjadi?!"`
+`"*kekeh*kekeh*kekeh*, andaikata kau bisa menggeledah saku mayat Kanon, barangkali kau bisa memastikannya, tetapi kau tak bisa!!`
+` Mustahil dibuktikan!!"`
+`"Sama sekali tidak berguna.`
+` Itu gampang sekali dibuktikan, bukan?"`
 `"...Tidak mungkin...! `
 `Jadi, maksudmu karena itulah Kanon-kun tidak membawa kunci?!" `
 `"Ya. `
 `Dan untuk membuktikannya, kita hanya perlu memeriksa Jessica. `
-`...Kunci master milik Kanon-kun seharusnya ada di saku Jessica. `
+`...Master Key milik Kanon-kun seharusnya ada di saku Jessica. `
 `Dokter Nanjo, bisa tolong periksa?" `
 `"...B-Baiklah." `
 `Nanjo bergegas menghampiri Jessica dan memeriksa saku jaketnya... `
@@ -942,12 +942,12 @@
 `"...Ini dia! `
 `Apa ini kuncinya?" `
 `"......Ya. `
-`Itu kunci utama. `
+`Itu Master Key. `
 `Tidak salah lagi." `
 `Mendengar pernyataan Genji, terdengar sorakan kecil penuh dengan kelegaan. `
-`"Itu kunci utama milik Kanon-kun. `
+`"Itu Master Key milik Kanon-kun. `
 `......Akan kuulang lagi." `
-`""Kanon-kun tidak membawa kunci utama." `
+`""Kanon-kun tidak membawa Master Key." `
 `Jadi tidak mungkin dia bisa mengunci pintunya!!" `
 `"...Memang... kelihatannya begitu. `
 `...Tapi Kanon-kun adalah orang terakhir yang bertemu Jessica-chan. `
@@ -982,7 +982,7 @@
 `"......Sial. `
 `Apa aku termakan umpanmu persis seperti yang kamu mau...?" `
 `"Kamu dengan hebatnya membuktikan bahwa setidaknya Kanon tidak bisa mengunci pintu kamar ini. `
-`Para pelayan seharusnya punya kunci utama. `
+`Para pelayan seharusnya punya Master Key. `
 `Dengan bukti itu, Kanon dianggap sebagai pelaku, tapi setidaknya kamu berhasil menghilangkan kecurigaan itu. `
 `*kekeh*kekeh*kekeh*." `
 `"...Kalau begitu, `
@@ -995,12 +995,12 @@
 `Nah, aku tidak sabar melihat bagaimana kamu akan mengatasi itu..." `
 `"Diam. `
 `...Ayo kita mulai saja. `
-`Kamu mungkin akan menyangkalnya juga, ...tapi pertama-tama kita tentukan dulu definisi ruangan sebagai ruang tertutup." `
+`Kamu mungkin akan menyangkalnya juga, ...tapi pertama-tama kita tentukan dulu definisi ruangan sebagai Locked Room." `
 `"Baiklah. `
 `Pertama, `
 `{p:1:Tidak ada pintu rahasia dalam bentuk apapun}. `
-``{p:1:Pintu ini satu-satunya jalan masuk atau keluar}. `
-`{p:1:Satu-satunya cara mengunci pintu ini adalah dengan kunci Jessica atau kunci utama, yang masing-masing hanya dipegang satu oleh pelayan}." `
+`{p:1:Pintu ini satu-satunya jalan masuk atau keluar}. `
+`{p:1:Satu-satunya cara mengunci pintu ini adalah dengan kunci Jessica atau Master Key, yang masing-masing hanya dipegang satu oleh pelayan}." `
 `Kamar ini ada di lantai dua, tapi mungkin saja bisa masuk atau keluar lewat jendela. `
 `Namun, `
 `{p:1:jendelanya terkunci dari dalam}." `
@@ -1024,21 +1024,21 @@
 `"Ya, sudah kuduga kamu tidak akan mengatakannya. `
 `...Pasti ada rahasia tersembunyi di situ. `
 `...Sial, bagian misterius mana yang harus kuselesaikan? `
-`......Apa mereka menguncinya tanpa kunci utama? `
+`......Apa mereka menguncinya tanpa Master Key? `
 `Atau justru entah bagaimana mereka membunuh keduanya saat mereka di dalam kamar yang terkunci? `
 `Atau mereka membunuh keduanya, lalu entah bagaimana caranya kabur?" `
 `"...Aku benci untuk mengakuinya, tapi aku harus menyingkirkan kemungkinan lain dulu. `
 `...Ulangi. `
-`..."Terakhir kali pintu ini dikunci adalah karena kunci utama"." `
+`..."Terakhir kali pintu ini dikunci adalah karena Master Key"." `
 `"Itu juga aku tolak. `
 `*kekeh*kekeh*." `
 `"...Penolakan ini benar-benar tidak jelas. `
 `Aku tidak tahu kamu menolak karena mustahil untuk diulangi, atau kamu bisa mengulanginya tapi sengaja menolak..." `
 `"Waktu membahas kunci kapel, kamu benar-benar membalikkan keadaan. `
-`Saat aku unggul, tidak perlu repot-repot menggunakan red truth yang bisa saja berisiko. `
+`Saat aku unggul, tidak perlu repot-repot menggunakan Red Truth yang bisa saja berisiko. `
 `Hanya itu saja." `
 `"......Kurasa masuk akal. `
-`...Awalnya, fungsi red truth kan untuk melawan teori anehku." `
+`...Awalnya, fungsi Red Truth kan untuk melawan teori anehku." `
 `"Tentu saja, aku akan menggunakannya dengan cara yang menguntungkanku. `
 `Sekarang aku tahu aku harus khawatir kamu akan memutarbalikkannya, aku tidak akan menggunakannya tanpa tujuan." `
 `"...*kekeh*kekeh* `
@@ -1052,18 +1052,18 @@
 `"Akan kutambahkan. {p:1:Tidak ada cara yang bisa mengunci pintu dari luar tanpa menggunakan kunci}. `
 `*kekeh*kekeh*...!" `
 `"Cih. `
-`Seenaknya saja kamu selalu menggunakan red truth saat aku tidak minta..." `
+`Seenaknya saja kamu selalu menggunakan Red Truth saat aku tidak minta..." `
 `......Waktunya kembali ke titik awal. `
 `...Untuk saat ini, aku harus berpikir. `
 `Aku akan menjelaskan semua yang kutahu. `
 `Pertama, ada dua korban. `
 `Jessica dan Kanon-kun. `
-`...Mayat Kanon-kun tidak ada di sini, tapi {f:5:Beatrice} sudah mengaku dalam red truth bahwa Kanon-kun dibunuh. `
+`...Mayat Kanon-kun tidak ada di sini, tapi {f:5:Beatrice} sudah mengaku dalam Red Truth bahwa Kanon-kun dibunuh. `
 `Jadi, bahkan tanpa mayat, dia termasuk korban. `
 `Ada beberapa poin yang meragukan. `
 `Dan tergantung pada mana yang ingin kufokuskan, alur pemikiranku bisa sangat berubah. `
 `Pertama, setelah pelaku melakukan pembunuhan di kamar ini, bagaimana cara mereka menguncinya? `
-`Jika kita berasumsi pelakunya adalah seseorang dengan kunci utama, itu sangat sederhana. `
+`Jika kita berasumsi pelakunya adalah seseorang dengan Master Key, itu sangat sederhana. `
 `...Tapi aku ingin menghindari itu sebisa mungkin. `
 `Karena aku jadi harus mencurigai Gohda-san atau Kumasawa-san... atau bahkan mungkin Shannon-chan dan Genji-san. `
 `Di sini, aku menyadari sesuatu. `
@@ -1084,12 +1084,12 @@
 `Sejak awal, satu-satunya syarat kemenangan dalam permainan kita adalah apakah kamu bisa menyangkal keberadaanku atau tidak. `
 `...Meskipun itu saja sudah merugikanmu, kamu malah menambah sendiri syarat kemenanganmu, membuat kemenanganmu sendiri jadi lebih sulit...!" `
 `...Seperti yang dia katakan. `
-`...Kalau saja aku berargumen bahwa seseorang dengan kunci utama yang melakukannya, ruang tertutup ini bisa dengan mudah dipecahkan. `
+`...Kalau saja aku berargumen bahwa seseorang dengan Master Key yang melakukannya, Locked Room ini bisa dengan mudah dipecahkan. `
 `...Namun, jumlah kunci yang bisa membuka pintu ini terbatas, `
 `dan karena sudah jelas siapa yang memilikinya, `
 `menggunakan argumen itu berarti aku akan mencurigai seseorang yang kukenal... `
 `...Sebenarnya, ...apakah selama ini aku hanya mengalihkan pandangan dari kebenaran? `
-`Bahkan saat menyelesaikan trik ruang tertutup di kapel, rasanya memuaskan saat menyelesaikan, `
+`Bahkan saat menyelesaikan trik Locked Room di kapel, rasanya memuaskan saat menyelesaikan, `
 `aku mengatakan bahwa "seseorang mencuri kunci dari tas Maria dan mengembalikannya". `
 `Jika teori itu benar, maka pertanyaannya menjadi siapa yang bisa mencuri kunci dari tasnya. `
 `...Tas Maria mungkin paling tidak terjaga saat dia tidur. `
@@ -1104,39 +1104,39 @@
 `...Tapi, salah satu dari kita... ternyata bohong?! `
 `"...*kekeh*kekeh* `
 `Teorimu soal mengambil kunci dari tas dan mengembalikannya jelas-jelas membuat para sepupu jadi dicurigai, iya kan...? `
-`Tapi kamu malah pura-pura tidak sadar, dan dengan senangnya menyatakan teori seperti itu...! `
-`*kekeh*kekeh*kekeh*" `
-`"......S-Sialan... `
-`Itu tidak menjamin kalau salah satu keluarga atau pelayan adalah pelakunya! `
-`Kalau kamu menyelinap sambil sembunyi di dalam kardus misalnya, `
-`Kamu pasti bisa masuk ke kamar kami saat kami tidur pulas dan mencuri kuncinya, kan?!" `
-`"Hmmmmmm. `
-`Mungkin bisa jadi penjelasan untuk situasi itu. `
-`Dengan mencurigai si tamu, orang ke-19, kamu jadi tidak perlu curiga pada yang lain." `
-`"......Kalau begitu, bagaimana kamar Jessica bisa terkunci? `
-`Membuka kunci dengan sihir itu bukan masalah buatku, tapi tentu saja, aku tidak punya kunci utama. `
-`Kalau kamu menyangkal sihirku, kamu juga harus menyangkal kalau aku ini tersangka, kan...?" `
-`"Jadi, dengan kata lain, itu artinya harus mencurigai salah satu dari 18 orang...!!" `
-`"...O-Oh, ya, terima kasih bantuannya. `
-`...Aku jadi bisa memperbaiki cara berpikirku sedikit. `
-`...Tujuanku adalah mencari tahu bagaimana orang ke-19, tamu manusia bernama {f:5:Beatrice}, melakukan kejahatan ini. `
-`Kalau aku berhasil, aku tidak perlu mencurigai siapa pun!!" `
-`"*kekeh*kekeh*! `
-`Kalau kamu bisa melakukannya? `
-`Dasar bodoh. `
-`...Dari awal memang bukan ruang tertutup. `
-`Lagipula, total ada enam kunci yang bisa membukanya." `
-`"Dan ada beberapa orang yang punya kunci itu! `
-`Kamu bisa curiga pada siapa saja! `
-`Curigailah sesukamu!! `
-`Tapi kamu malah repot-repot menyangkal mereka semua, dan malah membuat ini jadi ruang tertutup dengan sendirinya." `
-`"......kamu mengerti? `
-`Ruang tertutup ini tercipta dari pikiranmu yang bertentangan. `
-`*kekeh*kekeh*! `
-`Kamulah, dan bukan orang lain, yang menyegel pintu itu." `
-`"...Jadi maksudmu aku punya dua pilihan: `
-`...menerima kalau penyihir membukanya dengan sihir,`
-`atau menerima kalau salah satu orang yang kukenal adalah pelakunya. `
+`"Sungguh mengagumkan—kendati demikian, kau sanggup berlagak tak menyadarinya,`
+` lalu mengumbar teorimu dengan begitu bersemangat...!`
+` *cekikik*cekikik*cekikik*."`
+`"S-............sialan...`
+` Itu tak menjamin salah satu keluarga atau pelayan sebagai pelakunya!`
+` Misalnya kau menyelinap kemari bersembunyi di dalam kardus,`
+` besar peluangnya kau menyusup ke kamar kami saat kami terlelap pulas lalu mencuri kuncinya, kan?!"`
+`"Mmm.`
+` Itu juga bisa masuk akal dalam skenario tersebut.`
+` Dengan mencurigai diriku selaku tamu, orang ke-19, kau tak perlu mencurigai mereka."`
+`".........Tapi kemudian, bagaimana soal kunci kamar Jessica?`
+` Bagiku tak sulit membuka kunci dengan sihir, tetapi tentu saja, aku tak memegang Master Key.`
+` Apabila kau menyangkal sihirku, kau pun harus menyangkal diriku sebagai tersangka, sadarkah kau...?"`
+`"Yang berujung pada mencurigai salah satu dari kalian berdelapan belas...!!"`
+`"Te-......terima kasih atas penjelasannya yang indah.`
+` ...Aku sudah sedikit bisa menata pikiranku."`
+`"......Tujuanku adalah mengejar bagaimana orang ke-19, tamu {y:0:Manusia}{n:0:manusia} {f:5:Beatrice}, melancarkan kejahatan itu.`
+` Kalau kulakukan itu, aku tak perlu mencurigai siapa pun!!"`
+`"*kekeh*kekeh*!`
+` Jika kau memang mampu melakukannya, ya...!`
+` Lelaki tolol.`
+` ......Ruangan semacam ini sejak semula sama sekali bukan Locked Room.`
+` Lagi pula, total ada enam kunci yang sanggup membukanya."`
+`"Dan ada beberapa orang yang memiliki kunci-kunci itu!`
+` Kau boleh mencurigai siapa saja di antara mereka!`
+` Curigailah sepuas hatimu!!`
+` Namun kau sendiri yang bersusah payah menyangkal seluruhnya, lalu menjadikan ruangan ini Locked Room dengan tanganmu sendiri."`
+`".........Pahamkah?`
+` Ini adalah Locked Room yang terlahir dari kontradiksi benakmu sendiri.`
+` *kekeh*kekeh*!`
+` Tak ada orang lain—kau sendiri yang menutup pintu itu."`
+`"......Jadi terima bahwa penyihir membukanya memakai sihir,`
+` ...atau terima bahwa seseorang yang kukenal adalah pelakunya—cuma itu dua pilihanku, begitu maksudmu.`
 `Sial, kamu mau ngejebak bentengku?!" `
 `"Aku hanya ingin menunjukkan kalau langkah seperti ini juga ada." `
 `"...*kekeh* `
@@ -1151,7 +1151,7 @@
 `Aku tidak bisa menganggap Kumasawa-san sebagai pelaku!! `
 `Tapi aku tidak akan menerimamu!! `
 `Apa pun yang terjadi!!" `
-`"Kalau begitu, mereka harus masuk ke kamar tanpa sihir atau kunci utama, `
+`"Kalau begitu, mereka harus masuk ke kamar tanpa sihir atau Master Key, `
 `membunuh Jessica dan Kanon, dan bahkan menghilangkan mayat Kanon tanpa sihir." `
 `"...Bagaimana caranya?! `
 `Bagaimana caranya agar kamu bisa menyangkal diriku, tapi tetap tidak mencurigai orang lain?!! `

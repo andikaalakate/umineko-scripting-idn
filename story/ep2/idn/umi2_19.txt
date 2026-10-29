@@ -99,7 +99,7 @@
 `Kenapa kamu sangat bodoh? `
 `Oh, itu suara Rudolf nii-san. `
 `Rudolf nii-san tahu bagaimana menyelesaikan suatu hal dengan benar. `
-`Jadi dia membenci anak bodoh itu , Rosa. `
+`Jadi dia membenci anak bodoh itu, Rosa. `
 `Ketika Krauss nii-san ada, dia akan ramah pada Krauss nii-san. `
 `Ketika Eva nee-san ada, dia akan ramah pada Eva nee-san. `
 `...Dan ketika Krauss nii-san tidak ada, dia akan kasar seperti Krauss nii-san, `
@@ -108,7 +108,7 @@
 `Ketika Krauss nii-san dan Eva nee-san tidak ada, dia mengganguku dan rasanya seperti diganggu dua orang. `
 `...Jadi aku benar-benar membenci Rudolf nii-san. `
 `...Oh, tetapi itu kenangan dari masa kecilku. `
-`Sangat wajar hal yang tidak adil terjadi diantara anak-anak. `
+`Sangat wajar hal yang tidak adil terjadi di antara anak-anak. `
 `Dan kamu tidak seharusnya membawa dendam itu selamanya. `
 `Seiring waktu, kenangan itu akan terkubur, dan melupakannya sedikit demi sedikit seharusnya merupakan bagian dari menjadi dewasa. `
 `Menjadi dewasa berarti melepaskan kenangan itu.. `
@@ -118,7 +118,7 @@
 `...dia tidak merasa telah menjadi dewasa. `
 `Karena itu sang penyihir merasa kasihan. `
 `Dan dia tersenyum, dan mengatakan kalau dia bisa menyembuhkan rasa sakit itu dengan dirinya sendiri. `
-`"...Bagaiman aku bisa menyembuhkan? `
+`"...Bagaimana aku bisa menyembuhkan? `
 `Mungkin saja, tapi tidak gampang. `
 `...Aku mungkin harus memundurkan waktu, dan memberimu dunia di mana kamu tidak memiliki saudara." `
 `"Tapi kalau seperti itu, "kenangan yang menyakitkan dari saudaramu" tidak akan ada, `
@@ -385,8 +385,8 @@
 `"Aku menerima tantanganmu, Ushiromiya Battler!! `
 `Furnitur, mulai persiapan untuk permainan selanjutnya!!" `
 `"Sembari menunggu, kenapa kamu tidak mengatakan padaku? `
-`Kalau ternyata sangat banyak ruang tertutup di permainan ini. `
-`Menggunakan red truth, aku telah menghancurkan sebagian besar cara yang kamu gunakan untuk dirimu sendiri agar tidak menggunakan cara itu. `
+`Kalau ternyata sangat banyak Locked Room di permainan ini. `
+`Menggunakan Red Truth, aku telah menghancurkan sebagian besar cara yang kamu gunakan untuk dirimu sendiri agar tidak menggunakan cara itu. `
 `Apa lagi alasan yang akan kamu gunakan?!! `
 `Kunci ke kapel, kunci ke kamar Jessica, kunci ke kamar pelayan, kunci ke kamar Natsuhi, kunci ke ruang tamu!! `
 `Gunakan kemampuan anehmu, `

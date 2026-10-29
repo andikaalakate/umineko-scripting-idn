@@ -1,5 +1,5 @@
-`Pikiranku kemana-mana. `
-`Kembali ke hari dimana aku masih bisa membayangkan kebahagiaan yang aku rasakan pada hari itu. `
+`Pikiranku ke mana-mana. `
+`Kembali ke hari di mana aku masih bisa membayangkan kebahagiaan yang aku rasakan pada hari itu. `
 `Aku berada di bangku sekolah menengah. `
 `{n}Gadis biasa, yang memimpikan cinta, sikap yang normal pada umumnya. `
 `Namun aku tidak seharusnya mengharapkan itu. `
@@ -23,7 +23,7 @@
 `Mentor dari ayah mengenalkanku dengan memberikanku pembelajaran yang berharga. `
 `Semua yang aku peajari adalah sesuatu yang tidak diajarkan d sekolah. `
 `"Ini bukan seperti pelajaran bahasa ataupun matematika. `
-`Apa yang kamu pelajari ialah pembelajaran tentang prilaku dan sikap. `
+`Apa yang kamu pelajari ialah pembelajaran tentang perilaku dan sikap. `
 `Sekalinya kamu mempelajari dasarnya, kamu bisa memulai pembelajaran yang lama seumur hidupmu." `
 `"Orang yang tidak mengerti ini akan menghabiskan sisa hidupnya dengan membuat otaknya seperti batu, sama sekali tidak bisa menyerap ilmu pengetahuan. `
 `Mereka mungkin mendapatkan nilai tinggi di bahasa dan matematika, tapi mereka tidak berguna untuk perusahaan!" `
@@ -89,14 +89,14 @@
 `Jessica, yang hendak meninggalkan ruang tamu dengan suasana hati yang buruk, dan Shannon, yang sedang mendorong troli saji berisi teh, saling berpapasan. `
 `"Ah, Shannon. Tidak perlu repot-repot memberikanku teh. `
 `Aku hanya akan berkeliling di sekitar taman." `
-`"...Mi‐Milady..." `
-`"Shannon, cepat sajikan teh nya. `
-`Sebelum teh nya dingin" `
-`"Ma- maafkan aku..." `
+`"...No-Nona..."`
+`"Shannon, cepat sajikan tehnya. `
+`Sebelum tehnya dingin" `
+`"Ma-maafkan saya..." `
 `Shannon sama sekali tidak melakukan kesalahan, `
 `tapi Natsuhi, yang merasa dirinya telah dipermalukan, mengecamnya secara emosional. `
 `...Hal ini sering terjadi dalam keluarga Ushiromiya. `
-`{n}Namun tampaknya Shannon tidak cukup berkeingian untuk menerimanya dan bergerak. `
+`{n}Namun tampaknya Shannon tidak cukup berkeinginan untuk menerimanya dan bergerak. `
 `Dia mundur ke belakang, dan dengan gugup menyiapkan teh hitam. `
 `Dia memiliki kebiasaan buruk, yaitu melakukan lebih banyak kesalahan Ketika merasa tertekan. `
 `Penampilannya yang menyedihkan merusak suasana damai yang sebelumnya terjadi. `
@@ -120,11 +120,11 @@
 `Saat kau Kembali ke dapur, segera periksa kalengnya." `
 `"Hoh. `
 `George‐kun, apakah kamu memiliki pengetahuan tentang teh hitam?" `
-`"Saat ini aku bekerja dibawah seorang direktur perusahaan yang mengetahui banyak hal tentang teh hitam. `
+`"Saat ini aku bekerja di bawah seorang direktur perusahaan yang mengetahui banyak hal tentang teh hitam. `
 `Setelah cukup lama mendengarkan penjelasannya, saya mengambil sedikit ilmunya." `
 `"Oh ya, pemimpin dari perusahaan makanan Okonogi. `
 `Pengetahuan mendalam semacam itu memang keahliannya!" `
-`"Nama-nama teh sering kali merujuk pada tempat dimana teh itu dibuat, bukan? `
+`"Nama-nama teh sering kali merujuk pada tempat di mana teh itu dibuat, bukan? `
 `Jadi, apakah ini sesuatu yang dibudidayakan dari tempat bernama Earl Grey?" `
 `"Aku pernah dengar bahwa dahulu kala di Inggris, ada seorang earl bernama Grey, dan itu diambil dari namanya." `
 `"Kebetulan, aroma khas ini tidak berasal dari daun teh, tetapi dari buah yang disebut bergamot, yang merupakan sejenis jeruk mandarin." `
@@ -132,7 +132,7 @@
 `Aku baru mengetahuinya. `
 `Dengan mengeahuinya, akan membuat rasa teh menjadi lebih nikmat." `
 `"Sama seperti alkohol dan rokok. `
-`Dengan kemewahan, anda harus menghargai romantisme. `
+`Dengan kemewahan, Anda harus menghargai romantisme. `
 `Pengetahuan eperti ini tergantung dari selera ." `
 `"Itusama seperti iklan dalam obat-obatan. `
 `Natsuhi nee-san, kamu harus mencoba membaca penjelasan tentang obat sakit kepalamu suatu hari nanti. `
@@ -144,7 +144,7 @@
 `"Shannon‐chan, bukalah pot itu dan lihatlah. `
 `Kamu bisa menemukan beberapa bergamot kering yang dicampur dengan daun teh." `
 `"Ah, ......baik. `
-`Itu ada disini. `
+`Itu ada di sini. `
 `Sesuatu seperti kulit jeruk kering tercampur di dalamnya." `
 `"Yap. `
 `Itu mungkin bergamot. `
@@ -157,7 +157,7 @@
 `George memberikannya kedipan mata. `
 `Shannon akhirnya menyadari bahwa George telah membantunya menenangkan suasana di dalam ruangan. `
 `Dan dia melakukannya demi Shannon agar dia tidak kehilangan kepercayaan dirinya. `
-`Keluarga Ushiromya tidak akan memanjakan para pelayannya. `
+`Keluarga Ushiromiya tidak akan memanjakan para pelayannya. `
 `{n}Jadi jika ada kecanggungan, mereka akan langsung menghukumnya. `
 `Agar tidak sering terjadi mereka diberikan bantuan seperti ini. `
 `Berkat perhatian dari George, Shannon berhasil mengendalikan dirinya sendiri dan menyelesaikan semuanya dengan aman.`
@@ -169,15 +169,15 @@
 `"George nii-san selalu mengulurkan tangan untuk membantu di saat-saat seperti itu. `
 `Seperti mengganti topikatau sejenisya." `
 `Shannon dan Jessica terlihat di taman mawar. `
-`Jessica, setelah bertengkar dengan ibunya, sekarang merasa tidak bisa begitu saja kembali ke ruang tamu, dan berakhir berada disini, menghabiskan waktu. `
+`Jessica, setelah bertengkar dengan ibunya, sekarang merasa tidak bisa begitu saja kembali ke ruang tamu, dan berakhir berada di sini, menghabiskan waktu. `
 `"......Ketika saku mengingatnya kembali, aku merasa bahwa mungkin ini bukan pertama kalinya dia membantuku seperti itu." `
-`Setiap kali aku melakukan kesalahan, dan George berada disana, `
+`Setiap kali aku melakukan kesalahan, dan George berada di sana, `
 `dia akan merubahnya secara alami dan membuat segala sesuatunya menjadi harmonis, aku rasa begitu. `
 `...Mungkin itu bukan sesuatu yang mudah seperti mengambil garpu yang jatuh. `
 `tapi begitulah caranya untuk peduli. `
 `{n}Bahkan pelayan memiliki harga diri. `
 `Mereka ingin memperbaiki kesalahan mereka oleh mereka sendiri. `
-`...Kaena jika tamu yan membantunya, mereka akan kehilangan Harga diri. `
+`...Karena jika tamu yang membantunya, mereka akan kehilangan Harga diri. `
 `"Dia sangat pandai membaca pesan tersirat dalam situasi seperti itu. `
 `Yah, mungkin itulah pandangan estetika George nii-san terhadap berbagai hal. `
 `Orang itu lebih sering pamer dari penampilannya." `
@@ -185,7 +185,7 @@
 `"I-itu tidak benar... `
 `...Aku rasa dia orang yang sangat luar biasa." `
 `"Hmmmm...?! `
-`......Shannon, kamu tidak seharusnya atuh cinta pada George nii‐san, ingat?" `
+`......Shannon, kamu tidak seharusnya jatuh cinta pada George nii‐san, ingat?" `
 `Shannon menyanggah kata-kata Jessica dengan tegas, sehingga Jessica langsung mengerti. `
 `"Tidak, ...bukan seperti itu, aku...rasa......" `
 `"Coba dipikir kembali, aku tidak pernah mendengar gossip semacam itu dari George nii‐san. `
@@ -198,7 +198,7 @@
 `...memenuhi syarat...tersebut..." `
 `"Kamu sangat memenuhi syarat kok! `
 `Kamu sudah kenal satu sama ain selama beberapa tahun, kamu hampir seperti teman masa kecilya. `
-`Mereka bilang ketika kamu memiliki hubungan yang alami dimana kamu tidak menganggap satu sama lain sebagai lelaki dan perempuan, maka akan sangat mudah melakukannya! `
+`Mereka bilang ketika kamu memiliki hubungan yang alami di mana kamu tidak menganggap satu sama lain sebagai lelaki dan perempuan, maka akan sangat mudah melakukannya! `
 `Tidak diragukan lagi!" `
 `Jessica menyukai majalah remaja dengan cerita-cerita semacam ini, dan dia selalu menelepon untuk berbicara dengan antusias bersama teman-temannya tentang hal semacam itu. `
 `Jadi, ia memiliki intuisi yang tajam untuk topik romantis semacam ini. `
@@ -285,13 +285,13 @@
 `"Atas apa? `
 `Aku tidak ingat melakukan sesuatu hal yang perlu diberi ucapan terima kasih. `
 `Heheh." `
-`Sepertinya dia berusha menjadi pria sejati dengan caranya sendiri, mengatakan bahwa dia tidak menolongnya karena ingin diberikan ucapan terima kasih. `
+`Sepertinya dia berusaha menjadi pria sejati dengan caranya sendiri, mengatakan bahwa dia tidak menolongnya karena ingin diberikan ucapan terima kasih. `
 `Kelihatannya respon dari George kurang lebih dapat dibaca oleh Jessica. `
-`She burst out laughing uncontrollably. `
+` Ia meledak tertawa tak terkendali. `
 `"Kau lihat? `
 `Ini dia, bukankah dia terlihat pamer?" `
 `"T-tidak... `
-`Aku rasa tidak begiu......" `
+`Aku rasa tidak begitu......" `
 `Jessica menggoda Shannon hingga terdiam, wajahnya memerah. `
 `{n}George tidak mengetahui detailnya, tapi dia secara natural mengikutinya, saling tertawa. `
 `Mereka bertiga berjalan santai di sekeliling taman, membicarakan berbagai topik. `
@@ -301,7 +301,7 @@
 `Topik-topik konyol tersebut saling berputar. `
 `Bahkan saat cerita yang lain mulai menarik, `
 `Shannon merasa tidak pernah terhubung dengan topiknya. `
-`Dia tidak lebih dari seorang peayan, dan dia tidak tertarik menyelidiki kehidupan tuannya. `
+`Dia tidak lebih dari seorang pelayan, dan dia tidak tertarik menyelidiki kehidupan tuannya. `
 `Dia hanya ingin mereka menikmati waktu berbicara dengannya, `
 `dan berpura-pura mendengarkan dengan saksama, sambil mengangguk-angguk di saat yang tepat. `
 `Tetapi entah mengapa, hari ini dia menyadari bahwa berbicara dengan George itu sangat menarik. `
@@ -334,7 +334,7 @@
 `"Aku, aku tidak bermaksud jahat........." `
 `"Terima kasih atas kesalahpahaman yang menyenangkan darimu. `
 `Ini memalukan, tapi aku tidak memiliki ubungan pesial dengan gadis lain. `
-`Seperti yang kau lihat,, penampilanku dibawah rata-rata. `
+`Seperti yang kau lihat,, penampilanku di bawah rata-rata. `
 `Dan aku tidak bisa bermain kata untuk menghibur seorang gadis." `
 `"Aku, aku rasa itu tidak benar. `
 `......Dan... menurutku, pesona seorang pria ditentukan oleh hal-hal yang tak bisa dinilai dari luar. `
@@ -344,7 +344,7 @@
 `Dibandingkan sikap yang biasanya, dia memang saering bertele-tele. `
 `George cukup senang mendengar pesonanya dideskripsikan orang lain, tapi dia sedikit terkejut atas pujian yang berlebihan. `
 `Jessica, yang yakin bahwa imajinasinya benar, bertingkah seolah-olah dia hampir tidak bisa menahan tawanya. `
-`"Teria kasih, Shannon‐chan. `
+`"Terima kasih, Shannon‐chan. `
 `Ak harap aku segera menemukan gadis ramah yang menarik perhatianku." `
 `"Ya, aku yakin kau akan menemukannya. `
 `......Aku yakin ada gadis yang tidak— `
@@ -353,16 +353,16 @@
 `...Dia menahan untuk tidak banyak bicara, menarik garis akhir sebagai seorang pelayan. `
 `"Be‐......benar. `
 `...Aku rasa aku sedikit...malu..." `
-`Mungkin dia belum pernah seing dipuji oleh seorang gadis. `
+`Mungkin dia belum pernah sering dipuji oleh seorang gadis. `
 `{n}Wajah George sama merahnya seperti Shannon. `
 `Sambil melihat keduanya, Jessica dengan sadisnya tertawa. `
 `" Ya, aku yakin kau akan segera menemukan pasangan yang cocok, George nii‐san. `
 `Namun aku rasa kamu tidak akan bisa mengawal pasanganmu seperti sekarang ini, benar kaaaaan?`
 `Kecedasanmu mungkin menggambarkan seorang pekerja keras, tapi sepertinya kamu sama sekali tidak tahu apa-apa tentang aspek yang dipelajari." `
 `"...M-maafkan aku karena tidak tahu apa-apa. `
-`Aku akan mulai belajar sdikit demi sedikit." `
+`Aku akan mulai belajar sedikit demi sedikit." `
 `"Bagaimana caramu melakukannya sendiri? `
-`Apakah amu akan menonton film tntang percintaan? `
+`Apakah amu akan menonton film tentang percintaan? `
 `Atau belajar dari paman Hideyoshi? `
 `*kekekeke*!" `
 `"Tch... `
@@ -370,7 +370,7 @@
 `Pria tidak akan cocok dengan wanita dalam percakapan semacam ini." `
 `Biasanya, ketika George dan Jessica berkumpul, orang tua mereka akan berkata, "George anak yang rajin dan mengagumkan", dan "Jessica anak yang pemalas dan kasar". `
 `Jadi, mungkin sangat menyenangkan bagi Jessica Ketika akhirnya peran mereka dibalik. `
-`George juga menyadari hal itu, jadi kali ini, dia puas mesipun menjadi orang yang digoda. `
+`George juga menyadari hal itu, jadi kali ini, dia puas meskipun menjadi orang yang digoda. `
 `"Kalau begitu, George nii-san, selama kamu tidak keberatan, mengapa tidak berlatih sedikit dengan Shannon?`
 `Tetap hibur Shannon seharian dalam kencan ini! `
 `Bagaimana menurutmu?!" `
@@ -385,7 +385,7 @@
 `......tidak memiliki seseorang yang aku sukai, jadi, umm, `
 `... mendampingiku seperti itu-ya, itu, itu tidak perlu...!" `
 `Darah Shannon mengalir deras di kepalanya, dan sepertinya ia pun tak tahu apa yang sedang ia bicarakan. `
-`Jessica, yang mengetahui prilaku Shannon yang biasanya, sepertinya menganggap hal itu sangat lucu. `
+`Jessica, yang mengetahui perilaku Shannon yang biasanya, sepertinya menganggap hal itu sangat lucu. `
 `Ia tak dapat menyembunyikan tawanya yang terkekeh-kekeh lagi. `
 `"...A-apakah itu benar...? `
 `Aku tidak percaya gadis imut sepertimu masih lajang, Shannon‐chan..." `
@@ -405,7 +405,7 @@
 `"Ah, Ibu...!" `
 `Maaf, pembicaraan kita menjadi rumit. `
 `Aku tidak menyadarinya...!" `
-`"Oh, Eva-sama... Maafkan aku..." `
+`"Oh, Eva-sama... Maafkan saya..." `
 `"Kalian remaja yang sangat bersemangat." `
 `Kalian semua berada diumur yang seperti itu." `
 `Aku ingat sekali bagaimana rasanya- kalian pasti tidak ada habisnya membicarakan hal seperti itu." `
@@ -424,10 +424,10 @@
 `Apa itu?" `
 `"Topik yang sama dengan yang baru saja kalian bicarakan. `
 `Ingat, topik itu? `
-``"Oh,... oh, topik itu." `
+`"Oh,... oh, topik itu." `
 `Bukankah itu sesuatu yang tidak perlu dibicarakan dengan kakek, bukan...?" `
 `"Apa yang kalian bicarakan? `
-`Tunggu, George nii‐san, jangan bilang kau akan enikahi eseorang?!" `
+`Tunggu, George nii‐san, jangan bilang kau akan menikahi seseorang?!" `
 `"Se‐...selamat...!" `
 `"Tidak, tidak...! `
 `Bukankah sudah ku bilang aku tidak memiliki gadis yang spesial?" `
@@ -446,9 +446,9 @@
 `"Kita tidak bermaksud untuk memaksamu segera bertunangan—tentu saja tidak. `
 `Akan jadi masalah jika kamu tidak memperdalam pertemananmu, dan kemudiaan memindahkannya ke daftar keluarga kami saat kamu dewasa." `
 `Dari kesan kuat yang diberikan Eva, dan sikap enggan dari George, sepertinya kamu dapat mengerti bagaimana pertemuan pernikahan ini terhubung dengan segalanya. `
-`Orang lain yag dimaksud masih belum jelas, yang pasti ini merupakan seseorang yang menguntungkan bagi keluarga Eva dari segi bisnis. `
+`Orang lain yang dimaksud masih belum jelas, yang pasti ini merupakan seseorang yang menguntungkan bagi keluarga Eva dari segi bisnis. `
 `Rasanya hampir seperti sebuah strategi politik; mereka ingin menciptakan hubungan di antara kedua keluarga, jika tidak dengan mengubah catatan sipil, paling tidak dengan membuat mereka bertunangan. `
-`"Pernikahan bukanlah sesuatu yang dilakukan setelah menyukai sseorang. `
+`"Pernikahan bukanlah sesuatu yang dilakukan setelah menyukai seseorang. `
 `Ini adalah sesuatu yang akan terbiasa setelah kamu melakukannya. `
 `Jika kamu menikah hanya berdasarkan perasaan, kamu pasti akan menyesal. `
 `Tidak ada yang salah dari memilih orang yang memiliki latar belakang yang bagus sebagai pasangan hidupmu, dan kemudian membangun rasa cinta." `
@@ -509,18 +509,18 @@
 `Saat Eva terkikik dan tersenyum, dia mendekatkan mulutnya ke telinga Shannon sambal menutupinya dengan tangan, mencoba membisikan sesuatu. `
 `".........Huh?" `
 `"Aku yakin kau akan menemukan pasangan yang cocok untuk seorang pelayan rendahan sepertimu. `
-`......Apakah kamu lupa bersykur atas pendidikanmu? `
+`......Apakah kamu lupa bersyukur atas pendidikanmu? `
 `Ketahuilah posisimu." `
-`".........Bu‐...bukan itu yang aku... ...aku tidak..." `
-`"George adalah cucu tertua yang mwarisi darah ayah. `
+`".........Bu‐...bukan itu yang saya... ...saya tidak..." `
+`"George adalah cucu tertua yang mewarisi darah ayah. `
 `Dia adalah orang yang mungkin akan membawa nama keluarga Ushiromiya suatu saat di masa depan." `
 `"Untuk menjawab harapan tersebut, dia belajar tanpa lelah, masuk ke perguruan tinggi, dan mendapatkan nilai yang sempurna. `
 `Apakah kamu berpikir berada di level yang sama dengannya, dirimu yang tidak kompeten, tidak bernama, sebagai pelayan?" `
 `Kata-kata jahat itu semua mengalir ke telinga Shannon tanpa menumpahkan setetes pun... `
 `...... Bagi Shannon, itu seperti air dingin yang dituangkan ke sana. `
-`".....................A, aku... `
+`".....................Sa, saya... `
 `...tidak bermaksud..." `
-`Semua ini ku bisikan secara rahasia. `
+`Semua ini kubisikkan secara rahasia. `
 `{n}Dan dengan senyum yang sama seperti sebelumnya. `
 `...Jessica, yang hanya bisa melihat ekspresi Eva, tidak mengira hal lain selain Eva yang menceritakan kisah cinta yang memalukan kepada Shannon. `
 `Saat pembicaraan rahasia mereka berakhir, Eva menepuk Pundak Shannon, seolah-olah menggarisbawahi pesannya. `
@@ -556,7 +556,7 @@
 `Kata-kata Natsuhi yang membuatnya "terganggu" tepat sasaran. `
 `... Bahkan Shannon tidak percaya bahwa dia tidak menyadari Natsuhi sebelum dipanggil olehnya. `
 `Seharusnya ini adalah waktu di mana dia harus berkonsentrasi pada pekerjaan seperti bersih-bersih. `
-`Namun dia terus menghela nafas dan tidak menyelesaikan apa pun... `
+`Namun dia terus menghela napas dan tidak menyelesaikan apa pun... `
 `"Meskipun tidak ada tamu, kamu harus selalu waspada. `
 `Berprilaku seperti ini adalah hal yang memalukan sebagai seorang pelayan yang bekerja untuk keluarga Ushiromiya." `
 `"...Baik. `
@@ -596,7 +596,7 @@
 `...Terima kasih atas bimbingannhya." `
 `"Sama-sama." `
 `Natsuhi berjalan menyusuri koridor, membuat gerakan seolah-olah sakit kepalanya mengganggunya... `
-`Setelah Shannon tidak dapat melihatnya lagi, dia menundukkan kepalanya dan menghela nafas. `
+`Setelah Shannon tidak dapat melihatnya lagi, dia menundukkan kepalanya dan menghela napas. `
 `......Ini terjadi karena aku membiarkan pikiranku keluar. `
 `Aku mungkin buruk dalam segala hal yang kulakukan, tapi setidaknya aku harus bisa melakukan pembersihan dengan baik seperti yang dilakukan oleh orang pada umumnya, bukan? `
 `Aku bahkan tidak dapat melakukannya dengan baik-sungguh menyedihkan sampai-sampai aku ingin menangis. `
@@ -604,9 +604,9 @@
 `Bukan hanya aku yang tidak bisa melakukan pembersihan dengan baik, `
 `{n}tapi barusan, saat Natsuhi menegurku... `
 `.........aku membayangkan dia muncul dan menyelamatkanku. `
-`Jika saja George ada disini, `
+`Jika saja George ada di sini, `
 `{n}mungkin dia secara normal akan menghentikan dan menyelamatkanku. `
-`Aku yakin dia akan muncul dengan wajah santai, berperan seakan-akan ia tidak tahu apa yang sedang terjadi, dengan cepat merubah topik, dan membuatku lupa bahwa aku pernah ditegur ole Natsuhi... `
+`Aku yakin dia akan muncul dengan wajah santai, berperan seakan-akan ia tidak tahu apa yang sedang terjadi, dengan cepat mengubah topik, dan membuatku lupa bahwa aku pernah ditegur ole Natsuhi... `
 `Aku masih membayangkannya... `
 `tiba-tiba muncul di sisi pintu... `
 `atau di ujung lorong. `
@@ -616,12 +616,12 @@
 `Itu berulang tanpa henti di dalam pikiranku... `
 `".........Kamu masih kikuk seperti biasanya, Nee-san. `
 `Nyonya sedang berada di kondisi hati yang buruk sejak pagi. `
-`Kamu berbicara diluar perintah, padahal seharusnya kamu diam sambil menundukkan kepala" `
+`Kamu berbicara di luar perintah, padahal seharusnya kamu diam sambil menundukkan kepala" `
 `"......Kanon‐kun..." `
 `Kanon muncul secara tiba-tiba. `
 `{n}......Langkah kakinya lebih sunyi dari seekor kucing, dan dia tidak meninggalkan jejak kehadirannya. `
 `Dia mungkin tidak akan menyadarina tidak peduli seberapa lama dia berdiri... `
-`Ekspresi dari ajah Kanon...kebencian. `
+`Ekspresi dari wajah Kanon...kebencian. `
 `{n}Ekspresi yang dia buat, dia buat untuk Shannon, yang tidak tahu cara melakukannya sendiri... `
 `"Nyonya dan Lunon sebaiknya masuk neraka. `
 `Dia tahu di mana Nyonya akan memeriksa, dan hanya membersihkan di area tersebut. `
@@ -669,7 +669,7 @@
 `Jauh melampaui mimpi apa pun yang bisa kulihat—ketahuilah tempatmu. `
 `...Shannon, yang telah melewatkan sarapan, mulai merasa pikirannya melemah. `
 `......Namun jika dia tidak menyelesaikan pembersihan ruang penerimaan, dia tidak diizinkan oleh Natsuhi untuk makan. `
-`Natsuhi yang kejam pasti telah memberitahu dapur koki tentang itu. `
+`Natsuhi yang kejam pasti telah memberi tahu dapur koki tentang itu. `
 `...Aku harus menerima hukuman Nyonya dengan hormat. `
 `Itu benar. `
 `Posisiku di dunia ini adalah sebagai furnitur, ...dan aku telah dimabukkan oleh mimpi yang melampaui takdirku... `
@@ -685,13 +685,13 @@
 `Nama wanita berambut pirang elegan yang digambarkan sebagai subjek lukisan tersebut adalah {f:5:Beatrice}. `
 `...Dikatakan bahwa dia mungkin pernah menjadi selir kepala keluarga, Kinzo. `
 `{n}......Dan juga bahwa dia adalah penyihir besar yang telah memberikan Kinzo emas legendarisnya. `
-`Seoran penyihir, {f:5:Beatrice}, penguasa malam di Rokkenjima. `
+`Seorang penyihir, {f:5:Beatrice}, penguasa malam di Rokkenjima. `
 `{n}Dia ramah kepada mereka yang menghormatinya, tetapi dia selalu mengutuk mereka yang meremehkannya. `
 `Itu adalah sifat Shannon untuk tidak mengabaikan aturan dan keyakinan seperti itu. `
 `...Jadi dia memandang lukisan tuan lainnya sebagai orang itu sendiri, dan selalu memperlakukannya dengan hati-hati, menjaganya dengan baik. `
 `...Dan menjadi bagian dari rutinitas hariannya untuk berbicara, di dalam kepalanya sendiri, dengan penyihir yang hanya ada di dalam lukisan. `
-`......Dia adalah furniur. `
-`Furniture tidak berhak mengeluh. `
+`......Dia adalah furnitur. `
+`Furnitur tidak berhak mengeluh. `
 `Tidak bisa mengeluh. `
 `{n}Jadi, dia tidak berhak untuk mengungkapkan perasaannya tentang hari-hari sulitnya. `
 `{n}Dia tidak berhak untuk membuka mulutnya dan mengucapkan kata-kata itu. `
@@ -719,7 +719,7 @@
 `Merupakan permainan yang menghibur... `
 `*kekekeke*...! `
 `"e........................" `
-`Penyihir yang tidak pernah menjawab ataupun terawa... `
+`Penyihir yang tidak pernah menjawab ataupun tertawa... `
 `...mulai menjawab, `
 `dan tertawa. `
 `Apakah ini hanya imajinasiku? `
@@ -753,7 +753,7 @@
 `......*kuukukukuku*!" `
 `Shannon kehabisan kata-kata untuk berbicara. `
 `Awalnya dia berpikir saat pertama kali bertemu dengan tamu tak dikenal, dia harus menanyakan namanya. `
-`Namun tanpa mengatakan apapun, ...Shannon mengeahui nama orang tersebut, jadi dia enahan diri. `
+`Namun tanpa mengatakan apapun, ...Shannon mengetahui nama orang tersebut, jadi dia menahan diri. `
 `Tidak, ......tentu saja, sebagai orang yang berada di pulau ini, menanyakan nama orang tersebut merupakan tindakan yang sangat tidak sopan. `
 `Karena...dia adalah uan dari pulau ini selain Kinzo. `
 `"B‐.........{f:5:Beatrice}‐sama..............." `
@@ -773,11 +773,11 @@
 `Dosa asal yang menjadi dasar manusia dan segala sesuatu terbuat darinya." `
 `"Apa kau paham? `
 `Yang membuat Adam dan Eve mempelajarinya saat mencicip buah adalah cinta. `
-`...Karna dai itu, manusia dikeluarkan dari surga dan disebut "manusia". `
+`...Karena dari itu, manusia dikeluarkan dari surga dan disebut "manusia". `
 `Yang berarti merupakan hal yang memubat manusia mengetahui cinta, dan pendritaan." `
 `"......Gadis yang baik hati. `
 `Kau seharusnya bangga. `
-`Sekarang kau mengetahuinya, bahwa kau buan lagi furnitur. `
+`Sekarang kau mengetahuinya, bahwa kau bukan lagi furnitur. `
 `Sekarang, kau adalah "manusia". `
 `Aku mengakuimu atas namaku sendiri." `
 `".....................umm, .........u......" `
@@ -799,7 +799,7 @@
 `Dan kamu belum pernah berhenti untuk menghormatiku di masa lalu. `
 `Itu adalah sesuatu yang layak untuk dihargai." `
 `"............Ber, ............berarti maksudmu......?" `
-`Normalnya, Shannon akan terkejut oleh kedatangan tamu yang kurang nyata, dan tidak bisa bebicara. `
+`Normalnya, Shannon akan terkejut oleh kedatangan tamu yang kurang nyata, dan tidak bisa berbicara. `
 `......Bagaimanapun, dia seolah-ola masuk ke dalam jebakan sang penyihir, `
 `...Shannon merespon perkataan sang penyihir. `
 `"Dengan sihirku, sama sekali tidaklah sulit untuk mempertemukan sepasang orang yang saling mencintai." `
@@ -822,7 +822,7 @@
 `―Kamu bukan lagi furnitur. `
 `Sekarang, kamu adalah "manusia". `
 `......Semaki lama diabecermin dari kata-katanya, `
-`.......Shannon semakin merasa bhwa {f:5:Beatrice} dapat mengerti akan pendaritaannya... `
+`.......Shannon semakin merasa bahwa {f:5:Beatrice} dapat mengerti akan penderitaannya... `
 `"......Kau mengatakan sesuatu...um... `
 `...tentang hadiah... `
 `......Apa itu maksudnya?" `
@@ -835,11 +835,11 @@
 `Lihat, itu telah tiba... `
 `Sisi Shannon yang ada di dalam dirinya memberikan peringatan. `
 `{n} Ini merupakan peringatan yang sering dia rasakan dari seluruh gambar seram di buku cerita yang dia baca sejak kecil......! `
-`"Apa kau tahu tori keci dan kuil yang dibangun di atas terumbu karang laut di dekat pulau ini...?" `
+`"Apa kau tahu torii kecil dan kuil yang dibangun di atas terumbu karang laut di dekat pulau ini...?" `
 `...Shannon segera mengingatnya. `
 `{n}Saat kamu sampai di Rokkenjima menggunakan kapal, akan ada tori dan kuil di atas terumbu karang yang bahkan lebih kecil untuk dusebut pulau kecil. `
-`Dia merasa bahwa Kumasawa telah menceritakan sejarahnya, tetapi dia tidak terlal mengingatnya. `
-`...Seorng peapa atau perintis telah membuatnya, untuk berdoa, atau semacamnya. `
+`Dia merasa bahwa Kumasawa telah menceritakan sejarahnya, tetapi dia tidak terlalu mengingatnya. `
+`...Seorang pertapa atau perintis telah membuatnya, untuk berdoa, atau semacamnya. `
 `"...Ya, aku tahu itu, tapi... `
 `...apa...maksudnya.........?" `
 `"Aku tidak akan menjelaskan semuanya dari awal kepada orang yang tidak mengetaui tentang iblis. `
@@ -850,7 +850,7 @@
 `Shannon tidak tahu tentang sejarahnya, tetapi apapun yang ada di dalam kuil pasti memiliki sesuatu yang sakral. `
 `......Dan dia ingin aku menghancurkannya? `
 `{n}Mengapa seseorang yang sangat kuat seperti penyihir tidak bisa melakukannya sendiri, dan meminta bantuan kepada manusia...? `
-`Shannon tidak perlu mengataka isi pikirannya. `
+`Shannon tidak perlu mengatakan isi pikirannya. `
 `{n}{f:5:Beatrice} mulai menjawab pertanyaan sebelum Shannon menanyakannya. `
 `"Sihir yang ada di cermin tersebut menentangku. `
 `......Aku tidak bisa menjelasaknnya dengan bahasa manusia. `
@@ -867,7 +867,7 @@
 `Jika kau berusaha untuk menghancurkan cermin yang menyebalkan itu untukku, `
 `sebagai imbalan, aku akan mengabulkan permintaanmu." `
 `"......Hari ini perasaanku sedang baik. `
-`Jika kau ingin, kau mungkin merubah permintaanmu, dan aku akan memberikanmu seluruh emas yang seharsnya ku berikan kepada Kinzo... `
+`Jika kau ingin, kau mungkin mengubah permintaanmu, dan aku akan memberikanmu seluruh emas yang seharusnya ku berikan kepada Kinzo... `
 `*kukukukuku*!" `
 `"Aku, ...............aku harus menolak........." `
 `"......Apa  katamu?" `
@@ -881,7 +881,7 @@
 `Aku paham, aku paham, itu cukup masuk akal. `
 `Seperti yang kau katakan. `
 `Jika kamu tidak menghancurkannya, hari yang sama yang telah terlewati sampai saat ini akan berlanjut hingga besok, dan seterusnya. `
-`Kenapa aku idak memberikan awaban ang pasti?" `
+`Kenapa aku tidak memberikan jawaban yang pasti?" `
 `"Atas nama {f:5:Beatrice}, aku mengatakan bahwa; `
 `{i:hari yang sama yang telah terlewati sampai saat ini akan berlanjut hingga besok, dan lusa.} `
 `Dan selamanya, dalam keabadian." `
@@ -923,8 +923,8 @@
 `Itu akan ditentukan oleh rasa cintamu kepadanya. `
 `.........Apa kau mengerti maksudku?" `
 `"......Aku, aku tidak tahu." `
-`"Batas waktunya adalah saat orang yang kamu cintai memilih orang yang akan dia janjikan cintanya.. `
-`......aku seorang penyihir, tetapi aku bukanlah iblis. `
+`"Batas waktunya adalah saat orang yang kau cintai memilih orang yang akan ia ikat janjinya. `
+`......Aku seorang penyihir, tetapi aku bukanlah iblis. `
 `Aku tidak memiliki mantra yang dapat memisahkan dua orang yang saling mencintai, tahu...? `
 `*kukukukuku*!!" `
 `"Aku dengar suatu saat orang yang kamu cintai akan segera menghadiri pertemuan pernikahan...? `
@@ -941,11 +941,11 @@
 `"Apa kau sudah lupa bersyukur atas pendidikanmu? `
 `Ketahuilah posisimu!!" `
 `"George adalah anak tertua yang mewarisi darah. `
-`Dia adalah oang yang akan memegang beban dari keluarga Ushiromiya suatu hari nanti di masa depan." `
+`Dia adalah orang yang akan memegang beban dari keluarga Ushiromiya suatu hari nanti di masa depan." `
 `"Untuk mendapatkan ekspektasi tersebut, dia belajar tak kenal lelah, masuk kuliah, dan mendapatkan nilai yang bagus. `
 `Apa kau piker kau seorang yang pantas?, dirimu yang tidak kompeten, tidakterpilih, dan tidak bewiawasebagai pelayan?" `
 `"*Kukukukuku*, *cackle*cackle*cackle*ahaha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}hahaha!!!" `
-`"He‐............hentikan itu, jangan hina Sannon!! `
+`"He‐............hentikan itu, jangan hina Shannon!! `
 `Siapa kau?!!" `
 `A Pada saat itu, Ketika Shannon menahan kepalanya, mencoba elindungin hatinya yang dicabik-cabik oleh perkataan {f:5:Beatrice}, Kanon berlari di depannya. `
 `Kanon tidak peduli siapa Wanita tersebut. `
@@ -954,7 +954,7 @@
 `Mundur...! `
 `Orang ini......!" `
 `"................................." `
-`Sepertinya Kanon baru menyadari bahwa makhluk yang berdiri di depannya merupakan eorang penyihir yang ada di dalam lukisan. `
+`Sepertinya Kanon baru menyadari bahwa makhluk yang berdiri di depannya merupakan seorang penyihir yang ada di dalam lukisan. `
 `...Dan juga dia merupakan makhluk yang menyeramkan. `
 `"......Aku hanya ingin membuat Shannon mendapatkan keinginannya, tapi sepertinya aku terlalu banyak bicara, dan malah menyiksanya. `
 `Aku minta maaf." `
@@ -972,8 +972,8 @@
 `...Aku ramah kepada orang yang menghormatiku, tetapi kasar kepada mereka yang tidak..." `
 `Saat dia masih tersenyum, ekspresi sang penyihir mulai berubah... `
 `Dan perasaan menindas yang tidak bisa didesripsikan oleh panca indra mulai menyelimuti ruangan... `
-`Meskipun mereka tidak bisa memahami apa yang seang terjadi, mereka langsung sadar akan sesuatu yang mengerikan... `
-`Jika kau berenang di lautan, lalu sesuatu yang sangat besar berada di bawahmu, kau pasti ingin sgea kabur dari sana meskipun kamu belum mengetahui apa itu sebenanya. `
+`Meskipun mereka tidak bisa memahami apa yang sedang terjadi, mereka langsung sadar akan sesuatu yang mengerikan... `
+`Jika kau berenang di lautan, lalu sesuatu yang sangat besar berada di bawahmu, kau pasti ingin sgea kabur dari sana meskipun kamu belum mengetahui apa itu sebenarnya. `
 `...Situasi ini sama seperti itu! `
 `"To‐......tolong hentikan, {f:5:Beatrice}‐sama!! `
 `Kanon‐kun masih anak-anak. `
@@ -997,7 +997,7 @@
 `Kalau begitu, kita akhiri pertemuan malam ini." `
 `"............Sebagai perpisahan, aku akan memberikanmu sebuah kenang-kenangan. `
 `Kepalkan tangan kiri kalian berdua." `
-`{f:5:Beatrice} tersenyu lebar, lalu mengibaskan jarinya, `
+`{f:5:Beatrice} tersenyum lebar, lalu mengibaskan jarinya, `
 `Kemudian tangan kiri mereka terulur ke depan, dan telapak tangan mereka terbuka, tanpa kehendak mereka sendiri. `
 `Itu merupakan sensasi yang aneh, rasanya seperti hanya tangan kiri mereka yang menjadi milik seseorang. `
 `Rasanya seolah-olah tangan kiri mereka baru saja menjadi boneka, `
@@ -1026,7 +1026,7 @@
 `Tidak ada maksud lain. `
 `...Itu tidak lebih dari sebuah memar, lama-kelamaan akan sembuh kembali. `
 `Tidak perlu di apa-apakan. `
-`Tanda ini bertujuan agar besok, kau tidak melupakan keberadaanku disini, dan bukti bahwa aku membuat janji denganmu." `
+`Tanda ini bertujuan agar besok, kau tidak melupakan keberadaanku di sini, dan bukti bahwa aku membuat janji denganmu." `
 `"............Dampak dari pertemuan denganku sangatlah kuat.. `
 `...Terkadang, di pagi hari selanjutnya, orang-orang berpikir bahwa bertemu denganku hanyalah sebuah mimpi atau ilusi. `
 `............Kau harus berpikir dengan seksama, Shannon. `

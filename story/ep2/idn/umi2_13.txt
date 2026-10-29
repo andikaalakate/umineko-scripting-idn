@@ -101,7 +101,7 @@
 `"Kalian pelayan-pelayan, `
 `Gohda-san sedang ke dapur untuk mencuci piring. `
 `Untuk jaga-jaga, bisakah kalian semua pergi dengannya?" `
-`"Maafkan aku, semuanya. `
+`"Maafkan saya, semuanya. `
 `Ayo kita pergi bersama-sama." `
 `"...Shannon, Kumasawa, `
 `kami ikut." `
@@ -111,7 +111,7 @@
 `"Ya. `
 `......Hati-hati. `
 `Ah, Bibi Rosa, bisakah aku ikut juga?" `
-`"Maafkan aku, tapi bisakah kamu tetap disini, George-kun? `
+`"Maafkan aku, tapi bisakah kamu tetap di sini, George-kun? `
 `Ada hal yang ingin aku bicarakan kepada kalian." `
 `"...Begitu ya? `
 `Maaf, Shannon. `
@@ -123,14 +123,14 @@
 `"Ya, ...mau nanya apa? `
 `........." `
 `Pelayan meletakan piring-piring dan kaleng di troli lalu keluar ke koridor. `
-`Dibelakang mereka, Bibi Rosa berbicara dengan Dokter Nanjo dengan suara pelan. `
+`Di belakang mereka, Bibi Rosa berbicara dengan Dokter Nanjo dengan suara pelan. `
 `"...Mengerti. `
 `Aku akan pergi." `
 `"Ya, Aku mengandalkanmu." `
 `Dokter Nanjo menutup buku yang telah dibaca, bangkit dari sofa, dan mengikuti pelayan-pelayan... `
 `Bibi Rosa mengintip ke koridor, dan setelah mereka pergi, dia menutup pintu dan berkata. `
 `"Dengarkan, semuanya. `
-`Dengan begini, semua yang ada disini adalah Ushiromiya." `
+`Dengan begini, semua yang ada di sini adalah Ushiromiya." `
 `"...Hmm? `
 `Ya, benar..." `
 `"Jadi kamu mengusir semua "serigala", `
@@ -158,17 +158,17 @@
 `mereka dibunuh sangat brutal, bukan? `
 `Apakah hal seperti itu bisa dilakukan sendiri?" `
 `"......Mungkin tamu misterius, {f:5:Beatrice}-sama, melakukannya semalaman seorang diri." `
-`"Dan bagaimana dengan kunci utama dan pintu ke ruangan Jessica? `
+`"Dan bagaimana dengan Master Key dan pintu ke ruangan Jessica? `
 `Bukankah itu bukti salah satu dari pelayan terlibat?" `
 `"...Nn........." `
-`Hanya kunci utama yang bisa mengunci ruangan Jessica. `
+`Hanya Master Key yang bisa mengunci ruangan Jessica. `
 `...Jadi kita bisa menduga salah satu pelayan terlibat... `
 `......da, `
 `...tunggu. `
 `"Balikkan papan caturnya. `
 `...Itu aneh, Bibi Rosa." `
 `"Setelah membunuh Jessica, kenapa pelakunya harus repot-repot mengunci pintu? `
-`Fakta kalau pintunya terkunci justru membuat pemilik kunci utama akan dicurigai. `
+`Fakta kalau pintunya terkunci justru membuat pemilik Master Key akan dicurigai. `
 `...Tidak ada alasan mengapa mereka harus repot-repot menggunci pintunya." `
 `"...It-Itu benar. `
 `Seperti yang Battler-kun katakan! `
@@ -176,25 +176,25 @@
 `"Ya. `
 `Itu pemikiran yang menarik. `
 `Tentu saja, Aku juga berpikir begitu. `
-`...Kalau begitu, orang yang mengunci pintu itu ingin membuat pelayan dicurigai...dan mengunci tanpa kunci utama. `
+`...Kalau begitu, orang yang mengunci pintu itu ingin membuat pelayan dicurigai...dan mengunci tanpa Master Key. `
 `Tapi itu mustahil. `
 `kan?" `
 `...Benar. `
-`Kalau ada cara mengunci pintu itu tanpa kunci utama, itu bakal jadi cara ampuh untuk mengarahkan kecurigaan pada pelayan. `
+`Kalau ada cara mengunci pintu itu tanpa Master Key, itu bakal jadi cara ampuh untuk mengarahkan kecurigaan pada pelayan. `
 `...Kalau tujuan si pelaku adalah membuat kita memisahkan diri dari berkelompok supaya mereka bisa menyerang kita satu per satu, cara ini juga bakal efektif untuk membuat kita semua jadi paranoid. `
-`Tapi tidak ada cara lain menggunci pintu itu tanpa kunci utama... `
-`"Bagaimana kamu yakin tidak ada cara lain menggunci pintu tanpa kunci utama? `
+`Tapi tidak ada cara lain menggunci pintu itu tanpa Master Key... `
+`"Bagaimana kamu yakin tidak ada cara lain menggunci pintu tanpa Master Key? `
 `Bukankah itu Devil's Proof, seperti Rudolf nii-san bilang? `
 `Mungkin itu {i:terkunci dengan cara yang tidak bisa kita pikirkan}." `
 `"Walaupun kita tidak bisa memikirkannya, kita tidak bisa menolak kemungkinan cara yang bisa digunakan." `
 `"......Aku kira, itu benar. `
 `Jadi begitu? `
 `Tidak ada asap kalau tidak ada api...?" `
-`"Aku tidak tau secara detail praktiknya, tapi aku tau garis besarnya. `
+`"Aku tidak tahu secara detail praktiknya, tapi aku tahu garis besarnya. `
 `Maafkan aku, tapi kalau kita berasumsi Kanon-kun adalah pelakunya, ini bisa dijelaskan sangat mudah. `
 `Bahkan alasan kenapa tidak ada mayatnya." `
 `"Huh...? `
-`Tapi Kanon-kun tidak punya kunci utama, kan?! `
+`Tapi Kanon-kun tidak punya Master Key, kan?! `
 `Kesampingkan pelayan lainnya, setidaknya Kanon-kun seharusnya tidak bisa menggunci pintunya!" `
 `"...Begitu. `
 `...Jadi itu kenapa kamu mengatakan untuk mencari di lemari dan di mana-mana saat masuk ke kamar Jessica. `
@@ -202,14 +202,14 @@
 `"Kecepatan otak adik perempuan selalu satu tingkat di bawah kakaknya. `
 `...Sekarang, aku tidak perlu khawatir ada yang tersinggung, tentu saja itu membuatku legah." `
 `George-aniki sadar yang dimaksud adalah Bibi Eva...... `
-`dan kelihatannya tidak tau bagaimana merespon sarkasnya... `
+`dan kelihatannya tidak tahu bagaimana merespons sarkasmenya... `
 `"...M-maaf. `
 `Bisakah kamu menjelaskannya supaya aku bisa mengerti? `
-`Kunci utama Kanon-kun ada di kantong Jessica-chan, terkunci di dalam ruangan tertutup. `
+`Master Key Kanon-kun ada di kantong Jessica-chan, terkunci di dalam Locked Room. `
 `Setelah pintunya dikunci, mustahil untuk menaruh kuncinya kembali ke kantong dari luar kamar...!" `
 `"Bukan begitu, Aniki. `
 `...Kalau ini terjadi seperti yang Bibi Rosa pikirkan, ...cara ini hanya bisa digunakan oleh Kanon-kun. `
-`...Ditambah lagi, pintunya bisa di tutup tanpa menggunakan kunci, sedangkan kunci utamanya di kantong Jessica. `
+`...Ditambah lagi, pintunya bisa di tutup tanpa menggunakan kunci, sedangkan Master Key-nya di kantong Jessica. `
 `...Dan, itu membuat mayatnya menghilang." `
 `"...B-Bagaimana?! `
 `Bagaimana dia bisa mengunci pintunya tanpa kunci?!" `
@@ -225,9 +225,9 @@
 `......Itulah yang dicari Bibi Rosa di kamar. `
 `...Dia mencari Kanon-kun, yang mengunci pintu dari dalam dan menaruh kuncinya di kantong Jessica... `
 `saat bersembunyi entah di mana, dia menunggu kita lewat." `
-`Itu trik paling gampang dalam kasus ruang tertutup. `
-`...Artinya dia bersembunyi di ruang tertutup ketika pembunuhan telah dilakukan. `
-`...Lalu, hal yang dia lakukan adalah keluar setelah mereka yang menemukan mayat itu masuk, dan pembunuhan ruang tertutup itu jadi sempurna... `
+`Itu trik paling gampang dalam kasus Locked Room. `
+`...Artinya dia bersembunyi di Locked Room ketika pembunuhan telah dilakukan. `
+`...Lalu, hal yang dia lakukan adalah keluar setelah mereka yang menemukan mayat itu masuk, dan pembunuhan Locked Room itu jadi sempurna... `
 `"Ketika kita mencari di kamar, kita tidak menemukan apa pun. `
 `...Tapi yang kita semua tahu, kamar itu mungkin punya jalan rahasia yang hanya pelayan yang tahu." `
 `"Kita kan tidak tahu di mana jalan itu disembunyikan, `
@@ -250,7 +250,7 @@
 `"...Aku menebak kamu membunuh mereka berdua, lalu mengunci pintu dari dalam. `
 `Dan kamu membawa pergi mayat Kanon-kun pakai cara rahasia yang tidak akan disadari. `
 `...Dengan kata lain, kamu kabur lewat pintu rahasia." `
-`"Tapi kamu sudah mengatakannya dalam red truth. `
+`"Tapi kamu sudah mengatakannya dalam Red Truth. `
 `...Kamu bilang tidak ada pintu tersembunyi apa pun di kamar itu." `
 `"Memang. `
 `Tidak boleh ada jalan rahasia yang tidak di ketahui. `
@@ -316,7 +316,7 @@
 `Aku ingin kamu menarik ucapanmu...!" `
 `"...Aku tidak suka mengatakan ini di depan Aniki, tapi caramu berargumen... `
 `rasanya sama seperti yang Bibi Eva akan katakan. `
-`Nampaknya kamu langsung berasumsi kalau kamu benar, sampai kami bisa membantah argumenmu. `
+`Tampaknya kamu langsung berasumsi kalau kamu benar, sampai kami bisa membantah argumenmu. `
 `...Ternyata kamu tidak bisa melawan keluargamu sendiri, Bibi Rosa." `
 `"......Aku bahkan menganggap diriku tidak layak dipuji. `
 `Tapi kamu tahu? Aku seorang ibu! `
@@ -400,17 +400,17 @@
 `Genji dan Nanjo sedang menatap satu sama lain di depan papan catur usang yang sepertinya sudah sering dipakai. `
 `...Permainan ini baru saja dimulai. `
 `Dan, karena langkah awal dari para pemain berpengalaman ini sudah sangat terasah, `
-`kelihatannya sudah seperti ritual, mereka tinggal memindahkan bidak-bidak tertentu sesuai urutan. `
+`kelihatannya sudah seperti ritual, mereka tinggal memindahkan Pieces tertentu sesuai urutan. `
 `"Aromanya harum sekali... `
 `Kamu tidak akan dapat aroma seperti ini dari makanan kaleng." `
 `"Ini cuma dibuat dari bahan-bahan yang masih tersegel, jadi tidak mungkin ada racun yang tercampur. `
-`Aku membuat agar cukup untuk semua, jadi silakan dimakan. `
-`Tentu saja, aku juga akan mencicipinya dulu untuk memastikan tidak ada racun. `
+`Saya membuat agar cukup untuk semua, jadi silakan dimakan. `
+`Tentu saja, saya juga akan mencicipinya dulu untuk memastikan tidak ada racun. `
 `Tenang saja dan silakan makan." `
 `"Aromanya benar-benar harum. `
 `Gohda-san, masakanmu memang enak sekali." `
 `"Bisa membuat makanan enak dari bahan yang enak itu hal biasa. `
-`...Guru aku mengajarkan, koki sejati itu harus bisa membuat makanan lezat dari bahan apa pun yang ada." `
+`...Guru saya mengajarkan, koki sejati itu harus bisa membuat makanan lezat dari bahan apa pun yang ada." `
 `"Guru yang hebat. `
 `Berkat dia, sepertinya kita bisa menikmati sup yang benar-benar lezat." `
 `"...Walaupun sayang sekali ini dibuat dari bahan yang seharusnya dimakan semua anggota keluarga." `
@@ -421,7 +421,7 @@
 `Suasana waktu itu memang membuat mereka setuju, `
 `tapi rasa lapar tidak bisa ditahan hanya karena emosi sesaat. `
 `"Ironisnya, kita malah bisa menikmati sup yang biasanya tidak bisa kita cicipi. `
-`Kalau bisa, aku ingin menyajikannya untuk semua orang di ruang tamu, tapi..." `
+`Kalau bisa, saya ingin menyajikannya untuk semua orang di ruang tamu, tapi..." `
 `"...Mengingat itu akan melanggar perintah Nyonya Rosa, sebaiknya lupakan saja ide itu. `
 `...Cukup mereka yang mau saja yang makan." `
 `"Hohohohoh. `
@@ -497,11 +497,11 @@
 `Kau akan baik-baik saja!! `
 `Jadi jangan lepaskan tanganmu dari lukanya...!!" `
 `"Pokoknya, kita bawa dia ke kamar pelayan. `
-`...Kumasawa, beritahu Nyonya Rosa kita sudah menemukan Kanon." `
+`...Kumasawa, beri tahu Nyonya Rosa kita sudah menemukan Kanon." `
 `"......T-Tunggu...... `
 `...Tidak... `
 `...Rosa-sama......" `
-`"...Kumohon tunggu! `
+`"...Saya mohon tunggu! `
 `Kanon-san bilang...tidak Rosa-sama..." `
 `"...A-Apa maksudmu, Kanon-kun...?!"`
 `"......Bukan waktunya untuk itu. `
@@ -547,17 +547,17 @@
 `...k... `
 `...ke Nona... `
 `dan aku...dan..." `
-`"...Ap-Apa yang kamu katakan...?" `
+`"...Ap-Apa yang Anda katakan...?" `
 `"Rosa-sama...melakukan...? `
 `Ooooooh, ...mungkinkah maksudnya, mungkinkah maksudnya..." `
 `"...Apa kau yakin?" `
 `"Ya...... `
 `...Aku yakin...itu Rosa-sama......" `
 `"Ayo, jangan bicara lagi...! `
-`Kumasawa-san, ambilkan kotak P3K lagi !" `
+`Kumasawa-san, ambilkan kotak P3K lagi!" `
 `"......Genji-san, `
 `...apakah mungkin Rosa-sama...hal semacam itu?" `
-`"......Aku tidak tahu." `
+`"......Saya tidak tahu." `
 `Mengabaikan Nanjo and Kumasawa, yang bekerja keras dan terkena darah saat mereka berusaha menghentikan pendarahannya, Genji dan Gohda melihat satu sama lain... `
 `...Karena kalau yang dikatakan oleh Kanon adalah kebenarannya, `
 `...Rosa adalah pelaku yang membunuh Jessica. `
@@ -576,7 +576,7 @@
 `Shannon tiba-tiba lari ke lorong. `
 `...Raut wajahnya tampak rumit dan tragis, seolah-olah dia tidak tahu mana yang harus dipercaya... `
 `Shannon lari. `
-`Kemana? `
+`Ke mana? `
 `...Bagian dalam mansion telah dibersihkan seluruhnya, jadi mungkin tidak akan mudah untuk menemukannya. `
 `Dia mungkin bisa menemukan itu jika mencari di taman mawar, tapi kemungkinan mereka telah hilang dalam angin dan hujan ini... `
 `Benar, ...ruang ketel tidak sering dibersihkan. `
@@ -594,9 +594,9 @@
 `Dia mungkin bisa menembakkan satu peluru, tapi jika semua orang menyerang bersamaan, kami seharusnya bisa mengambil senjata itu darinya sebelum dia menembak lagi..." `
 `"......Kami mungkin punya dokter di pulau inii, tapi kami tidak memiliki akses ke obat-obatan dan rumah sakit . `
 `...Jika lokasi tembakannya parah, orang itu akan mati." `
-`"Aku paham itu, `
+`"Saya paham itu, `
 `...tapi lebih penting lagi, kalau kita tidak bergerak cepat, ada kemungkinan tindakan kejahatan akan terjadi...! `
-`Bagiku Rosa-sama berhasil mengusir kami keluar. `
+`Bagi saya Rosa-sama berhasil mengusir kami keluar. `
 `Mungkin George-sama dan Battler-sama telah dibunuh sekarang...!" `
 `"............" `
 `"...Hoh, ...hohohohoho. `
@@ -632,7 +632,7 @@
 `Orang yang kejam... `
 `Genji-san, apa yang harus kita lakukan?! `
 `Apakah ada senjata yang bisa kita gunakan..." `
-`"...Aku susah memercayai itu. `
+`"...Saya susah memercayai itu. `
 `...Berpikir kalau Rosa-sama akan mengatakan hal seperti itu..." `
 `"Genji-sama, ini bukan pertanyaan apakah kamu percaya atau tidak. `
 `Dia bilang kepadaku. `
@@ -679,7 +679,7 @@
 `K-K-K-Kanon-san, hentikan itu, hentikan...!!" `
 `Jari-jari itu menusuk ke dadanya, ...sampai ke dasar luka, `
 `...dan perlahan dia mengeluarkannya dengan cara yang sama... `
-`Jari-jari yang dia keluarkan...bernoda lengket, kental, warna merah pekat , dan bahkan ada benang yang menggantung... `
+`Jari-jari yang dia keluarkan...bernoda lengket, kental, warna merah pekat, dan bahkan ada benang yang menggantung... `
 `...Jari-jarinya...dilumuri...seluruhnya...dengan warna merah pekat... `
 `"......K‐ `
 `Kamu... `
@@ -690,8 +690,8 @@
 `Saat itu, pintu dibuka, dan Shannon muncul. `
 `...Bahkan setelah dia melihat Kanon, dilumuri dengan darah, ekspresinya tidak berubah. `
 `"...Hei, Nee-san. `
-`Kemana kamu pergi? `
-`Aku berada di ambang kematian, jadi kemana kamu pergi?" `
+`Ke mana kamu pergi? `
+`Aku berada di ambang kematian, jadi ke mana kamu pergi?" `
 `"Itu benar. `
 `Aku pergi ke ruang ketel. `
 `Ada hal yang harus kulakukan. `
@@ -760,24 +760,24 @@
 `Tentu saja, aromanya juga sama. `
 `Dia terbakar, tubuhnya membusuk berawarna merah dan hitam dan menangis kesakitan di ujung hidupnya, tubuh Kanon meledak dan berhamburan. `
 `Seperti balon meledak yang diisi dengan daun emas. `
-`Seluruh isi ruangan pelayan terkubur dibawah badai daun emas...bukan, sekumpulan kupu-kupu emas... `
+`Seluruh isi ruangan pelayan terkubur di bawah badai daun emas...bukan, sekumpulan kupu-kupu emas... `
 `Kupu-kupu itu perlahan menghilang, seolah larut dengan air...atau lebih tepatnya, ke dalam udara yang kosong, `
 `...dan setelah itu, yang tersisa hanyalah tiga orang yang selamat, berlumuran darah. `
 `Namun, tidak semuanya berlumuran darah. `
 `Beberapa dari mereka, muntah darah. `
 `"...Kumasawa...! `
-`...Doctor Nanjo...! `
+` ......Dokter Nanjo...!`
 `........." `
 `Potongan yang begitu tajam seakan akan terbuka lebar jika menyentuh dengan jari...dan darah bercucuran sangat banyak... `
 `"Apa {i:yang} telah, ......t-terjadi......" `
 `"............" `
 `"......Gohda, `
-`apakah kamu terluka?" `
-`"A-Aku baik-baik saja... `
+`apakah Anda terluka?" `
+`"Sa-Saya baik-baik saja... `
 `Tapi, ......apa yang telah kita lihat?! `
 `Apa yang terjadi?! `
-`...A-A-A-A tahu Aku mondorong benda itu ke dinding, tapi... `
-`bahkan Aku {i:tidak bisa mengerti apa yang terjadi}...!!" `
+`...P-p-p-padahal saya jelas mendorong benda itu ke dinding dengan tangan ini, tapi... `
+`bahkan Saya {i:tidak bisa mengerti apa yang terjadi}...!!" `
 `Gohda melihat tangannya sendiri. `
 `Darah dari pertarungannya dengan Kanon...masih ada. `
 `...Tapi, Kanon sudah tidak ada di mana-mana. `

@@ -5,7 +5,7 @@
 `".........Nnn... `
 `...Ini sudah...pagi...?" `
 `Cahaya yang masuk melalui celah di tirai sedikit redup, tetapi setidaknya memberitahukan bahwa fajar telah tiba. `
-`Kinzo, masih berada di posisi saat dia bangun, ...masih duduk di kursi sambil melihat langit-langit, ...Merasakn darah yang perlahan mengalir ke seluruh tubuhnya.... `
+`Kinzo, masih berada di posisi saat dia bangun, ...masih duduk di kursi sambil melihat langit-langit, ...Merasakan darah yang perlahan mengalir ke seluruh tubuhnya.... `
 `...Melihat dari jam, itu masih sangat pagi, jam 6:00 pas. `
 `...Tidak peduli betapa lelahnya, betapa mengantuknya, dia selalu bangun di waktu ini, seolah-olah dia telah mengukurnya dengan jam pasir. `
 `Dia tidak membanggakan hal seperti ini, tapi dia mengatakan pada dirinya sendiri, selama dia masih bisa menahannya, kesehatannya tidak akan menjadi buruk. `
@@ -30,8 +30,8 @@
 `...Kecenderungan eksentrik dan pemberontak yang pasti memberinya Langkah yang jenius, `
 `membuatnya sukses dalam usaha menghidupkan kembali keluarga Ushiromiya dalam satu generasi... `
 `"Baiklah, kalua begitu, {f:5:Beatrice}. `
-`Apa saja enam pion yang kamu ambil? `
-``...Lalu, apa rencanamu selanjutnya? `
+`Apa saja enam Piece yang kamu ambil? `
+`...Lalu, apa rencanamu selanjutnya? `
 `...Hiburlah aku. `
 `......Pertahananku sangat sempurna. `
 `Aku tidak akan empermalukan diriku seperti sebelumnya. `
@@ -59,7 +59,7 @@
 `Saat dia mendekati meja untuk membersihkannya, dia menyadari sesuatu semacam memo yang ditinggalkan dekat peralatan apur an cangkir. `
 `Karena letaknya tepat di samping seperangkat teh, Shannon mengambilnya, umumnya dia mengira itu adalah catatan untuk pelayan yang sedang membersihkan. `
 `Di sana tidak tertulis perintah, maupun ucapan terima kasih atas persiapan teh. Hanya ada satu kata. `
-`Shannon melhatnya dengan bingung lalu membacanya dengan lantang... `
+`Shannon melihatnya dengan bingung lalu membacanya dengan lantang... `
 `"......Kapel. `
 `......?" `
 `Suara kecil itu terus berulang-ulang. `
@@ -82,16 +82,16 @@
 `...Masih terlalu pagi untuk membangunkan tamu. `
 `...Apakah sesuatu yang buruk sedang terjadi? `
 `Dia merasa bahwa rasa kantuknya perlahan memudar berkat prasangka buruknya. `
-`Meskipun Genji hanyalah seorang pelayan, Rosa telah mengenalnya sejak kecil, jadi meskipun dia dalam kedaan berantakan dengan piyamanya, dia sdikit membuka pintu dan menjawab. `
+`Meskipun Genji hanyalah seorang pelayan, Rosa telah mengenalnya sejak kecil, jadi meskipun dia dalam kedaan berantakan dengan piyamanya, dia sedikit membuka pintu dan menjawab. `
 `"Selamat pagi. `
-`Maafkan saya karena telah membangunkan anda lebih awal." `
+`Maafkan saya karena telah membangunkan Anda lebih awal." `
 `"...Apakah sesuatu sedang terjadi?" `
 `"Ya... `
 `......Sebenarnya, di kapel...... `
 `Genji...membisikkan sesuatu di dekat telinga Rosa. `
 `Dalam sekejap, kelihatannya Rosa tidak mengerti dengan apa yang telah diberitahukan. `
-`Setelah diulang beberapa kali, she realized that apparently, something strange had happened. `
-`Rosa menutup pintunya sebentar, segera mengganti pakaiannya, dan.mengikuti Genji menuju mansion... `
+` dan setelah mengulang kata-kata itu beberapa kali kepadanya, barulah ia menyadari bahwa rupanya telah terjadi sesuatu yang ganjil. `
+`Rosa menutup pintunya sebentar, segera berganti pakaian, dan mengikuti Genji menuju mansion... `
 `Kapel tersebut memerlukan penjelasan. `
 `Bukan di dalam mansion, melainkan di sebuah hutan kecil di belakangnya, berjarak beberapa langkah. `
 `Kapel itu dibangun pada waktu yang sama dengan mansion, `
@@ -107,12 +107,12 @@
 `Siluet pelayan dapat terlihat di pintu masuk kapel. `
 `Gohda, Shannon dan Kanon. `
 `...Yang berarti seluruh pelayan yang memiliki sift pagi telah berkumpul. `
-`Beberapa saat yang lalu, Genji telah berbicara kepada Rosa, menjelaskan situasi apa yang sedang trjadi. `
+`Beberapa saat yang lalu, Genji telah berbicara kepada Rosa, menjelaskan situasi apa yang sedang terjadi. `
 `Namun, ...tanpa melihatnya dengan langsung, dia tidak akan bisa mengerti... `
 `Itu juga mungkin berlaku kepada seluruh pelayan yang sudah berkumpul. `
 `...{i:Tanpa melihat dengan mata mereka sendiri}, mereka tidak akan mengerti dengan apa yang sedang terjadi. `
 `Di depan pintu masuk kapel... `
-`sesuatu yang sangat besar, ...Digambar dengan seram, Cat yang berwarna merah membuat orang teringat pada darah... ...Sesuatu seperti lingkaran sihir yang menyeramkan. `
+`sesuatu yang sangat besar, ...Digambar dengan seram, Cat yang berwarna merah membuat orang teringat pada darah... ...Sesuatu seperti Magic Circle yang menyeramkan. `
 `"Ap‐ `
 `Apa ini... `
 `...sebenarnya...? `
@@ -123,7 +123,7 @@
 `Kami biasanya tidak memasuki gedung ini, jadi kita tidak tahu kapan itu digambar." `
 `"Lalu siapa yang pertama kali menemukannya?!" `
 `"I-Itu saya. `
-`...Saat saya pergi ke ruang makan untuk membereskan seperangkat teh , ...asaya menemukan memo yang bertuliskan "kapel"..." `
+`...Saat saya pergi ke ruang makan untuk membereskan seperangkat teh, ...asaya menemukan memo yang bertuliskan "kapel"..." `
 `Shannon menyerahkan memo dengan tangan yang bergetar. `
 `"...Tulisan siapa ini? `
 `Ini tidak seperti milik Nii-san atau Nee-san. `
@@ -133,13 +133,13 @@
 `"Apa? `
 `<......Selamat Halloween...untuk...> `
 `...Apa?!" `
-`Kanon menunjuk pada sebuah kalimat bahasa Inggris yang tetrulis di Bawah gambar lingkaran sihir. `
-`Sebelum ditunjuk olehnya, dia mengira ahwa itu hanyalah gambar lingkaran sihir yang lain. `
-`Disana, terdapat kalimat ahasa Inggris ang bertuliskan : `
+`Kanon menunjuk pada sebuah kalimat bahasa Inggris yang tetrulis di Bawah gambar Magic Circle. `
+`Sebelum ditunjuk olehnya, dia mengira ahwa itu hanyalah gambar Magic Circle yang lain. `
+`Di sana, tertulis dalam bahasa Inggris kata-kata "Happy HALLOWEEN for MARIA.".`
 `<Happy HALLOWEEN for MARIA.> `
-`Happy Halloween... `
+`{n}Harapan untuk Halloween yang menyenangkan.`
 `untuk Maria... `
-`Lingkaran sihir yang menyeramkan ini... `
+`Magic Circle yang menyeramkan ini... `
 `untuk Maria. `
 `<Happy Halloween.> `
 `Kemarin, hanya ada satu orang yang mengucapkan <Happy Halloween> kepada Maria... `
@@ -154,26 +154,26 @@
 `Segera-" `
 `"Apa yang kalian lakukan?!! `
 `Aku akan memeriksanya dan Kembali ke sini! `
-`Beritahu Krauss nii-san dan yang lainnya. `
+`Beri tahu Krauss nii-san dan yang lainnya. `
 `Setelah itu, tetap ikuti instruksi!" `
 `...Setelah mengatakan banyak hal, Rosa akhirnya menyadari sesuatu yang janggal. `
 `Kedudukannya di keluarga merupakan yang terendah dari keempat lainnya. `
-`...Mengapa hanya dia yang dipanggil dalam situasi abnrmal sperti ini, seanhgkan yang lainnya tidak? `
+`...Mengapa hanya dia yang dipanggil dalam situasi abnrmal seperti ini, seanhgkan yang lainnya tidak? `
 `...Bahkan jika nama Maria yang muncul. `
 `"Jangan bikang...hah? `
 `...Apa?!" `
 `"...I-Iya. `
-`kami mencoba untuk memberitahu Krauss-sama, `
+`kami mencoba untuk memberi tahu Krauss-sama, `
 `...tetapi kami tidak dapat menemukannya..." `
-`"Dan nyonya pun idak ada di ruangannya. `
+`"Dan nyonya pun tidak ada di ruangannya. `
 `...Menilai dari kondisi yang ada, dia mungkin belum Kembali dari kasurnya tadi malam." `
 `Rosa merasakan sesuatu yang mengerikan merangkak di punggunggnya... `
 `"......A-Apakah kamu telah memeriksa di dalam kapel?" `
 `"Tidak. `
 `Kami telah mencobanya, tapi..." `
-`"...Sebenarnya, kunci untuk kapel merupakan kunci khusus, jadi master key pun tidak akan bekerja. `
-`Hanya ada satu kunci yang dapat membukanya, ...tetapi kuci tersebut hilang dari kotak kunci." `
-`Dia tidak ingin mendekati pintu dengan lingkaran sihir yang mengerikan jika dia mau. `
+`"...Sebenarnya, kunci untuk kapel merupakan kunci khusus, jadi Master Key pun tidak akan bekerja. `
+`Hanya ada satu kunci yang dapat membukanya, ...tetapi kunci tersebut hilang dari kotak kunci." `
+`Dia tidak ingin mendekati pintu dengan Magic Circle yang mengerikan jika dia mau. `
 `Rosa menyiapkan diri dan mendekat, lalu mencoba mendorong dan menarik kenop. `
 `...Yang dia rasakan ialah ketahanan kunci yang kokoh. `
 `"Kami telah mencari apakah ada jendela untuk masuk ke dalam, tapi... `
@@ -187,7 +187,7 @@
 `...saat aku menemui sang penyihir di taman mawar, `
 `...bukankah dia memberikan Maria sebuah amplop? `
 `Ya, tidak salah lagi, dia memberikannya. `
-`Sat Maria mencoba membukanhya, sang penyihir melarangnya, dan mengatakan : `
+`Sat Maria mencoba membukanhya, sang penyihir melarangnya, dan mengatakan: `
 `"{i:Akan ada waktu dimana kau harus membukanya}"... `
 `Rosa sangat yakin. `
 `...Tidak salah lagi. `
@@ -198,10 +198,10 @@
 `Ada empat anak-anak. `
 `Dan Maria ada di sana. `
 `...Sedang tidur dengan nyenyak. `
-`Setelah menarik nafas sejenak, dia memasuki ruangan secara diam-diam. `
+`Setelah menarik napas sejenak, dia memasuki ruangan secara diam-diam. `
 `...Dia mencari tas Maria, yang sedang beristirahat di atas sofa. `
 `Maria suka membawa sesuatu yang berharga di dekatnya. `
-`...Dia mungkin meniru cara ibunya selalu membawa kosmetiknya kemana-mana. `
+`...Dia mungkin meniru cara ibunya selalu membawa kosmetiknya ke mana-mana. `
 `Tentu saja, dia hanya meniru ibunya, jadi semua isi di dalamnya hanyalah barang-barang tak berguna. `
 `Dalam kasus Maria, isinya penuh dengan barang-barang kecil yang menyeramkan dan berbau okultisme, buku catatan yang berisikan hal-hal semacam itu, dan sebagainya. `
 `...Rosa tidak pernah senang melihat putrinya berjalan-jalan dengan barang seperti itu, yang sama sekali tidak feminin. `
@@ -220,11 +220,11 @@
 `...Sepertinya Battler menyadari ada nya suara,  tetapi setelah menggerutu dan membalikkan badan, dia kembali mendengkur... `
 `"...Genji-san, `
 `...apakah benar...ini kunci untuk kapel?" `
-`"Dimana anda... `
+`"Di mana Anda... `
 `...Ya, ini adalah kunci untuk membuka kapel." `
-`Rosa kembali mendekati lingkaran sihir yang menyeramkan itu...lalu memasukkan kunci ke lubangnya. `
+`Rosa kembali mendekati Magic Circle yang menyeramkan itu...lalu memasukkan kunci ke lubangnya. `
 `...ada sebuah sanggahan yang kuat. `
-`Setelah bebeapa saat, ...sanggahan itu berhenti dengan bunyi klak.. `
+`Setelah beberapa saat, ...sanggahan itu berhenti dengan bunyi klak.. `
 `Kemudian, pintu berderit dengan suara yang menusuk telinga, ...pelan-pelan, pelan-pelan mulai terbuka...... `
 `"......Apakah...ada orang......?!" `
 `Suaranya bergema masuk ke dalam ruangan. `
@@ -235,7 +235,7 @@
 `"...Rosa-sama, lihat di sana." `
 `Kanon menyadari sesuatu sambil menunjur. `
 `...Di sebelah sana...merupakan alar. `
-`DTempat yang biasanya diisi oleh seorang pendeta yang berkhotbah tentang kasih tuhan, terdapat sebuah meja yang seharusnya tidak ada di sana. `
+`Tempat yang biasanya diisi oleh seorang pendeta yang berkhotbah tentang kasih tuhan, terdapat sebuah meja yang seharusnya tidak ada di sana. `
 `Pada awalnya, itu terlihat seperti meja makan pada umumna. `
 `...Sebenarnya ada piring dan alat makan yang indah di sana, membuatnya terlihat seperti pesta ulang tahun anak-anak atau semacamnya. `
 `Setelah diperhatikan lebih dekat, area sekitarnya dihiasi dengan labu ddengan pita hitam dan oranye. `
@@ -245,8 +245,8 @@
 `Sekilas mereka bisa dikenali. `
 `Krauss dan istrinya, Eva dan suaminya, lalu Rudolf dan istrinya. `
 `Namun jika kamu ingin memastikannya, kau harus lebih mendekatinya. `
-`...Karena mereka hampir terlhat seperti boneka. `
-`Rosa dan yang lainnya membuka pintu, memasuki ruangan ekaligus diiringi rentetan angkah kaki, sambal memanggil, apakah ada orang di dalam. `
+`...Karena mereka hampir terlihat seperti boneka. `
+`Rosa dan yang lainnya membuka pintu, memasuki ruangan sekaligus diiringi rentetan langkah kaki, sambal memanggil, apakah ada orang di dalam. `
 `...Dan ya, masih belum ada respon. `
 `...Bahkan jka Rosa dan yang lainnya berasumsi bahwa mereka diabaikan, setidaknya kau masih berharap ada sedikit reaksi. `
 `...Dan itu bahkan tidak terjadi. `
@@ -272,14 +272,14 @@
 `"...Mereka semua... `
 `...tertidur...? `
 `......?" `
-`Saat dia semakin mendekati mereka, ...dia mnyadari bahwa ada beberapa cemilan yang berserakan di sekitar lantai. `
+`Saat dia semakin mendekati mereka, ...dia menyadari bahwa ada beberapa cemilan yang berserakan di sekitar lantai. `
 `Permen, kue, soda and coklat, ...semua dengan kemasan bertema fantasi yang kuat... `
 `Semua tu tersebar di atas karpet yang dipenuhi selai blackberry dan cranberry... `
 `"......Wa...uwaaaaaaaaaaaaaaaaaaaaa?!" `
 `Rosa dan yang lainnya......akhirnya menyadari situasinya... `
 `Itu adalah...sebuah pesta Halloween. `
 `Sebuah perjamuan yang seharusnya tidak da di dunia ini...! `
-`Krauss, Natsuhi, Eva, Hideyoshi, Rudolf, dan Kyrie were duduk di atas kursi, telihat seperti tertidur, ...tetapi mereka semua mati. `
+`Krauss, Natsuhi, Eva, Hideyoshi, Rudolf, dan Kyrie—enam orang semuanya—duduk di kursi, ......terlihat mati bagai orang tertidur.`
 `Bagaimana kau bisa mengetahui bahwa mereka semua telah mati? `
 `Itu karena... `
 `mereka... `
@@ -293,7 +293,7 @@
 `Keenamnya duduk di pesta Halloween, ...sebelum perut mereka dibelah, mereka dibunuh. `
 `Lalu selai yang menutupi lantai... itu pasti makanan yang jatuh setelah mereka makan sampai kenyang, kan...? `
 `...Tidak!! `
-`Pemandangan isi ari perut mereka yag menyebar di skitar lantai!! `
+`Pemandangan isi dari perut mereka yang menyebar di sekitar lantai!! `
 `Dan bukan hanya itu. `
 `Dari perut mereka, ...seolah-olah...seolah-olah... `
 `seolah-olah mereka telah menuangkan...!! `
@@ -321,7 +321,7 @@
 `Tiga paangan yang diabadikan di sana, perut mereka dibelah secara vertikal, `
 `dibuka paksa dengan gyuiiiiiiigubaaa. `
 `Begitu banyak cemilan yang diletakkan di sana, `
-`yag berair, lembut. `
+`yang berair, lembut. `
 `Darah, isi perut, dan permen berceceran di lantai, `
 `...bercak darah, `
 `lengket, `
@@ -364,22 +364,22 @@
 `*uhuk*, *uhuk*!!" `
 `Rosa Kembali batuk, dengan paksa memuntahkan asam lambung yang telah membakar tenggorokannya. `
 `Dia menyadari bahwa saat ini, seluruh tubuhnya telah tertutup keringat kotor... `
-`"G-Genji-san, Shannon-chan, tolong beritahu Ayah lalu minta instruksi. `
+`"G-Genji-san, Shannon-chan, tolong beri tahu Ayah lalu minta instruksi. `
 `Gohda-san, pergi dengan Kanon-kun dan panggil polisi. `
 `...Kemudian, bawa Dokter Nanjo ke ini..." `
 `Mengapa harus membawa Dokter Nanjo? `
-`Itu sudh sangat terlambat ntuk pemeriksaan...! `
+`Itu sudah sangat terlambat untuk pemeriksaan...! `
 `Para pelayan menerima perintah lalu berlari. `
 `Setelah melihat mereka keluar, ......Rosa sekali lagi menatap saudaranya, dengan siapa dia menghabiskan Waktu sedih maupun senang, Bersama rekannya `
 `Meskipun tidak ada yang lebih tragis dari pemandangan ini, `
 `...untuk berbagai alasan, dia tergoda untuk menggambarkan kematian-kematian fantastis ini sebagai keindahan...... `
 `"...Mereka tidak ada di sana. `
-`Kemana mereka pergi?" `
+`Ke mana mereka pergi?" `
 `"Ruangan pelayan dan dapur kosong. `
 `...Apa yang sedang terjadi?" `
 `"Uu-uu-uu!!`
 `Mama!! `
-`Dimana Mama?!! `
+`Di mana Mama?!! `
 `Suratku! `
 `Surat yan aku terima dari Beato! `
 `Kembalikan! `
@@ -425,7 +425,7 @@
 `...Terima kasih tuhan. `
 `Sepertinya, semua orang kecuali kita belum menghilang dari pulau ini." `
 `"Dokter Nanjo, selamat pagi. `
-`...Umm, maaf, tapi apakah kamu tahu kemana perginya orang tua kita...?" `
+`...Umm, maaf, tapi apakah kamu tahu ke mana perginya orang tua kita...?" `
 `"Maafkan aku. `
 `...Aku baru saja bangun dan datang ke sini. `
 `Aku tidak begitu yakin, tapi mari kita lihat..." `
@@ -451,7 +451,7 @@
 `"......Apa kau bilang? `
 `Rosa-san yang melakukannya?" `
 `"Ya. `
-`Saya akan memandu anda, jadi tolong ikuti saya." `
+`Saya akan memandu Anda, jadi tolong ikuti saya." `
 `"Baik..." `
 `"Sebelah sini." `
 `Tanpa mengatakan apapun selain itu, Kanon akhirnya menyadari Jessica lal membungkuk kepadanya. `
@@ -493,7 +493,7 @@
 `Dasar, kau bajingan, gila, keparat!! `
 `Gyyaaaaaaaaggghh!!" `
 `"......Semuanya, lebih baik jika kalian pergi keluar...! `
-`Mereka pasti tidak ingin kalian melihatny diperlakukan seperti ini..." `
+`Mereka pasti tidak ingin kalian melihatnya diperlakukan seperti ini..." `
 `Nanjo menyuruh anak-anak untuk pergi keluar, tetapi tidak ada yang mendengarkan. `
 `"Rosa-san, tolong perintahkan mereka. `
 `Jika mereka terus melihat sesuatu seperti ini, ...Hal itu hanya akan menimbulkan kesedihan...!" `
@@ -516,20 +516,20 @@
 `"Berterima kasih?!! `
 `Kau bilang aku harus berterima kasih, jalang tua?! `
 `Sialan, jika ada yang salah dengan telingamu, aku akan memotong keduanya agar kau bisa mendengar!! `
-`Mengapa aku harus melhat kegilaan dari pembunuhan ini dan mengatan "Oh, terima kasih banyak {f:5:Beatrice}-sama"?! Aku akan menghancurkan otakmu!!!" `
+`Mengapa aku harus melihat kegilaan dari pembunuhan ini dan mengatakan "Oh, terima kasih banyak {f:5:Beatrice}-sama"?! Aku akan menghancurkan otakmu!!!" `
 `"Di permainan sebelumnya, `
 `Kau menyesal karena tidak bisa melihat wajah orang tuamu setelah mereka mati, bukan? `
 `Jadi kali ini, aku membiarkannya. `
 `Sama sekali tidak menyentuhnya!! `
 `{i:Lihat kembali, tidak diragukan lagi, ayahmu dan yang lainnya telah dibunuh}!! `
 `"Su...ungguh, pelayanan yang indah, aku sangat senang!! `
-`Aku bersumpah akan menghancurkan wajahmu setelah aku mencekikmu, tapi aku tarik kembal kata-kata itu. Sebagai gantinya aku akan mencabik-cabik isi perutmu!!!" `
-`"Jangan terlalu bawa emosi, jangan berhenti berpkir. `
+`Aku bersumpah akan menghancurkan wajahmu setelah aku mencekikmu, tapi aku tarik kembali kata-kata itu. Sebagai gantinya aku akan mencabik-cabik isi perutmu!!!" `
+`"Jangan terlalu bawa emosi, jangan berhenti berpikir. `
 `Permainanku baru saja dimulai, tahu? `
 `*terkekeh-kekeh* `
-`Kali ini ak memutuskn untuk membiarkan dan mennggalkan mayat dengan rapi." `
+`Kali ini aku memutuskan untuk membiarkan dan meninggalkan mayat dengan rapi." `
 `"Kau tahu kenapa? `
-`Saat kau membantah keberadaanku di permaian terakhir, `
+`Saat kau membantah keberadaanku di permainan terakhir, `
 `kau menggunakan kalimat ini untuk berpikir..." `
 `"{i:"Wajah mereka hancur, jadi identitas dari mayat tidak dapat dikonfirmsi.}" `
 `"{i:Oleh karena itu, kita tidak dapat mengesampingkan kemungkinan bahwa mayat palsu disiapkan untuk menciptakan alibi.}" `
@@ -564,8 +564,8 @@
 `Lalu apa yang harus kta lakukan?! `
 `Apa yang harus aku lakukan... demi Ibu dan Ayah?!!" `
 `"...Rosa-sama... `
-`Aku telah kembali..." `
-`"Gohda-san, bagaimana denan polisinya? `
+`Saya telah kembali..." `
+`"Gohda-san, bagaimana dengan polisinya? `
 `Apa yang mereka katakan? `
 `Apakah mereka mengatakan kapan mereka memperkirakan bisa sampai di sini?" `
 `"...Mengenai itu, ...sepertinya teleponnya rusak... `
@@ -589,7 +589,7 @@
 `"B-baik Nyonya...!" `
 `"Nona, tunggu...!" `
 `Menutupi kesedihannya yang tak terkendali dengan amarah, Jessica berlari ke luar, dilahap oleh emosi. `
-`...Memikirkan hal itu dengan terburu-buru, mungkin tamu misterius yang tiba kemarin, {f:5:Beatrice}, telihat mencurigakan. `
+`...Memikirkan hal itu dengan terburu-buru, mungkin tamu misterius yang tiba kemarin, {f:5:Beatrice}, terlihat mencurigakan. `
 `Namun, pada saat itu, sama sekali tidak ada bukti bahwa dia adalah pelakunya. `
 `...Saat ini, dia hanyalah tamu biasa, tidak lebih, tidak kurang. `
 `Jadi Rosa, dengan keputusan dewasa, terpaksa menghentikan Jessica dalam amukannya yang gegabah. `
@@ -598,12 +598,12 @@
 `"Aku mengerti bagaimana perasaan Jessica. `
 `...Aku berharap bisa berpikir seperti itu juga. `
 `Tidak peduli siapa yang melakukannya, aku ingin seseorang menjadi pelaku agar aku bisa memukul tepat di wajah mereka!! `
-`...Namun sebelum itu, kia harus memahami apa yang sdang terjadi. `
+`...Namun sebelum itu, kita harus memahami apa yang sedang terjadi. `
 `...Siapa itu {f:5:Beatrice}? `
 `Ak belum pernah melihat wajahnya!!" `
 `"...Kihihihihihihihihihihihihihihihi. `
 `Jika kau penasaran, itu ada di lukisan besar di dalam Mansion. `
-`Kau masih belum mengingatnya seelah melihatnya begitu lama? `
+`Kau masih belum mengingatnya setelah melihatnya begitu lama? `
 `Kihihihihihi." `
 `"...Ayolah, Maria. `
 `...Apa yang lucu dari situasi ini?!" `
@@ -623,7 +623,7 @@
 `Dan sejak saat itu... `
 `Tiba-tiba, seorang pengunjung misterius yang menyebut dirinya Penyihir Emas {f:5:Beatrice} datang, dan rasanya seperti aku perlahan-lahan tenggelam ke dalam dunia yang aneh. `
 `Apa yang terjadi saat aku tidur siang? `
-`Apakah aku harus percaya bahwa pulau ini terisolasi di dalam dunia lain, dimana akal sehat tidak berlaku...?! `
+`Apakah aku harus percaya bahwa pulau ini terisolasi di dalam dunia lain, di mana akal sehat tidak berlaku...?! `
 `Siapa orang yang disebut {f:5:Beatrice} ini? `
 `Apakah ada orang tak dikenal yang mencoba campur tangan dalam masalah warisan, seperti yang dibicarakan orang tua kita dengan panik saat makan malam tadi malam? `
 `...Atau apakah pelakunya adalah penyihir dari Legenda Emas, seperti yang dikatakan Maria?! `
@@ -672,7 +672,7 @@
 `"Jadi, intinya, ...ini adalah surat tantangan dari penyihir? `
 `Dia menyuruh kita untuk mencoba memecahkan kode yang mengarah ke emas tersembunyi, jika kita bisa?! `
 `Dan jika kita tidak bisa, dia akan terus mengumpulkan bunga seperti yang direncanakan?" `
-`“Aku akan membunuhmu sampai mati, cepat!!!” `
+`"Kupukul kau sampai mati, bukan masalah besar!!!" `
 `"...B-Battler-kun! `
 `Lihat, ...lihat!!!" `
 `Meja itu dipenuhi dengan banyak manisan, `

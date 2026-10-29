@@ -61,7 +61,7 @@
 `Meskipun dunia ini sangatlah luas, sebagian besar dari kita menjalani hidup tanpa pernah meninggalkan negara kita sendiri." `
 `"Jika para penghuni suatu tempat percaya bahwa mereka hidup di dalam dunia yang utuh, `
 `maka dasar sebuah sumur yang sempit pun bisa menjadi tempat yang indah, seperti sebuah lautan. `
-`...Setidaknya bagi para katak yang hidup disana." `
+`...Setidaknya bagi para katak yang hidup di sana." `
 `Shannon, sebagai seseorang yang menghabiskan hari-harinya sebagai pelayan di sebuah pulau kecil dengan keliling 10 kilometer bernama Rokkenjima, `
 `mengatakannya sambil tersenyum. `
 `Setelah kami selesai mengelilingi seluruh akuarium, kami makan siang di sore hari di restoran dengan pemandangan yang indah. `
@@ -94,7 +94,7 @@
 `Aku menahan dikarenakan aku lagi bersama wanita..." `
 `"Aku sudah menduganya. `
 `mengingat seberapa banyak kamu makan siang di pertemuan keluarga, aku pikir ini belumlah cukup. `
-`Tolong, jangan terlalu sungkan, dan silahkan ambil hidangan yang lain." `
+`Tolong, jangan terlalu sungkan, dan silakan ambil hidangan yang lain." `
 `"tidak adil jika hanya aku yang merasa malu. `
 `Bagaimana denganmu, Shannon? `
 `Bagaimana kamu kuat menghadapi beban kerja di keluarga Ushiromiya dengan pola makan sesedikit itu?" `
@@ -224,7 +224,7 @@
 `Aku tidak mengenalmu hanya kemarin atau hari ini, Shannon-chan. `
 `Kita sudah saling mengenal selama bertahun tahun. `
 `Namun, kita hanya bisa bertemu pada pertemuan keluarga yang hanya terjadi beberapa tahun sekali. `
-`...Saat itu, aku bahkan tidak bisa membayangkan memiliki hubungan seperti itu dimana aku bisa menghabiskan waktu denganmu seperti ini. `
+`...Saat itu, aku bahkan tidak bisa membayangkan memiliki hubungan seperti itu di mana aku bisa menghabiskan waktu denganmu seperti ini. `
 `Sama halnya denganmu juga, kan?" `
 `"Uh, `
 `......Aku... `

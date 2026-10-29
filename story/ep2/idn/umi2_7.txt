@@ -57,7 +57,7 @@
 `Sikap riang itu membuat jelas terlihat bahwa hubungan mereka berjalan begitu sempurna, hingga membuat siapa pun iri. `
 `"Wah, jadi iri. `
 `...Jadi, apakah itu berarti Shannon akan mengundurkan diri dan akan segera mengadakan pesta?" `
-`"S-saya tidak tau... `
+`"S-saya tidak tahu... `
 `Saya, uhhh..." `
 `"Oh, itu pertanyaan yang bagus. `
 `Aku penasaran apa yang akan dia katakan." `
@@ -108,7 +108,7 @@
 `"Luar biasa... `
 `Aku benar-benar iri pada kau, Shannon!" `
 `"...U-Umm, saya sangat bersyukur... `
-`k-kalau anda bersedia melangkah sejauh itu..." `
+`k-kalau Anda bersedia melangkah sejauh itu..." `
 `"Kalau dipikir-pikir, aku mulai merasa seperti obat nyamuk di sini. `
 `Mungkin sebaiknya aku pergi, ya?" `
 `Saat Jessica bangkit dengan senyum yang dipaksakan dari tempat tidur yang didudukinya, `
@@ -171,7 +171,7 @@
 `"...Gohda-san, tolong curahkan perhatianmu sepenuhnya pada tugasmu sendiri dan layani semua kerabat..." `
 `"Aku tidak akan keberatan jika itu adalah kau, Genji-san, tapi apakah benar-benar tidak apa-apa membiarkan anak seperti ini melayani tamu semacam itu?! `
 `Jika dia melakukan suatu kesalahan, itu akan sangat memalukan." `
-`"Aku tau mereka sudah lama melayani di sini, tapi itu tidak berarti mereka telah dilatih di bidang yang tepat. `
+`"Aku tahu mereka sudah lama melayani di sini, tapi itu tidak berarti mereka telah dilatih di bidang yang tepat. `
 `Jika kau mengizinkan aku bicara terus terang, mereka sama sekali tidak memiliki dasar-dasar yang dapat memenuhi syarat untuk berinteraksi dengan tamu semacam itu!" `
 `"..............." `
 `Gohda berbicara dengan blak-blakan, meskipun Shannon sedang berdiri tepat di sana di dapur. `
@@ -183,7 +183,7 @@
 `Gohda terus mengungkit contoh-contoh setiap kegagalan Shannon selama ini, membuat keributan tentang bagaimana dia tidak bisa melakukan ini atau sangat buruk dalam melakukan itu. `
 `Shannon, yang mendengarkan hal ini dengan kepala tertunduk malu, mendengar suara Kanon dari belakangnya. `
 `...Kanon sedari tadi bersandar di dinding lorong dekat pintu masuk dapur, titik buta dari dalam, dan telah mendengarkan semua ini. `
-`...Dia mungkin tau kalau dia memasuki dapur, percikan api akan berterbangan ke arahnya. `
+`...Dia mungkin tahu kalau dia memasuki dapur, percikan api akan berterbangan ke arahnya. `
 `"......Harus aku katakan. `
 `Pria itu sampah." `
 `"......T-Tapi kita bisa belajar banyak tentang dasar-dasar menjamu tamu dari dirinya. `
@@ -203,7 +203,7 @@
 `Bagi Shannon, {f:5:Beatrice} adalah dewi cinta, yang telah memberinya sihir untuk menjalin hubungannya dengan George. `
 `Dilihat dari ekspresi yang muncul di wajahnya, `
 `...sepertinya dia tidak sabar untuk memberitau {f:5:Beatrice} tentang bagaimana hubungannya dengan George telah berkembang. `
-`...Namun, Kanon sudah tau. `
+`...Namun, Kanon sudah tahu. `
 `Penyihir itu datang ke sini dengan tujuan yang mengerikan. `
 `...Penyihir tak berwujud yang dulu hanya bisa dilihat oleh mereka berdua...kini telah bangkit sepenuhnya hingga dia bisa berjalan masuk secara terang-terangan melalui pintu depan... `
 `dan bahkan makan malamnya harus diantarkan kepadanya. `
@@ -213,17 +213,17 @@
 `Dan dia juga mengatakan hal lain. `
 `......dia dengan jelas mengatakan kalau dia telah menaburkan benih-benih cinta...sambil sadar sepenuhnya kalau benih-benih itu akan gagal. `
 `Dan dia mengatakan lebih banyak lagi. `
-`......dia dengan jelas mengatakan kalau akhirnya harinya telah tiba...saat pintu menuju Taman Emas akan dibuka. `
+`......dia dengan jelas mengatakan kalau akhirnya harinya telah tiba...saat pintu menuju Tanah Emas akan dibuka. `
 `"......Shannon, `
 `...dia berencana mengadakan semacam upacara aneh dengan Grandmaster, ...dan kau bisa yakin itu akan menjadi sesuatu yang terlalu mengerikan untuk dibayangkan. `
 `...Dan tidak akan ada yang bisa melawannya." `
 `"Apa yang sedang kau bicarakan...?" `
 `"Beliau datang ke sini. `
-`...Beliau datang ke sini atas permintaan Grandmaster, agar pintu menuju Taman Emas terbuka, dan agar semuanya dikembalikan ke Taman Emas. `
+`...Beliau datang ke sini atas permintaan Grandmaster, agar pintu menuju Tanah Emas terbuka, dan agar semuanya dikembalikan ke Tanah Emas. `
 `Beliau dengan jelas mengatakan hal itu padaku!" `
 `".................." `
 `Di masa lalu, `
-`...mereka berdua, sebagai furnitur yang bekerja untuk Kinzo, telah diberitau apa arti dibukanya pintu menuju Taman Emas. `
+`...mereka berdua, sebagai furnitur yang bekerja untuk Kinzo, telah diberitau apa arti dibukanya pintu menuju Tanah Emas. `
 `Jadi Shannon memahami segalanya, tanpa harus bertanya sepatah katapun. `
 `......Dan karena itu...dia merasakan keputusasaan yang mendalam. `
 `...Sesuatu mengoyak hati Kanon saat dia menatap ekspresi yang dipenuhi duka itu... `
@@ -231,10 +231,10 @@
 `......Kenapa, ...kenapa sekarang......?" `
 `"...Bukankah sudah kubilang padamu? `
 `Kita {i:adalah} furnitur! `
-`...Karena kau bertingkah seperti manusia, karena cinta, ......kau tidak bisa menerima dengan patuh hari dimana pengabdian kita berakhir...!" `
+`...Karena kau bertingkah seperti manusia, karena cinta, ......kau tidak bisa menerima dengan patuh hari di mana pengabdian kita berakhir...!" `
 `"............Dulu, aku berharap hari ini akan tiba. `
 `......Tapi hari itu tak kunjung datang, dari tahun ke tahun... `
-`...Aku tidak tau berapa lama kita akan dipaksa menanggung penderitaan sebagai furnitur... `
+`...Aku tidak tahu berapa lama kita akan dipaksa menanggung penderitaan sebagai furnitur... `
 `......Jadi aku berpikir. `
 `...Aku berpikir kalau hari peristirahatan itu tidak akan pernah datang untuk selamanya." `
 `"......Aku juga memikirkan hal yang sama! `
@@ -247,7 +247,7 @@
 `...Seandainya saja kau tidak merasakan cinta, `
 `...kita berdua pasti akan bahagia karena hari ini akhirnya tiba! `
 `Kau memupuk terlalu banyak penyesalan yang sia-sia! `
-`Meskipun kau tau kau harus meninggalkan dunia ini suatu hari nanti!!" `
+`Meskipun kau tahu kau harus meninggalkan dunia ini suatu hari nanti!!" `
 `".........Apakah upacaranya...akan dimulai malam ini...?" `
 `"...Ya. `
 `.........Dan dia mengatakan satu hal lagi. `
@@ -263,32 +263,32 @@
 `...Aku tidak pernah memikirkan hal itu." `
 `"Tapi dia memberitauku. `
 `...dia berjanji kalau jika kau tidak menerima cincin pertunangan itu malam ini, kau tidak akan dipilih menjadi tumbal, Nee-san. `
-`.........Aku rasa peluang kita untuk bisa pergi ke Taman Emas bersama-sama sangatlah kecil." `
+`.........Aku rasa peluang kita untuk bisa pergi ke Tanah Emas bersama-sama sangatlah kecil." `
 `"Akan ada 13 tumbal. `
 `Hanya lima yang akan dibiarkan hidup. `
 `...Peluang kita untuk menjadi bagian dari kelompok itu sangat kecil. `
 `...Tapi jika kau menerima tawarannya saja, peluang itu akan meningkat! `
 `Aku ingin mengambil pertaruhan itu!" `
-`"Keselamatan kita ada di Taman Emas. `
+`"Keselamatan kita ada di Tanah Emas. `
 `Kita akan mencapai tempat itu dan mendapatkan kemanusiaan. `
 `Dan kemudian, aku ingin menjalani hidup sebagai manusia, bersama denganmu, Nee-san...! `
 `Jika kita melakukan itu, kita mungkin bisa menemukan... `
 `...cinta sejati!" `
 `"............ `
-`...Di masa lalu, kita biasa bermimpi untuk bisa pergi ke Taman Emas. `
+`...Di masa lalu, kita biasa bermimpi untuk bisa pergi ke Tanah Emas. `
 `......Jika kita pergi ke sana, keinginan apapun akan dikabulkan. `
 `......Kita akan diselamatkan dari rasa sakit ini. `
 `......Itulah yang kita yakini." `
-`Namun, dalam upacara ini, hanya sedikit orang yang akan diundang ke Taman Emas, dipilih oleh takdir dan kesempatan. `
+`Namun, dalam upacara ini, hanya sedikit orang yang akan diundang ke Tanah Emas, dipilih oleh takdir dan kesempatan. `
 `...Semua orang lainnya akan kehilangan nyawa mereka sebagai tumbal di tengah upacara. `
-`Namun, di masa lalu, Shannon dan Kanon pernah berpikir kalau entah mereka mencapai Taman Emas atau dijadikan tumbal, `
+`Namun, di masa lalu, Shannon dan Kanon pernah berpikir kalau entah mereka mencapai Tanah Emas atau dijadikan tumbal, `
 `mereka akan tetap dibebaskan dari tugas mereka sebagai furnitur. `
 `...Itu berarti upacara ini pasti akan membawa kebebasan bagi furnitur seperti mereka, tidak peduli apa pun yang terjadi. `
 `"Aku tidak menyukainya. `
 `...Bersama denganmu, aku ingin menebus semua penderitaan yang telah kita tanggung. `
 `Aku tidak akan menjadi tumbal. `
 `Nee-san dan aku akan tetap hidup. `
-`Dan kita akan mencapai Taman Emas bersama-sama." `
+`Dan kita akan mencapai Tanah Emas bersama-sama." `
 `"......Jadi aku tidak akan membiarkanmu menjadi tumbal senja kedua! `
 `Kumohon, Nee-san! `
 `Jangan terima cincin pria itu! `
@@ -346,7 +346,7 @@
 `Tidak ada tamu yang lebih dihormati darinya. `
 `...Tolong anggap beliau sebagai Grandmaster lainnya, dan bersikaplah sopan." `
 `"...Tolong, berhati-hatilah agar kau tidak membuat kesalahan, mengerti? `
-`Cukup menyakitkan bagiku untuk mempercayakan ini kepada seseorang yang kurang berpengalaman sepertimu, tapi tidak ada yang bisa kita lakukan mengenai aturan rumah. `
+`Cukup menyakitkan bagi saya untuk mempercayakan ini kepada seseorang yang kurang berpengalaman sepertimu, tapi tidak ada yang bisa kita lakukan mengenai aturan rumah. `
 `...Jalankan tugasmu dengan sangat hati-hati." `
 `Gohda secara resmi setuju, tapi dia menatap tajam Shannon dengan ekspresi yang menyiratkan kalau dia pasti tidak akan memaafkan kesalahan apapun. `
 `Bahkan Shannon merasa kalau Gohda sebaiknya pergi sendiri jika dia sangat ingin pergi, `
@@ -355,11 +355,11 @@
 `...aku ingin bertemu {f:5:Beatrice}. `
 `Apa yang akan aku bicarakan? `
 `Apa yang akan aku tanyakan? `
-`...Aku tidak tau. `
+`...Aku tidak tahu. `
 `Apakah ini akan menjadi pertemuan rasa syukur? `
 `Atau duka cita? `
 `Atau kalau tidak, ...apa? `
-`...Aku tidak tau. `
+`...Aku tidak tahu. `
 `Shannon menumpuk makanan penyihir itu ke kereta dorong saji dan meninggalkan dapur dengan langkah perlahan... `
 `Orang yang mengetuk adalah Krauss. `
 `"Ayah, `
@@ -371,8 +371,8 @@
 `Kenapa kau belum membawa makananku ke sini seperti yang kuperintahkan padamu?!!" `
 `Kinzo berteriak dari balik pintu. `
 `...Genji sedang menunggu di belakang Krauss. `
-`"...Makanan anda telah disiapkan sehingga bisa dibawa ke ruang kerja. `
-`...Namun, Krauss-sama telah menyampaikan keinginannya agar anda makan di lantai bawah malam ini..." `
+`"...Makanan Anda telah disiapkan sehingga bisa dibawa ke ruang kerja. `
+`...Namun, Krauss-sama telah menyampaikan keinginannya agar Anda makan di lantai bawah malam ini..." `
 `"Ayah, `
 `Aku tidak memintamu untuk melakukan ini setiap hari. `
 `Hanya untuk malam ini saja, maukah kau berkumpul bersama keluargamu?" `
@@ -393,7 +393,7 @@
 `...Dia datang memanggil hanya untuk menyelamatkan muka di depan saudara-saudaranya, sangat sadar betapa sia-sianya hal ini. `
 `Setelah Genji melihat Krauss menghilang ke bawah tangga, dia memanggil lagi dari balik pintu. `
 `"...Grandmaster, `
-`kami telah menyelesaikan persiapan makanan anda untuk dibawa ke sini. `
+`kami telah menyelesaikan persiapan makanan Anda untuk dibawa ke sini. `
 `......Haruskah kami membawa makanan untuk Dokter Nanjo juga?" `
 `Nanjo bisa terlihat di ruang kerja. `
 `Karena Kinzo dengan paksa mendesaknya untuk menyelesaikan permainan catur mereka yang berlarut-larut, mereka telah bermain melawan satu sama lain sejak sore hari. `
@@ -462,33 +462,33 @@
 `Waktuku di dunia ini tinggal menghitung hari. `
 `...Sekarang, pergilah. `
 `Dan jangan datang ke ruangan ini lagi. `
-`...Mari kita lanjutkan pertandingan ini di Taman Emas." `
+`...Mari kita lanjutkan pertandingan ini di Tanah Emas." `
 `"............ `
 `...Tidak apa-apa bagiku, tapi kita harus memulai dari awal lagi. `
 `Kehilangan benteng itu adalah pukulan yang telak. `
 `...Kalau begitu, sampai jumpa nanti." `
 `"Ya, nanti. `
-`......Mungkin di Taman Emas, atau di Api Penyucian. `
+`......Mungkin di Tanah Emas, atau di Api Penyucian. `
 `Atau mungkin di alam baka." `
 `".................." `
 `Nanjo tidak mengatakan apapun lebih dari itu. `
 `Dan, dengan gerakan mulus karena sudah terbiasa, dia menekan tombol di meja yang akan melepaskan kunci otomatis. `
 `Kemudian, setelah menatap punggung Kinzo untuk terakhir kalinya, dia meninggalkan ruang kerja. `
 `Saat dia melakukannya, suara Genji terdengar dari aula. `
-`"...Jika anda sudah siap, Grandmaster, `
+`"...Jika Anda sudah siap, Grandmaster, `
 `saya akan membawa masuk makan malam ands sekarang." `
 `"Ini mungkin akan menjadi makan malam terakhirku. `
 `Aku harus menikmatinya. `
 `...Tolong, siapkanlah." `
-`"Sesuai keinginan anda. `
-`......Dan apakah persiapan anda juga sudah selesai, Grandmaster?" `
+`"Sesuai keinginan Anda. `
+`......Dan apakah persiapan Anda juga sudah selesai, Grandmaster?" `
 `"...Tentu saja. `
 `Menjelang hari ini, ruangan ini sudah dibungkus dalam banyak penghalang dengan teliti. `
 `......Bahkan jika roletnya memilihku, aku pasti akan menolaknya. `
-`...Aku akan tetap hidup, dan pastinya akan menjadi salah satu orang yang mencapai Taman Emas...! `
+`...Aku akan tetap hidup, dan pastinya akan menjadi salah satu orang yang mencapai Tanah Emas...! `
 `...Aku akan mengusir kunjungan malaikat maut yang mencoba menyeretku ke Dunia Kematian..." `
 `"......Permisi. `
-`...Saya datang untuk menghidangkan makanan anda." `
+`...Saya datang untuk menghidangkan makanan Anda." `
 `Shannon memasuki ruang VIP, menundukkan kepalanya dan mendorong kereta dorong saji. `
 `Wanita muda di dekat jendela, yang menatap ke dalam kegelapan yang seharusnya kosong, pastilah penyihir itu. `
 `"Jadi, kali ini Shannon. `
@@ -515,17 +515,17 @@
 `"......Aku membayangkan beberapa orang berpikir bahwa mendengar tentang cinta itu lebih menyenangkan daripada memilikinya." `
 `"Kau......tidak mungkin mencoba berterima kasih kepadaku, kan?" `
 `"...Benar. `
-`...Tidak peduli motif tersembunyi apa yang anda miliki ketika anda memberiku sihir cinta, `
-`...itu tidak mengubah fakta bahwa saya menerimanya dari anda. `
-`......Jadi meskipun anda menaburkan benih itu dengan mengetahui bahwa kami berdua tidak akan bisa bersama seumur hidup, `
-`...saya tidak akan menaruh dendam pada anda." `
+`...Tidak peduli motif tersembunyi apa yang Anda miliki ketika Anda memberiku sihir cinta, `
+`...itu tidak mengubah fakta bahwa saya menerimanya dari Anda. `
+`......Jadi meskipun Anda menaburkan benih itu dengan mengetahui bahwa kami berdua tidak akan bisa bersama seumur hidup, `
+`...saya tidak akan menaruh dendam pada Anda." `
 `"......Hmmmm. `
 `...Sepertinya furnitur memang membosankan ya. `
 `...*terkekeh*terkekeh*terkekeh*terkekeh* `
 `Di sinilah aku menunjukkan keahlianku dengan memasaknya menjadi sesuatu yang menarik." `
-`"...Saya tidak mengerti apa yang anda pikirkan, {f:5:Beatrice}-sama. `
-`...Anda adalah seorang Penyihir Agung, dan orang-orang seperti kami bahkan tidak mencapai kaki anda, `
-`...kami juga tidak bisa membayangkan pemikiran agung anda. `
+`"...Saya tidak mengerti apa yang Anda pikirkan, {f:5:Beatrice}-sama. `
+`...Anda adalah seorang Penyihir Agung, dan orang-orang seperti kami bahkan tidak mencapai kaki Anda, `
+`...kami juga tidak bisa membayangkan pemikiran agung Anda. `
 `Tapi setidaknya ada satu hal yang bisa saya katakan." `
 `"...Apa itu?" `
 `"Terima kasih telah mengajari saya menjadi manusia. `
@@ -544,7 +544,7 @@
 `"Jadi kau tidak akan mematuhi perintahku?" `
 `"furnitur mematuhi perintah. `
 `...Tapi seorang manusia memutuskan sendiri apakah akan mematuhi perintah atau tidak. `
-`{i:Jadi saya tidak akan mematuhi perintah anda.}" `
+`{i:Jadi saya tidak akan mematuhi perintah Anda.}" `
 `"Hmph. `
 `...*terkekeh*terkekeh*terkekeh* hahahahahahahahahahahaha...! `
 `...Aku tarik kembali ucapanku. `
@@ -558,9 +558,9 @@
 `...Silakan." `
 `"Hmm. `
 `...Bukankah ini terlihat lezat? `
-`......Jika Gohda berhasil mencapai Taman Emas, mungkin aku harus mengangkatnya sebagai koki utamaku." `
+`......Jika Gohda berhasil mencapai Tanah Emas, mungkin aku harus mengangkatnya sebagai koki utamaku." `
 `"...Saya dengar dari Kanon-kun. `
-`......Sesuatu tentang misalnya, jika saya menolak lamaran George-san, anda berjanji untuk tidak menjadikan saya tumbal." `
+`......Sesuatu tentang misalnya, jika saya menolak lamaran George-san, Anda berjanji untuk tidak menjadikan saya tumbal." `
 `"Benar sekali. `
 `Aku memang mengatakannya. `
 `...Kau akan menjadi kandidat tumbal yang ideal untuk Senja Kedua, `
@@ -580,13 +580,13 @@
 `Dan bukan itu saja. `
 `...Apakah kau ingin mendengar cara-cara lain di mana aku mempermalukannya...?" `
 `Shannon diam-diam menggelengkan kepalanya. `
-`"Akhirnya saya mengerti anda. `
-`Anda suka merundung, membingungkan, dan menyusahkan orang lain, dan anda melakukannya untuk menghibur diri anda sendiri. `
-`......Jadi sekarang saya tau pasti...satu-satunya cara agar saya bisa melawan anda." `
+`"Akhirnya saya mengerti Anda. `
+`Anda suka merundung, membingungkan, dan menyusahkan orang lain, dan Anda melakukannya untuk menghibur diri Anda sendiri. `
+`......Jadi sekarang saya tahu pasti...satu-satunya cara agar saya bisa melawan Anda." `
 `"Dan apakah itu?" `
-`"Aku tidak peduli pada anda. `
-`...Saya akan menjalankan takdir yang telah anda berikan, itu saja. `
-`Saya tidak akan menghibur anda." `
+`"Aku tidak peduli pada Anda. `
+`...Saya akan menjalankan takdir yang telah Anda berikan, itu saja. `
+`Saya tidak akan menghibur Anda." `
 `"......{i:Aku tidak peduli padamu}u...?" `
 `Raut wajah penyihir itu berubah penuh kebencian hanya dalam sekejap. `
 `...Itu langsung menghilang, `
@@ -597,36 +597,36 @@
 `Sungguh sangat menghibur. `
 `Aku akan membunuhmu. `
 `Kau dan kekasihmu...!" `
-`"...Jika itu adalah takdir yang telah anda putuskan, lakukanlah sesuka anda. `
-`......Saya tidak akan takut, dan saya tidak akan menentang anda. `
-`Lagi pula, saya tidak percaya takdir kejam yang akan datang ini adalah sesuatu yang dikendalikan oleh kehendak anda. `
-`Kami manusia tidak tau apa-apa tentang takdir yang mungkin terjadi di masa depan. `
+`"...Jika itu adalah takdir yang telah Anda putuskan, lakukanlah sesuka Anda. `
+`......Saya tidak akan takut, dan saya tidak akan menentang Anda. `
+`Lagi pula, saya tidak percaya takdir kejam yang akan datang ini adalah sesuatu yang dikendalikan oleh kehendak Anda. `
+`Kami manusia tidak tahu apa-apa tentang takdir yang mungkin terjadi di masa depan. `
 `Karena itulah saya akan hidup sepenuhnya hingga detik terakhir, mengikuti keyakinan saya dan takdir yang ditetapkan di hadapan saya. `
 `Takdir hanyalah lemparan dadu. `
 `Tidak ada niat jahat di dalamnya. `
-`Bahkan jika anda mengatakan ada, saya tidak akan mempercayainya." `
+`Bahkan jika Anda mengatakan ada, saya tidak akan mempercayainya." `
 `"...Hoh. `
 `Jadi, meskipun kau sudah berhenti menjadi furnitur, kau tidak takut akan kematian. `
 `...Sepertinya kau percaya hal ini akan membosankanku, tapi kau salah besar. `
 `...Pikiran untuk melihat apakah kau bisa mempertahankan pandangan itu hingga saat terakhir...hanya membuatku semakin penasaran. `
 `*terkekeh*terkekeh*terkekeh*terkekeh*terkekeh*terkekeh*...!" `
 `"Saya tidak tahan lagi. `
-`......Kenapa anda mengambil wujud manusia, muncul di hadapan kami, berbicara dengan bahasa manusia, dan mengejek kami? `
-`...Jika anda tidak muncul di hadapan kami, jika anda tidak memprediksi masa depan, `
+`......Kenapa Anda mengambil wujud manusia, muncul di hadapan kami, berbicara dengan bahasa manusia, dan mengejek kami? `
+`...Jika Anda tidak muncul di hadapan kami, jika Anda tidak memprediksi masa depan, `
 `......kami pasti bisa menjalani hidup sepenuhnya hingga saat terakhir." `
 `"Itulah yang dilakukan para penyihir. `
 `Aku hidup dari takdir kalian, berkuasa layaknya makhluk tingkat tinggi terhadap makhluk tingkat rendah. `
-`Takdir kalian tidak lebih dari sekadar Serpihan. `
+`Takdir kalian tidak lebih dari sekadar Fragments. `
 `Jika aku menangkupkan kedua tanganku, aku bisa menyendoknya sebanyak yang kumau." `
 `"...Sama seperti tidak peduli apa pun ocehan sapi potong yang kupelihara, hal itu tidak mengubah fakta bahwa aku akan menyantap mereka untuk makan malam. `
 `*terkekeh*terkekeh*...!" `
 `"...Kami tidak berdaya, jadi kami tidak bisa melawan upacara atau takdirmu. `
-`...Tapi saya bisa membuat anda merasa tidak senang sekarang juga." `
+`...Tapi saya bisa membuat Anda merasa tidak senang sekarang juga." `
 `"Hoh. `
 `Dan bagaimana kau berencana untuk melakukan hal itu?" `
 `"...Dengan pergi dari tempat ini sekarang juga. `
-`Tidak peduli bagaimana saya menanggapi kata-kata anda, hal itu hanya akan menghibur anda. `
-`Menolak untuk menjawab pertanyaan-pertanyaan anda adalah satu-satunya cara saua untuk melawan anda." `
+`Tidak peduli bagaimana saya menanggapi kata-kata Anda, hal itu hanya akan menghibur Anda. `
+`Menolak untuk menjawab pertanyaan-pertanyaan Anda adalah satu-satunya cara saua untuk melawan Anda." `
 `"Begitu, begitu ya. `
 `Kau mungkin bisa memberikan perlawanan kepadaku. `
 `...Tapi kau tidak bisa mengalahkanku, kan? `
@@ -636,7 +636,7 @@
 `Kau sendiri yang mengucapkan kata-kata itu. `
 `*terkekeh*terkekeh*terkekeh*" `
 `"Kalau begitu, permisi. `
-`Jika anda butuh sesuatu, silahkan panggil saya." `
+`Jika Anda butuh sesuatu, silakan panggil saya." `
 `Shannon membungkuk dengan sopan dan memalingkan wajah. `
 `...Dengan gerakan itu, mungkin dia benar-benar memberikan perlawanan kepada sang penyihir, tepat seperti yang dikatakan {f:5:Beatrice}. `
 `...Karena, ketika penyihir itu memanggilnya lagi, nadanya terdengar sedikit lebih emosi daripada sebelumnya. `
@@ -645,11 +645,11 @@
 `Tidak bisakah kau berterima kasih kepadaku karena telah membawakan hari istirahatmu?" `
 `"furnitur mungkin akan bahagia ketika hari istirahat mereka tiba, `
 `tapi saya adalah manusia. `
-`Jadi saya tidak punya alasan untuk berterima kasih pada anda. `
-`...Hanya itu yang ingin anda katakan?" `
+`Jadi saya tidak punya alasan untuk berterima kasih pada Anda. `
+`...Hanya itu yang ingin Anda katakan?" `
 `"......Kau berencana menerima cincin George, kan? `
 `Jangan lupa bahwa jika kau melakukannya, aku akan membatalkan janji yang kubuat dengan Kanon, janji bahwa kau tidak akan dipilih menjadi tumbal." `
-`"Jika anda butuh yang lain, saya akan menyuruh orang lain datang. `
+`"Jika Anda butuh yang lain, saya akan menyuruh orang lain datang. `
 `Permisi." `
 `Sebuah selaan yang terang-terangan. `
 `Shannon masih belum menjawabnya. `
@@ -704,7 +704,7 @@
 `Bisakah kau tidak mengambil sebagian percakapan di luar konteks dan mengarang cerita?" `
 `"...Saus yang sangat lezat. `
 `Gohda-san, kau memang luar biasa." `
-`"Merupakan suatu kehormatan besar menerima pujian anda. `
+`"Merupakan suatu kehormatan besar menerima pujian Anda. `
 `Dan ini semua berkat bimbingan rutin Nyonya." `
 `"...Tidak, ini semua ide Gohda. `
 `Aku hanya mendengarkan resepnya dan menyetujuinya." `
@@ -738,9 +738,9 @@
 `...Aku yakin suamiku telah menjelaskannya di awal..." `
 `".........Maafkan aku. `
 `Bukan itu maksudku." `
-`...Reaksi Natsuhi seketika memberi tau Kyrie bahwa pengunjung tak dikenal ini juga tidak diketahui oleh Krauss dan istrinya. `
+`...Reaksi Natsuhi seketika memberi tahu Kyrie bahwa pengunjung tak dikenal ini juga tidak diketahui oleh Krauss dan istrinya. `
 `......Yang berarti... `
-`...Di atas papan catur di dalam pikiran Kyrie, dia bisa mendengar suara bidak-bidak yang beradu saat mereka mengatur ulang posisi mereka sendiri... `
+`...Di atas papan catur di dalam pikiran Kyrie, dia bisa mendengar suara Pieces yang beradu saat mereka mengatur ulang posisi mereka sendiri... `
 `"Apa maksudmu, kita kedatangan tamu?" `
 `Battler, yang duduk di sebelah Natsuhi, sepertinya telah mendengar kata-kata Kyrie tanpa menyalahartikannya. `
 `Berpikir bahwa aneh jika ada orang lain yang diundang ke Pertemuan Keluarga hari ini, dia angkat bicara dengan rasa tidak percaya. `
@@ -754,7 +754,7 @@
 `Tanggapan Gohda yang sangat anggun dan masuk akal itu memperjelas bagi semua orang bahwa orang ke-19, seorang pengunjung, memang ada... `
 `"Ruang VIP? Seorang tamu? `
 `...Apa...siapa yang sedang kau bicarakan?" `
-`Kata-kata Natsuhi menggemakan pertanyaan yang dipikirkan oleh semua orang yang tidak tau tentang kemunculan Penyihir Emas. `
+`Kata-kata Natsuhi menggemakan pertanyaan yang dipikirkan oleh semua orang yang tidak tahu tentang kemunculan Penyihir Emas. `
 `Untuk sesaat, Gohda kebingungan, benar-benar lengah oleh interogasi mendadak ini. `
 `...Ini adalah tamu yang telah diperlakukan dengan sangat hormat. `
 `Dia tidak membayangkan bahwa Krauss dan istrinya mungkin bahkan tidak tahu tentang dirinya. `
@@ -788,8 +788,8 @@
 `"Nii-san, `
 `mari kita perjelas hal ini. `
 `......Siapa dia? `
-`Pastinya kau tidak akan memberitahu kami bahwa itu benar-benar {f:5:Beatrice} dari lukisan itu, kan?" `
-`"Aku sama sekali tidak tau apa yang kalian bicarakan! `
+`Pastinya kau tidak akan memberi tahu kami bahwa itu benar-benar {f:5:Beatrice} dari lukisan itu, kan?" `
+`"Aku sama sekali tidak tahu apa yang kalian bicarakan! `
 `Gohda, kau benar-benar tidak sedang bercanda, kan?!" `
 `"S-saya, umm...... `
 `Saya hanya diperintah oleh Genji-san, umm...!" `
@@ -797,14 +797,14 @@
 `Sekarang juga!!" `
 `Ketika Natsuhi berteriak, Gohda bergegas lari ke lorong. `
 `Suara pintu yang didobrak terbuka menjadi percikan api yang tiba-tiba membuat meja makan itu memanas. `
-`"Jadi, kau bilang kau juga tidak tau apa-apa, Aniki? `
+`"Jadi, kau bilang kau juga tidak tahu apa-apa, Aniki? `
 `Siapa yang memanggilnya? `
 `Apakah itu Ayah?!" `
-`"...Aku tidak tau apa-apa tentang ini. `
+`"...Aku tidak tahu apa-apa tentang ini. `
 `Sepertinya kalian berpikir aku telah menarik tali di balik layar, tapi itu adalah kesalahpahaman besar." `
 `"Tenanglah, Krauss nii-san. `
 `Kita sudah melewati tahap saling berselisih. `
-`Jika kau bilang bahkan kaupun tidak tau orang misterius ini, maka ada sesuatu yang gila sedang terjadi...!" `
+`Jika kau bilang bahkan kaupun tidak tahu orang misterius ini, maka ada sesuatu yang gila sedang terjadi...!" `
 `"Hideyoshi-san, tidak bisakah kau lebih berhati-hati dengan kata-katamu? `
 `Suamiku tidak akan mengundang orang yang tidak perlu ke konferensi keluarga." `
 `"Jelas saja. `
@@ -820,7 +820,7 @@
 `Uu-uu-!" `
 `Ketegangan yang singkat itu pecah, dan Maria juga mulai membuat keributan. `
 `...Sekarang, ruangan itu benar-benar diliputi kekacauan. `
-`"Aku sama sekali tidak tau apa yang sedang terjadi... `
+`"Aku sama sekali tidak tahu apa yang sedang terjadi... `
 `Jadi apa artinya ini? `
 `Apakah ini berarti penyihir yang memberi Kakek emas itu muncul sebagai tamu istimewa tahun ini...?!" `
 `"Tapi...apakah itu benar...? `
@@ -886,9 +886,9 @@
 `Yang penting adalah dia benar-benar ada di dalam mansion ini sekarang dan tidak merasa ingin makan malam bersama kita." `
 `"Baiklah, mari kita tinjau kembali. `
 `...Saat ini, ada tamu lain di pulau ini, selain 18 orang bersama keluarga Ushiromiya. `
-`Dan ini adalah tamu yang bahkan Aniki dan Natsuhi-san tidak tau, kan?" `
-`"Aku tidak tau apa-apa...! `
-`Aku tidak tau apa yang kalian bicarakan...!" `
+`Dan ini adalah tamu yang bahkan Aniki dan Natsuhi-san tidak tahu, kan?" `
+`"Aku tidak tahu apa-apa...! `
+`Aku tidak tahu apa yang kalian bicarakan...!" `
 `"Diamlah untuk saat ini. `
 `Sakit kepalamu akan bertambah parah. `
 `...Seperti yang istriku katakan. `
@@ -898,10 +898,10 @@
 `Memanggilnya ke sini untuk pertemuan keluarga hari ini!" `
 `"Untuk pertemuan keluarga?! `
 `Lagi-lagi, kenapa?!" `
-`"Aku tidak tau soal itu! `
-`Aku menanyaimu karena kupikir kau mungkin tau!" `
+`"Aku tidak tahu soal itu! `
+`Aku menanyaimu karena kupikir kau mungkin tahu!" `
 `"Eva, bisakah kau hentikan?! `
-`Krauss nii-san sudah bilang dia tidak tau! `
+`Krauss nii-san sudah bilang dia tidak tahu! `
 `...Jadi inilah kesimpulan yang kita dapat. `
 `Ayah secara diam-diam mengundang penyihir dari lukisan itu sebagai tamu rahasia. `
 `Dan dia bertemu dengan Rosa-san dan Maria-chan, lalu kemudian Kyrie-san." `
@@ -1001,7 +1001,7 @@
 `"Ayo! Anak-anak, ke guesthouse! `
 `Gohda-san, maafkan aku, tapi bisakah kau membawakan porsi hidangan penutup anak-anak ke guesthouse?" `
 `"Hah... `
-`...Apakah itu yang anda inginkan...?" `
+`...Apakah itu yang Anda inginkan...?" `
 `Sepertinya Gohda tidak senang melihat makan malam yang telah ia siapkan dengan susah payah diinterupsi seperti ini. `
 `...Dia menatap Natsuhi seolah bertanya padanya apakah itu benar-benar tidak apa-apa. `
 `"Lakukan seperti yang dikatakan Rosa-san. `
@@ -1010,7 +1010,7 @@
 `Katakan pada pelayan yang lain untuk melakukan hal yang sama. `
 `Mengerti?" `
 `"B-Baik. `
-`Sesuai keinginan anda..." `
+`Sesuai keinginan Anda..." `
 `"Ayo, semuanya. `
 `Mari kita pergi? `
 `Maria-san, kau tidak boleh menyusahkan Ibumu lagi." `

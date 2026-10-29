@@ -10,7 +10,7 @@
 `...Apa yang harus kami lakukan?" `
 `"......Pulau ini telah terputus dari dunia nyata. `
 `Menelepon tidak ada gunanya." `
-`"Haruskah aku menyuruh mereka berhenti?" `
+`"Haruskah saya menyuruh mereka berhenti?" `
 `"...Sampai roletnya berhenti berputar, apa yang mereka lakukan untuk menghabiskan waktu itu terserah pada mereka. `
 `Biarkan mereka melakukan apa yang mereka mau." `
 `"......Ya pak." `
@@ -32,13 +32,13 @@
 `...Genji. `
 `Dan Shannon juga. `
 `Kamu telah melayaniku dengan baik sampai hari ini." `
-`"K-Kata-kata anda terlalu baik bagiku, `
+`"K-Kata-kata Anda terlalu baik bagiku, `
 `...tapi, umm......" `
 `"......kami adalah furnitur yang telah bersumpah akan melayani Tuan Besar. `
-`...Kami berdiri siap untuk melayani anda kapan pun. `
+`...Kami berdiri siap untuk melayani Anda kapan pun. `
 `...Sampai akhir." `
 `"...... `
-`............Aku ingin memberitahu kalian berdua... `
+`............Aku ingin memberi tahu kalian berdua... `
 `tentang segalanya. `
 `......Shannon. `
 `Aku akan menulis surat wasiat. `
@@ -84,7 +84,7 @@
 `...tidak ada lagi yang bisa didapatkan dengan tetap di sini. `
 `...Telepon mungkin tidak berfungsi, tapi besok, kapal akan datang, dan kita seharusnya bisa menghubungi polisi. `
 `Kita harus meninggalkan tempat ini bagaimana adanya untuk penyelidikan polisi." `
-`"...Aku setuju dengan Dokter Nanjo. `
+`"...Saya setuju dengan Dokter Nanjo. `
 `...Menetap di tempat seperti ini terlalu lama akan berdampak buruk bagi kesehatanmu. `
 `...Mari kita kembali dan membuat teh hitam..." `
 `"......Ya. `
@@ -127,9 +127,9 @@
 `Ketika pintu kapel ditutup, kami baru mengetahui tentang coretan menyeramkan itu. `
 `"Saat pertama kali menemukannya, ini sudah tergambar di sini. `
 `...Ini pasti dibuat oleh pelakunya..." `
-`"...Jadi, seandainya pelakunya adalah seorang penyihir, dan ini adalah lingkaran sihir untuk memanggil iblis atau semacamnya...?" `
+`"...Jadi, seandainya pelakunya adalah seorang penyihir, dan ini adalah Magic Circle untuk memanggil iblis atau semacamnya...?" `
 `"Kihihihihihihihihihihi... `
-`Ini adalah lingkaran sihir matahari ketujuh. `
+`Ini adalah Magic Circle matahari ketujuh. `
 `Apa kamu tidak tahu itu...? `
 `Kihihihihihihihihihihihihihihihi. `
 `Aduh." `
@@ -137,11 +137,11 @@
 `Bukankah aku selalu bilang jangan tertawa menyeramkan seperti itu?!!" `
 `"Maria, lanjutkan. `
 `...Apa artinya?" `
-`"Itu adalah lingkaran sihir untuk melepaskan diri dari ikatan fisik atau mental. `
+`"Itu adalah Magic Circle untuk melepaskan diri dari ikatan fisik atau mental. `
 `...Dan bagian yang tertulis di sekelilingnya berbunyi, "Tuhan telah membebaskanku dari rantai-rantaiku". `
 `Aku akan mempersembahkan kepadamu korban syukur, dan akan menyerukan nama Tuhan', dalam bahasa Ibrani." `
 `"...Korban syukur...? `
-`Jadi, mereka membunuh Ayah dan yang lainnya untuk dijadikan korban manusia bagi lingkaran sihir ini...?!" `
+`Jadi, mereka membunuh Ayah dan yang lainnya untuk dijadikan korban manusia bagi Magic Circle ini...?!" `
 `"Tenang, George-kun...! `
 `Ini adalah cara pelaku untuk memprovokasi kita. `
 `...Aku yakin ini tidak ada artinya. `
@@ -175,7 +175,7 @@
 `...Masalahnya sekarang... `
 `mengapa pelakunya melakukan semua hal ini..." `
 `"Dan itu membawa kita pada satu pertanyaan. `
-`...Apa arti dari tempat ini, tempat dimana kita menemukan keenam mayat itu?" `
+`...Apa arti dari tempat ini, tempat di mana kita menemukan keenam mayat itu?" `
 `"...Kapel ini... penting bagi Ayah. `
 `...Sejak aku kecil, aku diberi larangan yang ketat untuk tidak pernah memasukinya." `
 `"Uu-. `
@@ -299,7 +299,7 @@
 `Aku hanya bercanda, aku sedikit terganggu karena cerita ini mulai terdengar terlalu melodramatis. `
 `...Tapi tiba-tiba Bibi Rosa melompat ke arahku dengan wajah sangat serius. `
 `Wajahnya Bibi Rosa semakin pucat. `
-`...Dia menatap lingkaran sihir di pintu, lalu tangannya, bolak-balik, bolak-balik. `
+`...Dia menatap Magic Circle di pintu, lalu tangannya, bolak-balik, bolak-balik. `
 `"...A-Ada apa, Rosa-sama...?" `
 `"Hei, Gohda-san! `
 `Kunci kapel ini! `
@@ -327,7 +327,7 @@
 `"...Itu konyol. `
 `......Ini semakin aneh saja." `
 `"A-Apa maksudmu...? `
-`Aku gak mengerti apa yang kamu bicarakan..." `
+`Saya tidak mengerti apa yang Anda bicarakan..." `
 `"Aku juga. `
 `...Bisakah kamu jelaskan pada kami...?" `
 `...Kebingungan Gohda dan Nanjo jelas bukan karena mereka bodoh. `
@@ -347,10 +347,10 @@
 `"Tapi itu... benar-benar tidak masuk akal...!" `
 `"Kamu benar. `
 `......Maria menerima kunci unik dari seorang wanita yang mengaku penyihir kemarin siang. `
-`Dengan kata lain, sejak kemarin siang sampai pagi ini, saat Rosa-san membuka pintu, kapel ini adalah ruang tertutup." `
+`Dengan kata lain, sejak kemarin siang sampai pagi ini, saat Rosa-san membuka pintu, kapel ini adalah Locked Room." `
 `"......Bagaimana mereka bisa memasukkan enam orang itu ke sini, lalu membunuh mereka?!" `
 `Kematian enam orang itu benar-benar mengguncang kami. `
-`Awalnya, saat kami menemukan lingkaran sihir aneh itu dan sejarah kapel ini, kami sempat merasa sudah menemukan sebagian dari jawabannya. `
+`Awalnya, saat kami menemukan Magic Circle aneh itu dan sejarah kapel ini, kami sempat merasa sudah menemukan sebagian dari jawabannya. `
 `...Tapi ternyata semua itu sama sekali tidak seberapa! `
 `Sejak siang kemarin hingga pagi ini, kapel ini sepenuhnya tertutup. `
 `Tapi orang tua kami bersama dengan kami sampai tadi malam. `
@@ -358,7 +358,7 @@
 `Dan bagaimana mereka bisa menguncinya kembali?! `
 `"...Apa-apa maksudmu? `
 `...Lagi? `
-`Ruangan tertutup lagi?! `
+`Locked Room lagi?! `
 `Mau bilang kamu membukanya dengan kekuatan sihir?!! `
 `Jangan anggap aku bodoh!!" `
 `"Kalau kamu menuntut aku menunjukkan cara membuka kunci dengan kekuatanku, aku tidak keberatan. `
@@ -367,7 +367,7 @@
 `Kemenanganku angkan jelas saat semua teori manusia milikmu sudah kubantah habis!! `
 `Ayo, tunjukkan padaku bagaimana kamu bisa menghancurkan pertahananku? `
 `Cara manusia macam apa yang bisa melawannya, hah?" `
-`"Itu sama saja dengan ruangan tertutup sebelumnya. `
+`"Itu sama saja dengan Locked Room sebelumnya. `
 `...Informasinya tidak cukup!! `
 `Tidak mungkin bisa berpikir seperti ini! `
 `Seribu alasan bisa dibuat, seribu trik bisa berkerja!! `
@@ -384,23 +384,23 @@
 `Itu hanya akan menambah tekanan dari kompresor yang menghimpitmu! `
 `*kekeh*kekeh*kekeh*kekeh*kekeh*!!" `
 `"Oh, kalau begitu biar kujelaskan. `
-`Bahkan mustahil untuk memastikan ini memang ruangan tertutup sejak awal!! `
+`Bahkan mustahil untuk memastikan ini memang Locked Room sejak awal!! `
 `Kalau kita sudah bicara soal iblis, aku juga bisa ikut main." `
-`"...Bisa saja dibuktikan kalau ini {i:bukan't} ruangan tertutup. `
+`"...Bisa saja dibuktikan kalau ini {i:bukan't} Locked Room. `
 `Cukup tunjukkan bagaimana seseorang bisa keluar masuk, selesai sudah!" `
-`"Tapi mustahil membuktikan kalau ini {i:memang} ruangan tertutup!! `
+`"Tapi mustahil membuktikan kalau ini {i:memang} Locked Room!! `
 `Kamu takkan pernah bisa menolak adanya kemungkinan tak terbatas untuk masuk. `
-`Dengan kata lain, ini salah satu dari Devil Proofs!! `
-`Konsep ruangan tertutup itu sebenarnya sesuatu yang takkan pernah bisa dibuktikan!!" `
+`Dengan kata lain, ini salah satu dari Devil's Proof!! `
+`Konsep Locked Room itu sebenarnya sesuatu yang takkan pernah bisa dibuktikan!!" `
 `"Jadi, pertama kamu berhenti berpikir dengan alasan kurang informasi, sekarang ini. `
 `...Baiklah. `
 `Kalau itu langkahmu, aku terima. `
 `Lanjutkan." `
-`"Pertama-tama, sepertinya kamu mencoba mengklaim bahwa kapel ini ruangan tertutup. `
+`"Pertama-tama, sepertinya kamu mencoba mengklaim bahwa kapel ini Locked Room. `
 `...Barusan aku sudah berkeliling di dalamnya, dan memang tidak menemukan jalan masuk atau keluar selain pintu." `
-`"...Tapi itu {i:hanya berarti aku tidak menemukannya}. Itu bukan bukti ruangan terkunci!!" `
+`"...Tapi itu {i:hanya berarti aku tidak menemukannya}. Itu bukan bukti Locked Room!!" `
 `"Kalau ada "pintu rahasia" atau sesuatu yang tidak bisa kutemukan, premismu langsung hancur total!! `
-`Dengan kata lain, entah aku menemukannya atau tidak, kamu takkan pernah bisa menyangkal kemungkinan adanya cara X yang memungkinkan orang masuk ke ruangan tertutup ini!" `
+`Dengan kata lain, entah aku menemukannya atau tidak, kamu takkan pernah bisa menyangkal kemungkinan adanya cara X yang memungkinkan orang masuk ke Locked Room ini!" `
 `"Dan cara X itu bisa dilakukan tanpa sihir. `
 `Karena pada dasarnya itu "pintu rahasia"! `
 `Aku yakin di kapel ini ada pintu tersembunyi yang mustahil ditemukan. `
@@ -409,24 +409,24 @@
 `*kekeh*kekeh* Sungguh naif. `
 `Sudah kuduga. `
 `Kalau begitu, biar kubalas. `
-`..."Ruangan tertutup" dalam novel detektif buatan manusia selalu terasa konyol bagiku." `
+`..."Locked Room" dalam novel detektif buatan manusia selalu terasa konyol bagiku." `
 `"Kenapa? `
 `Karena mereka menggunakannya dengan cara yang salah. `
-`...Kalau ruangan tertutup muncul dalam novel detektif, apa kamu benar-benar percaya itu ruangan terkunci? `
+`...Kalau Locked Room muncul dalam novel detektif, apa kamu benar-benar percaya itu Locked Room? `
 `Kamu tidak percaya, kan?!" `
-`"{i:Cara apa yang dipakai supaya terlihat seperti ruangan terkunci}?! `
+`"{i:Cara apa yang dipakai supaya terlihat seperti Locked Room}?! `
 `Itu yang kamu pikirkan." `
-`"Dengan kata lain, tak pernah ada ruangan tertutup yang sebenarnya di seluruh kasus ruangan tertutup yang manusia ciptakan selama seratus tahun terakhir!!" `
+`"Dengan kata lain, tak pernah ada Locked Room yang sebenarnya di seluruh kasus Locked Room yang manusia ciptakan selama seratus tahun terakhir!!" `
 `"Oooh!! `
 `Jangan bilang begitu, nanti kamu akan diamuk oleh penggemar misteri! `
 `Christie mungkin gelisah di dalam kuburnya sekarang!" `
 `"Hmph!! `
 `Tapi aku berbeda. `
-`Akulah yang telah melahirkan ruangan tertutup sebenarnya! `
+`Akulah yang telah melahirkan Locked Room sebenarnya! `
 `Dan aku bisa membuktikannya. `
 `Kenapa? `
 `Karena aku adalah penyihir!!" `
-`"Untuk Devil Proof, kamu hanya perlu membawa seekor iblis pada seseorang agar terbukti mereka ada, bukan? `
+`"Untuk Devil's Proof, kamu hanya perlu membawa seekor iblis pada seseorang agar terbukti mereka ada, bukan? `
 `Kebetulan aku ini penyihir, iblis adalah sahabatku, dan aku bisa memanggil mereka sebanyak yang kamu mau!!" `
 `"Kendengarannya bagus!! `
 `"Ayah dan yang lain masuk kapel lewat pintu rahasia, atau mayat mereka dibawa lewat situ"! `
@@ -458,7 +458,7 @@
 `"Peraturan baru?! `
 `...Aku yakin itu sesuatu yang akan menguntungkanmu, kan?!" `
 `"Tentu saja tidak. `
-`Aku justru akan memberimu sesuatu yang selalu di inginkan orang sepertimu. `
+`Aku justru akan memberimu sesuatu yang selalu diinginkan orang sepertimu. `
 `Alasan kenapa kamu selalu berhenti berpikir dan mengeluh...adalah karena "kurangnya informasi"! `
 `Dan setelah kamu diberi informasi, kamu malah mulai meragukan kebenarannya dengan alasan "menolak sumbernya"!" `
 `"Bukankah itu praktis sekali? `
@@ -497,7 +497,7 @@
 `"Kalau begitu, aku akan ulang juga perkataanku. `
 `"{p:1:Entah hidup maupun mati, `
 `keenam orang itu pasti masuk lewat pintu}"!" `
-`".........A-Apakah ada bukti? `" `
+`".........A-Apakah ada bukti? " `
 `"Berhenti! `
 `Aku akan melengkapi aturannya." `
 `"...Kalau aku berbicara kebenaran, aku akan mengatakannya dengan red, `
@@ -516,7 +516,7 @@
 `"Jadi, apakah kita akan lanjut lagi? `
 `Keenam orang itu pasti masuk lewat pintu. `
 `Aku membukanya dengan sihir. `
-`...Bagaimana kamu akan membantah sihir ini, ruangan tertutup ini?!" `
+`...Bagaimana kamu akan membantah sihir ini, Locked Room ini?!" `
 `"...K-Kuncinya! `
 `Genji-san dan yang lain bilang hanya ada satu kunci, tapi itu mustahil dibuktikan! `
 `Pelakunya pasti membuat kunci duplikat diam-diam...!" `
@@ -569,7 +569,7 @@
 `"Itu hal yang takkan pernah terjadi...! `
 `Entah aku yang menyerah, atau kamu yang menyerah!! `
 `Tak ada jalan lain!! `
-`Kemana keberanianmu saat bilang ini akan jadi penyiksaan bagi kita berdua?!" `
+`Ke mana keberanianmu saat bilang ini akan jadi penyiksaan bagi kita berdua?!" `
 `"Hey, hey, hey, sungguh mengecewakan, sungguh mengecewakan, `
 `bukankah begitu, Ushiromiya Battleeeeeeeeeeer...????" `
 `Sialaaaaaaaaaaaan, apa yang harus kulakukan, apa yang harus kulakukan?!! `
@@ -613,12 +613,12 @@
 `"Silakan dicoba." `
 `"Selama ini, aku hanya terfokus memikirkan cara mereka masuk ke kapel yang terkunci... `
 `......Cara berpikir itu sia-sia. `
-`...Aaah, sia-sia, semuanya sia-sia.. `
+`...Aaah, sia-sia, semuanya sia-sia... `
 `...Balikkan papan caturnya." `
 `"......Benar. `
 `Cara berpikirku terbalik. `
 `...Seharusnya begini caraku berpikir. `
-`......Bagaimana kapel, yang tadinya tidak terkunci, dibuat seolah-olah menjadi ruang tertutup?" `
+`......Bagaimana kapel, yang tadinya tidak terkunci, dibuat seolah-olah menjadi Locked Room?" `
 `"Ini dia. `
 `...Teknik berpikir yang diciptakan manusia selama seabad ini. `
 `Silakan coba, *kekeh*kekeh*!!" `
@@ -634,7 +634,7 @@
 `Cobalah dan langsung ke intinya." `
 `"Begini. `
 `...Kita semua berasumsi kunci itu tidak digunakan sejak kemarin siang.. `
-`Jadi, kita menganggap tempat ini sudah menjadi ruang tertutup sejak kemarin siang sampai pagi ini!" `
+`Jadi, kita menganggap tempat ini sudah menjadi Locked Room sejak kemarin siang sampai pagi ini!" `
 `"Aku mau kamu katakan bahwa asumsi kita itu adalah fakta yang tak terbantahkan." `
 `"Menarik. `
 `...Jadi kamu mengalihkan logikamu bukan ke pintu, tapi ke kuncinya." `
@@ -710,9 +710,9 @@
 `"......Tapi! `
 `Maria tidak mengawasi tas itu sepenuhnya! `
 `Tidak perlu sihir. `
-`Ini trik ruang tertutup yang bisa dilakukan oleh manusia!" `
+`Ini trik Locked Room yang bisa dilakukan oleh manusia!" `
 `"Pelaku manusia itu memberikan kuncinya pada Maria, `
-`dan dengan membuat Bibi Rosa menggunakannya keesokan paginya, dia menciptakan ilusi seolah-olah ada ruang tertutup selama rentang waktu itu." `
+`dan dengan membuat Bibi Rosa menggunakannya keesokan paginya, dia menciptakan ilusi seolah-olah ada Locked Room selama rentang waktu itu." `
 `"Kamu tidak bisa menyangkal kemungkinan bahwa selama ini, pelaku mengambil kunci dari tas Maria, menggunakannya, `
 `lalu mengembalikannya sebelum pagi!!" `
 `"Bisa kamu katakan dalam Red Truth?! `
@@ -772,7 +772,7 @@
 `"{i:Tapi aku menolak}!! `
 `Syarat kemenanganku adalah menyangkal keberadaan penyihir. `
 `Aku membuktikan bahwa kejahatan mustahil yang kamu sebut sihir ini sebenarnya bisa dilakukan oleh manusia!!" `
-`"Aku sudah menghancurkan ruang tertutupmu dengan cara yang mungkin dilakukan manusia. `
+`"Aku sudah menghancurkan Locked Room-mu dengan cara yang mungkin dilakukan manusia. `
 `Tapi, aku tidak akan menyelidiki siapa pelakunya." `
 `"Karena aku percaya pada manusia!! `
 `Karena aku sama sekali tidak mau menerima ada seseorang di antara kita yang tega mencuri kunci dari Maria, menggunakannya, dan melakukan hal sekeji itu!!" `

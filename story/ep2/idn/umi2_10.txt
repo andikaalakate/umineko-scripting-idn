@@ -31,20 +31,20 @@
 `Tidak ada jawaban. `
 `...Jessica meraih kenop pintu tanpa ragu, tapi dia merasakan perlawanan dari kuncinya. `
 `Dia berbalik untuk melihat kedua pelayan itu dan berkata. `
-`"Dengan master key bisa membukanya, kan?! `
+`"Dengan Master Key bisa membukanya, kan?! `
 `Pakai itu!!" `
 `"Nona...! `
 `Itu akan sangat tidak sopan..!!" `
 `Meskipun Gohda bingung, dia masih mencoba menenangkan kemarahan Jessica. `
-`...Namun setelah lama menundukkan kepala dalam diam, Kanon akhirnya mengeluarkan sebuah master key dari saku jaketnya. `
+`...Namun setelah lama menundukkan kepala dalam diam, Kanon akhirnya mengeluarkan sebuah Master Key dari saku jaketnya. `
 `"Kanon-san...! `
-`Apa anda yakin?!" `
+`Apa Anda yakin?!" `
 `"...Ya, saya sepenuhnya sadar akan tidak sopan jika dia memang ada di sana. `
 `......Bagaimanapun juga, `
 `...jika {f:5:Beatrice} tidak ada hubungannya dengan insiden itu, yang perlu dia lakukan hanyalah memberi penjelasan yang memuaskan." `
 `"...I-Itu benar, tepat sekali!! `
 `Pinjamkan itu padaku!" `
-`Jessica merebut master key dari tangan Kanon dan dengan kasar memasukkannya ke lubang kunci `
+`Jessica merebut Master Key dari tangan Kanon dan dengan kasar memasukkannya ke lubang kunci `
 `...Seketika, terdengar suara kecil, dan dia merasakan kuncinya berbunyi klik. `
 `Lalu, tanpa meminta izin, dia langsung membanting pintu itu terbuka. `
 `"{f:5:Beatrice}!! `
@@ -111,7 +111,7 @@
 `Penyihir adalah tipe orang yang seperti itu. `
 `...Dia mengejek kesialan orang lain, menjadikannya hiburan untuk mengusir kebosanan ribuan tahun...! `
 `"Serahkan itu pada saya...! `
-`Saya bilang anda bisa melukai diri anda sendiri...! `
+`Saya bilang Anda bisa melukai diri Anda sendiri...! `
 `......Nnnnng, ...nnnnggg!!" `
 `"Kubilang lepaskan aku!! `
 `Sialaaaaaan, sialaaaaaan!! `
@@ -168,7 +168,7 @@
 `......Gohda, yang terpaut jauh dalam usia dengannya, ...mungkin tidak bisa merasakan air mata di dalam hati Jessica. `
 `...Kanon, yang menyadari hal itu, haruslah menjadi orang yang mendukungnya. `
 `"K-Kanon-san, `
-`......apa anda yakin...?" `
+`......apa Anda yakin...?" `
 `"......Saya yakin Nona butuh waktu untuk menangis sekarang. `
 `......Mengingat dia melihat orang tuanya terbunuh seperti itu..." `
 `"............ `
@@ -394,7 +394,7 @@
 `"...K-Kau, `
 `...B-{f:5:Beatrice}...!!" `
 `"Tolong, mundurlah. `
-`...Saya akan melindungi anda, Nona...!" `
+`...Saya akan melindungi Anda, Nona...!" `
 `"Ketika putri dan ksatria bersatu, tak dapat dihindari bahwa penyihir akan muncul. `
 `...Ya, kenapa kau tidak menunjukkan padaku seberapa besar kekuatan yang bisa dihasilkan oleh furnitur Kinzo?" `
 `Dia menjentikkan jarinya dengan suara yang melengking. `
@@ -508,7 +508,7 @@
 `Jadi tidak terdengar suara tubuhnya itu membentur tanah. `
 `Bahkan mereka yang tak mampu memahami pertarungan ini...pasti bisa menyadari betapa luar biasanya Kanon. `
 `"...Hmph. `
-`Jadi, ia tak mampu menang melawan bidak buatan tangan. `
+`Jadi, ia tak mampu menang melawan Piece buatan tangan. `
 `...Tampaknya kau tidak semenyedihkan itu." `
 `"Kau selanjutnya, ......{f:5:Beatriiiiiiiiiiiiiiice}!!" `
 `Pada saat pedang Kanon membelah wujud sang penyihir secara diagonal seperti pisau menembus mentega, tubuhnya berubah menjadi emas dan meledak. `
@@ -566,8 +566,8 @@
 `"...A-Ada lagi orang aneh yang muncul..." `
 `"............Ngg..." `
 `Kanon memahaminya dalam sekejap. `
-`...Wajah kambing yang muncul barusan ternyata hanyalah bidak semata bagi penyihir itu. `
-`Namun, furnitur yang baru dipanggil ini adalah bidak dengan nilai yang jauh berbeda. `
+`...Wajah kambing yang muncul barusan ternyata hanyalah Piece semata bagi penyihir itu. `
+`Namun, furnitur yang baru dipanggil ini adalah Piece dengan nilai yang jauh berbeda. `
 `"...Wow, aku sangat beruntung diberi mangsa yang begitu luar biasa. `
 `......*cekikikan*cekikikan*cekikikan* Kau takut? `
 `Lucunya. `
@@ -632,7 +632,7 @@
 `Suara burung pelatuk memenuhi seluruh ruangan, `
 `...dan bahkan sebelum ia sempat berkedip, `
 `...itu sudah tepat menancap di tengah dadanya... `
-`Dalam catur, ketika kamu mengambil sebuah bidak, aturannya menyatakan bahwa bidak lawan tidak mungkin dapat mempertahankan diri. `
+`Dalam catur, ketika kamu mengambil sebuah Piece, aturannya menyatakan bahwa Piece lawan tidak mungkin dapat mempertahankan diri. `
 `Jadi hasil ini sudah jelas, sesuai dengan aturan. `
 `Kanon jatuh berlutut... `
 `dan, ia meminta maaf. `
