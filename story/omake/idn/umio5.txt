@@ -4,16 +4,16 @@
 `"............Siapa itu?" `
 `"......Oh, itu Penyihir Emas, {f:5:Beatrice}-sama." `
 `".........Selamat pagi semuanya. `
-`.........Oh, ......lingkaran sihir yang indah sekali." `
+`.........Oh, ......Magic Circle yang indah sekali." `
 `"Lihatlah... `
-`...sungai sweetfish, mengalir melalui rumah lamaku tercinta......?" `
+`...sungai sweetfish, mengalir melalui kampung halamanku tercinta dahulu......?" `
 `"Aku mengerti.........epitafnya..." `
 `"Tahukah kau? `
 `Dalam novel misteri, mereka menyebut hal-hal seperti pembunuhan epitaf ini sebagai "pembunuhan plotline". `
-`"......Yang dibutuhkan hanyalah keberadaan lingkaran sihir ini, `
+`"......Yang dibutuhkan hanyalah keberadaan Magic Circle ini, `
 `dan deduksi seperti ini menjadi sepele bagi Furudo Erika. `
 `"......?! Krauss-sama! Rantai di ruangan ini juga terpasang...!" `
-`"Sebuah ruangan terkunci. `
+`"Sebuah Locked Room. `
 `.........<Bagus>. `
 `"Jadi apakah ini benar-benar.........perbuatan {f:5:Beatrice}-sama......?" `
 `"Memang. `
@@ -28,9 +28,9 @@
 `"Ya, mari kita lakukan. `
 `Dlanooooooooooor!!" `
 `"{p:1:Aku tidak akan membiarkan pintu tersembunyi ada di {f:5:ruangan} ini.}" `
-`"{p:2:Misalkan ada metode X yang bisa membawa seseorang ke lantai dua rumah tamu tanpa melewati ruang tunggu!} `
+`"{p:2:Misalkan ada metode X yang bisa membawa seseorang ke lantai dua guesthouse tanpa melewati ruang tunggu!} `
 `"Karena ini adalah genre misteri. `
-`{p:1:Knox ke-3: Dilarang adanya lorong rahasia.} `
+`{p:1:Hukum ke-3 Knox: Dilarang adanya lorong rahasia.} `
 `"{p:1:Sia-sia saja.} `
 `".........Kau pikir kau sudah menjebakku hanya dengan ini?" `
 `"Tuan-tuan yang terhormat, izinkan saya memberi tahu hal berikut. `

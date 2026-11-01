@@ -1,12 +1,12 @@
 `Hmm...`
-` Sepertinya benar-benar tidak ada apapun disini.`
+` Sepertinya benar-benar tidak ada apapun di sini.`
 ` ......Di semua tempat.`
 `Hujan ini semakin deras.`
 ` Lebih baik aku kembali ke Mansion...`
 `.....................?`
 `Huh?`
 ` Apa itu...?`
-`"Peluru emas penembus lapis baja berdaya ledak tinggi {p:41:{f:5:golden bullets}}. `
+`"Peluru penembus zirah berdaya ledak tinggi {p:41:{f:5:peluru emas}}. `
 `{n}Mereka menodai sains, tetapi efektif untuk membuat kelinci berbumbu merica. `
 `{n}Gunakan mainan ini dengan cerdas saat dibutuhkan"... `
 `Aku bisa memikirkan kegunaan untuk ini. `

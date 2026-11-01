@@ -1,14 +1,14 @@
 `{p:7:Disclaimer: Ini hanyalah tes performa (=} `
 `"......Bangkitlah, para pelayan kambing." `
 `"........................" `
-`"Bangkitlah, Tujuh Tombak Purgatorium." `
+`"Bangkitlah, Tujuh Pasak Api Penyucian." `
 `""""""Kyahhahahahahahahaha{0}ha{0}ha{0}ha{0}ha!!""""""" `
 `"Bangkitlah, furnitur yang layak untukku...!! `
 `Bukan furnitur murahan itu, yang jauh lebih kuat! `
 `Yang kejam!! `
 `Ahhaha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}hahyahhyahhya!!!" `
-`"Chiester{ruby:four‐one‐zero:410}. Di sini." `
-`"Chiester{ruby:forty‐five:45}. Di sini." `
+`"Chiester{ruby:empat-satu-nol:410}. Di sini." `
+`"Chiester{ruby:empat-lima:45}. Di sini." `
 `{p:24:———}{p:22:{a:c:Pilih karaktermu}{p:24:———}{n}} `
 `"Jangan remehkan generasi yang mencintai western, mengerti?! `
 `Bocah-bocah nggak tahu apa-apa soal keanggunan senapan lever‐action." `

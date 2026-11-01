@@ -6,7 +6,7 @@
 `Setiap cerita pada akhirnya akan mencapai akhirnya, dan kini kita telah sampai di titik di mana hanya masalah waktu sebelum kata-kata ini membawa kita ke halaman terakhir epilog. `
 `Memulai dengan alasan itu membosankan, `
 `tapi kami tetap ingin meminta maaf karena merilis omake lagi setelah berjanji di Rondo untuk tidak melakukannya lagi. `
-`Juga, kebenaran merah: `
+`Juga, Red Truth: `
 `{p:1:kami tidak melewatkan tenggat internal kami lebih dari...} `
 `{n}Kihihihihihi. Tidak akan diberitahu. `
 `Begitu cerita ini tersedia untuk publik, berapa lama prosesnya tidak lagi penting. `
@@ -35,7 +35,7 @@
 `Itulah pertanyaan yang terus kami ajukan, dan tujuan kami untuk memberi pengalaman sedekat mungkin dengan versi asli disertai sedikit peningkatan yang bisa kami berikan. `
 `Sayangnya, kami harus mengulanginya lagi, tapi kami terus berjuang melawan musuh selama proses pengembangan. `
 `Musuh ini bernama sensor yang memotong beberapa dialog, referensi, dan bagian cerita. `
-`Dimana narasi memungkinkan, kami mengembalikan dialog asli. Dimana rekaman asli masih ada di disk, kami mengkatalogkan dan memasukkannya kembali. `
+`Di mana narasi memungkinkan, kami mengembalikan dialog asli. Di mana rekaman asli masih ada di disk, kami mengkatalogkan dan memasukkannya kembali. `
 `Terkadang kami menambahkan entri grimoire. `
 `Kami tidak bangga dengan kualitas pekerjaan audio kami, tapi pada akhirnya kami sebagian besar berhasil mengembalikan asal-usul anak Kinzo di Episode 7, dan juga mengembalikan kekecewaan Battler di akhir Episode 2. `
 `Jika Anda memperhatikan adegan dengan sungguh-sungguh, selalu ada yang terlihat. `
@@ -55,7 +55,7 @@
 `a. Kanon masih hidup saat permainan dihentikan.{n}b. Kanon mati di senja pertama.{n}c. Kanon mati di senja kedua. `
 `Jawaban yang benar adalah "c. Kanon mati di senja kedua". `
 `{n}Namun, jika Anda melihat gulungan akhir di PlayStation, Anda akan melihat bahwa ia dianggap mati di senja pertama. `
-`Setidaknya mereka membunuhnya :) `
+`Setidaknya mereka membunuhnya:) `
 `Sekarang dengan rilis gabungan yang diumumkan untuk konsol generasi berikutnya, kami berharap dua hal. `
 `{n}Bahwa setidaknya beberapa masalah diperbaiki. `
 `{n}Bahwa tim baru melanjutkan pekerjaan kami dengan konten yang dirilis. `
