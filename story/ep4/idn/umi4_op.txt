@@ -104,9 +104,9 @@
 ` Dengan kepalanya yang masih menunduk, sang penyihir itu mengepalkan tangannya... `
 ` ...Kepalan itu gemetar ringan. `
 ` "Kau berbaring di atas kasur mulai 3 Oktober, 1986. `
-` Dan papan permainan Beato tersegel mulai tanggal 4 Oktober. `
+` Dan Game Board Beato tersegel mulai tanggal 4 Oktober. `
 ` ...Kau tidak diberi kesempatan untuk menghindar dari sakit. `
-` ...Dengan kata lain, umumnya sangat mustahil bagimu untuk memasuki papan permainan." `
+` ...Dengan kata lain, umumnya sangat mustahil bagimu untuk memasuki Game Board." `
 ` "Terima kasih atas hinaannya. `
 ` ...Aku tahu. `
 ` ...Hanya dengan melihat Ayah, Ibu, `
@@ -125,7 +125,7 @@
 ` "Aku senang mendengarnya. `
 ` ...Mari, kita ikuti mereka. `
 ` Menuju Rokkenjima. `
-` Seluruh bidak telah berkumpul. `
+` Seluruh Piece telah berkumpul. `
 ` ...Tirai akan dibuka pada permainan keempat. `
 ` Pada saat itu, Beato dan Battler akan duduk." `
 ` "......Menuju Rokkenjima...... `

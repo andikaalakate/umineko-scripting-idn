@@ -56,7 +56,7 @@
 `...Rosa tidak tahu apa yang terjadi. `
 `Namun, cukup raut wajah anak kecil itu... `
 `berisi kebenaran dibandingkan seratus kata dari orang dewasa. `
-`Dia tidak tau apa yang terjadi, walau begitu, dia berlari dengannya... `
+`Dia tidak tahu apa yang terjadi, walau begitu, dia berlari dengannya... `
 `Tapi ini adalah dunia kegelapan yang satu-satunya bisa terlihat hanyalah wujud mereka sendiri. `
 `Dia merasa tidak seperti berjalan maju. `
 `...Walau dia berlari, dia tidak bisa merasakan hembusan angin. `
@@ -78,7 +78,7 @@
 `Maaf...’ `
 `Kali ini aku merasa permintaan maaf anak ini menyebabkan rasa sakit di dahiku . `
 `......Siapa...anak ini...? `
-`Aku tau tidak ada niat jahat darinya, `
+`Aku tahu tidak ada niat jahat darinya, `
 `...tapi ketika aku berada di dekatnya, `
 `...kepalaku sakit... `
 `‘...Kamu gak papa...? `
@@ -245,7 +245,7 @@
 `Aku tidak salah apa-apa!! `
 `Ini bukan salahku, kan Mama!! `
 `Salah Mama!!" `
-`"Mama tidak ingin bermain denganku, tapi Sakutaro ingin! `
+`"Mama tidak ingin bermain denganku, tapi Sakutarou ingin! `
 `Dia bahkan membacakan buku, menonton TV dan makan denganku!! `
 `Dia sosok yang jauh, jauh lebih baik dibandingkan Mama!!!" `
 `"...A-Aku juga tidak ingin seperti ini...! `
@@ -264,7 +264,7 @@
 `Apakah dia bersalah...atau tidak?!?!" `
 `"Aku tidak memaafkannya!! `
 `Mama bersalah!! `
-`Takdir Mama akan berakhir sama seperti Sakutaro...!! `
+`Takdir Mama akan berakhir sama seperti Sakutarou...!! `
 `Serang Mama...mulai dari lehernya... `
 `dan cabik-cabik, sehingga kita bisa melihat kapas di dalam tubuhnya!!" `
 `...Mata Maria bersinar berwarna biru. `
@@ -439,7 +439,7 @@
 `Dia bilang dia akan membangun keluarga yang harmonis denganku, ...tapi dia menipuku, ...dan menghilang selamanya...!!" `
 `"Hanya kamu yang tersisa. `
 `Tidak ada kenangan atau cinta yang tersisa!! `
-`Kemana laki-laki itu pergi? `
+`Ke mana laki-laki itu pergi? `
 `Hari-hariku dengannya mungkin hanyalah sebuah kenangan baginya...dan akhirnya bertemu dengan wanita yang baru. `
 `Dan di kesempatan itu, dia akhirnya membangun keluarga yang harmonis...!! `
 `Dan bagaimana denganku?! `
@@ -457,7 +457,7 @@
 `Mati, menghilanglah, aku membencimu sejak kamu lahir!! `
 `Sejak berada di rahimku aku telah membencimu!!! `
 `Aku sudah berusaha sebaik mungkin untuk menjadi ibu yang baik sehingga aku bisa diterima oleh orang di luar sana. `
-`Ya, aku telah berusah sebaik mugnkin!!" `
+`"Ya, aku sudah berusaha sebaik mungkin!!`
 `"Saat aku melihat wanita segenerasiku yang dipuji karena masih belum menikah, terkadang menjalani hidupnya dengan bersenang-senang dan bermesraan, `
 `Sedangkan aku terjebak untuk menjadi seorang Ibu dan Wanita...!! `
 `Siapa yang akan mengapresiasi usahaku?! `
@@ -487,7 +487,7 @@
 `Maria masih terdiam... `
 `Jika ucapan itu adalah pisau, `
 `...Tubuh Maria mungkin berlumuran dengan darah. `
-`Bahkan setelah mendapatkan kekuatan penyihir dan membalaskan dendam Sakutaro, `
+`Bahkan setelah mendapatkan kekuatan penyihir dan membalaskan dendam Sakutarou, `
 `...dia tidak bisa menahan hinaan dari ibunya... `
 `"............Ma.........ma.................. `
 `...Uuuwau... `
@@ -595,7 +595,7 @@
 `suara daging dan tulang yang hancur terdengar jelas, yang akan membuat siapapun menutup telinga mereka... `
 `Setiap kali, {f:5:Beatrice} menghidupkan Rosa. `
 `Dia membawanya kembali ke dunia yang penuh penyiksaan tanpa akhir, bahkan kematian sendiri tidak bisa menghindarinya. `
-`Ini adalah neraka terdalam, yang bisa diciptakan oleh Penyihir Tak Terbatas {f:5:Beatrice}. `
+`Ini adalah neraka terdalam, yang bisa diciptakan oleh Penyihir Tanpa Akhir {f:5:Beatrice}. `
 `Namun, dunia ini tidak akan berakhir bukan karena keinginan {f:5:Beatrice} sendiri. `
 `...Melainkan karena setiap kali Rosa menjadi gumpalan daging, dia menanyakan hal yang sama pada Maria. `
 `*kekeh*kekeh*! `
@@ -603,7 +603,7 @@
 `Apakah rasa kebencian pada ibumu sudah bisa termaafkan?!" `
 `"Bagaimana bisa aku memaafkannya, bagaimana?!! `
 `Aku tidak memaafkannya, tidak!! `
-`Aku akan membuatmu merasaka semua penderitaanku...!! `
+`Aku akan membuatmu merasakan semua penderitaanku...!! `
 `Sampai kamu mengerti...!! `
 `Ini masih belum cukup, belum cukup...!! `
 `Penderitaan sejak aku lahir, bahkan sebelum aku lahir...!! `
@@ -672,7 +672,7 @@
 `Tapi jika mainan bisa diperbaiki, aku ingin menghancurkannya terus menerus!! `
 `Kihhihihihihihihihihihihi!! `
 `Hihihihihihi, hihi......" `
-`"...Tapi......Sakutaro tidak bisa diperbaiki. `
+`"...Tapi......Sakutarou tidak bisa diperbaiki. `
 `...Dia tidak bisa diperbaiki...... `
 `......Karena Mama yang membuatnya, `
 `...Mama yang melahirkannya, `

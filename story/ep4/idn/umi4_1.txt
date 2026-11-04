@@ -1,483 +1,483 @@
-` "Selamat Nyoya.`
-` Wah, wah, sepertin anda sedang dalam suasana yang baik. `
-` Sepertinya anda telah mengalami kebangkitan yang menyenangkan." `
-` "Apa maksudmu kebangkitan yang meneangkan...?!`
-` Aku sangat bersemangat hingga tak bisa tidur.`
-` Lagipula, tirai permainan eempat yang sangat-sangat menyenangkan akan segera dibuka...!" `
-` Sepertinya dia sangat bersemangat hingga tidak bisa tidur. `
-` Apakah dia sama sekali tidak menunjukkan tanda-tanda kelelahan karena dia masih muda, atau karena dia memiliki pikiran seperti anak kecil? `
-` Ronove memilih untuk tidak mengatakannya secara langsung, dan malah tertawa “pu ku ku”. `
-` "Kali ini, aku benar-benar membuat Battler kelelahan habis-habisan! `
-` Ah, ekspresi wajahnya saat dia seperti “Kau menipuku”! `
-` Sangat menyedihkan! `
-` Meski begitu, apakah pria itu masih murung?" `
-` "Murung...?" `
-` "Hmm, ya, begitulah. `
-` ...Bukankah pria itu terlalu mudah percaya untuk usianya?"`
-` "Sepertinya begitu. `
-` Anda bisa menyebut itu sebagai daya tariknya. `
-` Pu ku ku..." `
-` "\*terkekeh-kekeh\*! `
-` Benar kan? Benar kan? `
-` Ya, meski begitu. `
-` Bukankah dia benar-benar tertipu di momen terakhir?" `
-` "Ya, benar-benar tertipu. `
-` ...Anda telah menodai kemurnian seseorang yang belum pernah dibohongi sejak kelahirannya, serta kemurniannya yang seperti kuncup mawar, semuanya sesuai dengan keinginan anda. `
-` ......Bahkan kegembiraan berlari melintasi ladang yang tertutup salju baru yang indah pada pagi musim dingin dan menginjak-injaknya sepenuhnya pun tidak akan pernah bisa dibandingkan."`
-` "Bukankah anda telah mengambil hati yang murni dari Battler-sama,`
-` dan dengan cara yang mendebarkan, indah, kejam, tanpa belas kasihan, tidak beradab, anda melakukannya secara berlebihan...?`
-` anda juga menghinanya hingga tingkat tertinggi, cukup untuk membuat seseorang merasa tidak nyaman.`
-` Sebagian besar orang akan hancur setelah mengalami hal seperti itu.`
-` Pukukukuku, hingga mereka tidak ingin melihat wajah anda lagi."`
-` "A-Aku tahu itu...!`
-` Aku juga...umm...berpikir jika dia terlalu kecewa untuk bergabung ke dalam permainan,`
-` meskipun permainan keempat akan segera dimulai, itu akan sangat menyebalkan,`
-` jadi aku menghampirimu, berpikir bahwa lebih baik menyiapkan langkah pencegahan untuk kasus itu sebelumnya...!"`
-` "Hmmmm...`
-` Dalam hal itu, mungkin memang sebaiknya menyiapkan langkah pencegahan.`
-` Saya sedih harus mengatakan bahwa strategi “Angin Utara dan Matahari” Anda membuat Battler-sama cukup terkejut."`
-` "H-Hoh...`
-` ...Terkejut? Seberapa parah...?" `
-` Beato menurunkan suaranya sedikit, bertanya dengan ragu.`
-` Ronove mengikutinya...dan menurunkan suara dengan cara yang sama.`
-` "...Sejujurnya, dia telah berlutut dan memegang lututnya selama beberapa waktu.`
-` Saya telah berbicara padanya beberapa kali, tetapi dia tidak membalasnya.`
-` Saya juga membawakannya beberapa makanan, tetapi dia tidak pernah menyentuhnya."`
-` "...I-Itu sedikit...merepotkan...`
-` Apakah dia benar-benar murung...?"`
-` "Pukukukuku.`
-` Itu hal yang wajar.`
-` ...Lagipula, anda`
-` {nobreak:me`
-` nu`
-` suk}`
-` nya dengan sangat tepat.`
-` “Itu akan membuat siapa pun menjadi pembenci manusia.”`
-` "Hoh, ketidakpercayaan terhadap manusia? Sungguh memuaskan!`
-` Biarkan dia menyerah pada manusia dan mempercayai penyihir, wahahaha...`
-` ......O-Oh,`
-` \*uhuk-uhuk\*.`
-` Maaf, aku seharusnya tidak bermain-main."`
-` Beato mencoba menganggapnya sebagai candaan, tetapi situasinya menjadi cukup serius, membuatnya sadar dan menyembunyikan tawanya.`
-` "...Apakah ini benar-benar serius...?`
-` Apakah kita perlu menunggu sedikit lebih lama sebelum memulai permainan keempat...?"`
-` "Tamu Lady {f:5:Bernkastel} akan segera datang,`
-` lebih baik sesegera mungkin permainan keempat dimulai.`
-` Bagaimanapun, mungkin anda perlu menunjukkan sedikit kepedulian kepada perasaan Battler, Nyonya."`
-` "Kepedulian?!`
-` Aku?!`
-` Bagaimana caraku melakukannya...?!`
-` Dia sedang murung, jadi...`
-` i-itu benar, haruskah aku menghiburnya?!"`
-` "Disaat hati seseorang sedang tertutup dan gelap, berinteraksi dengannya menggunakan tata krama yang buruk tidak akan menghasilkan apapun.`
-` atu-satunya cara ialah dengan menyinarinya dengan cahaya yang lebih kuat dari kegelapan."`
-` "Sialaaaaaaaaaan, cukup hentikaaaaan...!!!"`
-` "Kya-hhahaha!!`
-` Battler-kuuun, ayo kesiniiii!`
-` Croissant panggang buatan Ronove-sama akan terbuang sia-sia jika tidak dimakan!`
-` Bagaimana jika aku yang menikmatinya?"`
-` Perut Battler secara tidak sengaja bergetar aroma dari croissant.`
-` Piring sarapannya kosong, tetapi Battler belum makan apapun.`
-` ...Mahkluk terakus dari Tujuh Saudari Api Penyucian,`
-` Beelzebub yang telah menunggu Ronove keluar, kemudian datang untuk merebut makanan tersebut.`
-` Battler mengetahui hal itu. Sejak saat itu, mereka selalu saja berisik.`
-` Meskipun Beelzebub segera mengembalikannya atau memasukkannya ke dalam mulutnya,`
-` dia sengaja berlari-lari mengelilinginya, mempermainkan Battler.`
-` "Kembalkan sarapanku!!`
-` Jika kau mengembalikannya sekarang, Aku akan membiarkanmu lolos dengan satu jentikan di dahi.`
-` Coba saja jika kau memakannya!!"`
-` "Apa kau akan memakanku?!`
+`"Selamat pagi, Nona.`
+` Wah, wah, tampak sekali Anda sedang berbunga-bunga.`
+` Rupanya tidur Anda semalam nyenyak sekali."`
+`"‘Nyenyak’ apanya...!`
+` Saking bersemangatnya, aku sampai tak bisa memejamkan mata barang sekejap pun.`
+` Lagi pula, tirai permainan keempat yang teramat menyenangkan sebentar lagi akan dibuka...!"`
+`Sepertinya bukan bualan belaka bahwa ia benar-benar tak tidur sekejap pun akibat terlalu bersemangat.`
+`Kendati demikian, tak tampak secuil pun rona lelah di wajahnya; entah karena masih belia, atau memang taraf kedewasaannya masih kanak-kanak?`
+`Ronove memilih tak mengucapkan benaknya keras-keras, dan sebagai gantinya hanya terkekeh lirih {nobreak:"pu ku ku"}.`
+`"Di permainan sebelumnya, habis sudah si Battler itu kubuat babak belur!`
+` Ah, raut wajahnya yang seolah berteriak ‘kau menipukuuu’ waktu itu!`
+` Sungguh tampak menyedihkan!`
+` Ngomong-ngomong, semoga saja bocah itu sekarang tak masih terpuruk, ya?"`
+`"Terpuruk, maksud Anda...?"`
+`"Hmm, yah, bagaimana mengatakannya.`
+` ...Kau tahu kan betapa dia terlalu polos untuk ukuran seusianya?"`
+`"Tentu saya mafhum.`
+` Meski barangkali itulah sisi menarik beliau.`
+` Pu ku ku..."`
+`"*kekeh*kekeh*kekeh*!`
+` Bisa jadi, bisa jadi begitu!`
+` Nah, bicara soal itu.`
+` Kau ingat kan bagaimana dia terpancing bulat-bulat masuk perangkapku tempo hari?"`
+`"Oh, tentu, telak dan paripurna sekali.`
+` ...Kepolosan murninya bak kuncup mawar—yang belum pernah sekali pun dikhianati orang sejak lahir—telah Nona lumat tanpa ampun sedikit pun."`
+`"............Nikmatnya berlari melintasi hamparan salju baru yang perawan pada pagi musim dingin lalu menginjak-injaknya sampai lumat pun barangkali masih kalah jauh."`
+`"Anda merebut hati Battler-sama yang polos suci, Nona,`
+` lalu dengan penuh kemenangan, megah, kejam, tanpa belas kasihan, lagi teramat tak beradab—nyaris membuat orang membatin ‘jangan-jangan kelewat batas sedikit, ya...?’—`
+` Anda sungguh telah menimpakan kekejian paling paripurna terhadap hatinya."`
+`"Saya yakin sebagian besar orang {i:pasti} langsung patah arang.`
+` Pukkukukuku, saking parahnya hingga barangkali tak sudi lagi menatap wajah Anda seumur hidup."`
+`"Ja-jadi kau mengerti juga rupanya...!"`
+`"Begini, umm, mengingat permainan keempat akhirnya hendak digelar,`
+` kupikir bakal merepotkan sekali andai dia kelewat patah hati sampai ogah duduk di meja permainan,`
+` nah, jadi kutanya dirimu duluan sekiranya perlu menyiapkan langkah antisipasi sejak awal...!"`
+`"Hmmmm...`
+` Kalau begitu, memang sudah sepatutnya Anda menyiapkan langkah antisipasi semacam itu.`
+` Celakanya, gara-gara ‘Siasat Angin Utara dan Matahari’ Anda tempo hari, tampaknya Battler-sama sungguh terguncang hebat."`
+`"H-hoh...`
+` ......Terguncang hebat, katamu... Sebegitu parahnya...?"`
+`Beato merendahkan suaranya sedikit, bertanya dengan nada cemas.`
+`{n}Ronove pun mengimbangi nada bicaranya, ikut merendahkan suara dengan cara serupa.`
+`"......Sejujurnya, beliau sudah cukup lama meringkuk memeluk lutut.`
+` Sudah beberapa kali saya coba menyapa, tetapi tak satu pun berbalas.`
+` Hidangan santap pun sudah saya antarkan, namun tampak belum tersentuh sama sekali."`
+`"...I-itu... gawat sekali......`
+` Apa dia benar-benar terpuruk separah itu......?"`
+`"Pukkukukuku.`
+` Wajar saja demikian.`
+` ...Lagi pula, Anda`
+` {nobreak:ha‐`
+`bis‐`
+`ha‐bisan}`
+` menghancurkannya, Nona.`
+` Pengalaman macam itu bisa membuat siapa pun langsung membenci sesama umat manusia."`
+`"Hoh, benci kepada {y:0:Manusia}{n:0:manusia}? Kebetulan sekali!`
+` Biar saja dia putus asa terhadap {y:0:Manusia}{n:0:manusia} dan memercayai penyihir, wahahaha...`
+` ...............E-...ehm,`
+` uhuk.`
+` Maaf, aku kelewat melantur."`
+`Beato tadinya berniat berkelakar, tetapi rupanya keadaannya terlampau gawat; begitu menangkap isyarat itu, ia pun menahan tawanya.`
+`"......Apa benar-benar separah itu...?`
+` Ha-haruskah kita tunda sebentar sebelum memulai permainan keempat...?"`
+`"Berhubung tamu Nona {f:5:Bernkastel} akan segera tiba,`
+` alangkah bijaknya bila permainan keempat tetap dibuka selekas mungkin.`
+` Namun demikian, ada baiknya Anda menunjukkan sedikit perhatian kepada beliau, Nona."`
+`"Perhatian!`
+` Perhatian, katamu?!`
+` Bagaimana cara menunjukkannya...?!`
+` Dia kan sedang patah semangat, jadi,`
+` ...ba-bagaimana kalau... kuhibur dia atau semacamnya?!"`
+`"Tatkala hati seseorang tertutup rapat dari cahaya, percuma saja mendekatinya dengan pembawaan muram.`
+` Anda hanya perlu memancarkan keceriaan yang lebih benderang daripada pekat kegelapan itu."`
+`"Sialaaaaaaaaaaan, berhenti main-maiiiiiiiiiinnnn...!!!"`
+`"Kyaahhahaha!!`
+` Battler-kuun, di siniii!`
+` Croissant panggang buatan Ronove-sama cuma bakal mubazir di tangan orang sepertimuuuu!`
+` Bagaimana kalau kuhabiskan sendiri saja semuaaaanya?"`
+`Perut Battler sontak berkeroncongan mencium aroma wangi croissant panggang itu.`
+`Piring sarapannya sudah tandas, padahal bukan ia yang menghabiskannya.`
+`{n}...Pemakan paling rakus di antara Tujuh Saudari Api Penyucian,`
+` Beelzebub, rupanya mengintai kepergian Ronove sebelum menyelinap masuk demi menyambar sarapannya.`
+`Pergok oleh Battler di tengah aksinya, sejak tadi mereka berdua terus berkejaran sambil menimbulkan keributan luar biasa.`
+`Padahal Beelzebub bisa saja langsung menyudahinya dengan mengembalikan roti itu atau melahapnya sekaligus,`
+` namun ia sengaja berlari berputar-putar demi mempermainkan Battler.`
+`"Kembalikan sarapanku, sialaaaaaaaaaan!!`
+` Kalau kaukembalikan sekarang, kuampuni cuma pakai satu sentilan di jidat.`
+` Tapi awas kalau sampai kaumasukkan ke mulutmu!!"`
+`"Memangnya kenapa, kau mau memakanku sebagai gantiiinya?!`
 ` Kyaha!`
-` Jika kau bisa, coba saja! Aku yakin rasanya akan manis seperti pancake madu.`
+` Coba saja kalau mampu! Dijamin aku semanis panekuk madu.`
 ` ...kya!"`
-` "Kena kau!!`
-` Saat ini, aku ingin makan roti itu lebih dari pahamu.`
-` Jadilah gadis baik dan kembalikan padakuuuuu,`
+`"Dapat kau!!`
+` Sekarang ini aku jauh lebih bernafsu melahap roti itu daripada pahamu.`
+` Jadilah anak manis dan kembalikan cepatttttt,`
 ` fugagigigigi...!!`
-` Bocah ini, sampai akhir masih saja menahannyaaaaaa...!!"`
-` "Ugugugugu!!`
-` Tidak, tidak boleh, tidak akan ku biarkan!!`
-` Croissantnya saja ingin dimakan olehku!!!"`
-` "Y-Yaay, yahooooooooo, selamat pagi, Battleeeer!!`
-` Apakah kamu masih merajuk di pagi hari ini?!?!`
-` Permainan yang baru akan segera dimulai loh, bersemangatlah, mari kita pergiiiiiiii!!"`
-` ...Dia membanting pintu tersebut.`
-` Seperti pelari maraton yang tergambar di {c:86EF9C:kotak karamel tertentu},`
-` dengan tangan terangkat tinggi dan senyum ceria yang konyol,`
-` ...Beato pun muncul.`
-` Untuk berbagai alasan, bendera-bendera dari seluruh dunia dan confetti yang berserakan di mana-mana, melengkapi dengan sempurna penampilan pembuka yang megah ini.`
-` ...Battler dan Beelzebub yang sebelumnya sedang berebut croissant, seketika lupa dengan pertengkarannya, tanpa berkata-kata.`
-` "K...Kyahahahaha!`
+` Berani-beraninya melawan sampai penghabisaaaaaan...!!"`
+`"Ugugugugu!!`
+` Tidak mau, tidak mau, takkan kuberikaaaan!!`
+` Croissant-nya saja bilang pengin dimakan olehkuuuu!!!"`
+`"Y-yeeeey, yuhuuuuuu, selaamat pagiiii, Battleeeer!!`
+` Coba lihat anak ini, pagi-pagi buta masih saja murung di pojokan?!?!`
+` Hari baru dan permainan baru sudah tiba, ayo bangkitkan semangatmu dan mari kita meriahkan pestanyaaa{-}a{-}a{-}a{-}a{-}a{-}a{-}a{-}a{-}aaa!!"`
+`...Pintu terbuka lebar dengan hentakan bertenaga.`
+`Laksana sosok pelari maraton yang tergambar pada suatu {c:86EF9C:kotak karamel},`
+` sambil mengacungkan kedua tangannya tinggi-tinggi dengan keceriaan bodoh yang dibuat-buat,`
+` ......muncullah Beato.`
+`Entah dari mana asalnya, untaian bendera aneka negara serta serpihan kertas warna-warni mendadak berhamburan ke udara, menciptakan suasana pesta semarak yang jelas-jelas ia rancang sendiri.`
+`......Battler dan Beelzebub, yang tadinya bergulat di lantai memperebutkan croissant, seketika melupakan pertikaian mereka dan menatapnya tanpa kata.`
+`"Kya-...kyahahahaha!`
 ` Selamat pagi, {f:5:Beatrice}-sama!`
-` Kalau begitu, aku akan pergi dulu!`
-` Silahkan Battler-kun, aaa\~!"`
-` "Mggmffff!!"`
-` Mmm mmm, \*mengunyah\*, ...\*menelan\*.`
-` ...`
-` ...Y-yoo, selamat pagi, Beato...`
-` ...Senang melihatmu bersemangat di pagi hari."`
-` ............`
-` Beato dan Battler menatap satu sama lain.`
-` ...Kelihatannya mereka berdua tidak begitu paham apa yang sebenarnhya terjadi.`
-` "B-Battleer...?`
-` A-A-Apa-apaan ini, Ronoveeeee,`
-` bukankah dia terlihat baik-baik saja?!!`
-` Dia bahkan tidak meringkuk!`
-` Dia juga menjawabku!`
-` Lagipula, dia bahkan sedang makan!!"`
-` "Pukukukukuku!!`
-` Tidak, tidak, dia tidur seperti bayi di atas futon, memeluk lututnya.`
-` Saya sudah mencoba membangunkannya, tetapi ia tidak kunjung bangun.`
-` Saya mencoba memberi makannya, tetapi sepertinya ada kucing nakal yang masuk dan menghalangi hal itu.`
-` Pu ku ku, pu ku ku ku ku!"`
-` "G‐`
-` Gwaaaaaaaaaaaaaaahhh...!!!`
-` Kau menipukuuuuuuuuu...!!"`
-` "Tch, kau pun sama saja.`
-` Bukankah kau yang melakukan trik tipuan besar-besaran terakhir kali?`
-` Aku sama sekali tidak tahu apa yang sedang terjadi, tapi sepertinya kau sudah dapat balasan yang pantas."`
-` "...Ngomong-ngomong, kerja bagus, Ronove."`
-` "Pukukuku, terima kasih banyak, Battler-sama."`
-` Kedua pria mengangkat jempolnya seakan-akan mengerti satu sama lain.`
-` Untuk sesaat, Beato yang sangat bersemangat, mencoba menyembunyikan rasda malunya...`
-` "Heh.`
-` Jangan meremehkanku.`
-` Kau piker aku masih saja bersembunyi di pojokan, sambal meringkuk?"`
-` "\*terkekeh\*`
-` Lalu siapa orang yang menangis tersedu-sedu karena frustrasi waktu itu?`
-` Kau bahkan bisa mengumpulkan air matamu ke dalam toples dan menamainya krim wajah."`
-` "B-Berisik.`
-` Itu hanya, um, aku hanya sedikit terkejut berkat acting menyeramkanmu.`
-` Mungkin aku terlihat payah, tapi jangan harap trik yang sama dapat bekerja dua kali."`
-` "Tentu saja tidak.`
-` Dan jangan mengecewakan aku dengan terus-menerus terjebak ke dalam trik yang sama, oke?`
-` \*terkekeh-kekeh\*!"`
-` "Ihihi, ya, lihat saja nanti. `
-` Akan kutunjukkan bahwa aku seorang pria yang berkembang semakin kuat setiap kali dikalahkan."`
-` "......But Beato."`
-` "Hmm, apa?"`
-` "Jangan lakukan itu lagi."`
-` "Hoh?`
-` Mengapa?`
-` Sudah kuduga, kau lemah terhadap serangan dari belakang?"`
-` "......Aku dan kau adalah musuh,`
-` kita tidak akan pernah bisa sepaham...`
-` sekarang aku sangat memahami itu.`
-` ...Jadi, jangan pernah coba-coba menipuku soal itu lagi."`
-` "\*terkekeh-kekeh\*! `
-` Meski kau bilang begitu, tapi karena aku sudah tahu kelemahanmu, aku akan......”`
-` Beato mengira mereka masih bercanda, ...tetapi nada itu sudah menghilang dari raut wajah Battler sejak beberapa saat yang lalu.`
-` Beato merasa seolah-olah matanya seperti permukaan teh hitam yang sudah mendingin...`
-` "Kau dengar aku?`
-` Jangan lakukan itu lagi."`
-` "......`
-` ...Aku tidak paham.`
-` Aku mungkin akan melakukannya kembali disaat kau melupakannya, tahu...?"`
-` "Jangan lakukan itu lagi."`
-` "......Nnn........."`
-` Diterpa oleh tatapan tajam dan tegasnya, Beato pun menahan diri untuk tidak bicara.`
-` Mungkin dia yakin Battler akan memecah keheningan itu dengan tawa.`
-` ...Namun, raut wajah serius Battler sama sekali tidak berubah.`
-` Jadi, untuk memecah keheningan itu, Beato tak punya pilihan selain tertawa sendiri.`
-` "\*terkekeh-kekeh\* Hahhahahahahah, hahahahahahahahaha...!!`
-` Baiklah.`
-` Kau dan aku adalah lawan yang pantas.`
-` "Tak peduli seberapa akrab hubungan kita, kita takkan pernah lebih dari sekadar sepasang musuh. `
-` Jika kau tidak salah paham soal ini, itu sudah cukup bagiku." `
-` "...Itu benar.`
-` Untuk sesaat, aku lupa bahwa kau adalah musuhku. `
-` Aku tidak akan mempermalukan diriku seperti itu lagi. `
-` ...Aku tidak akan tertipu oleh seranganmu lagi. `
-` Tidak akan...!" `
-` "............ `
-` ...Hmph! `
-` Hahhahahyahhahha!! `
-` Sepertinya bukan hanya aku yang tidak sabar menunggu permainan keempat. `
-` Aku tersanjung, Battler. `
-` Silahkan duduk." `
-` "...Ya. `
-` Sesuai keinginanmu. `
-`...Trik-trik kecil itu tidak akan berhasil lagi." `
-` "Berhenti berpura-pura kuat.`
-` Kau tidak berdaya menghadapi misteri terakhir di game sebelumnya, yaitu misteri pembunuhan Nanjo...!" `
-` "......Jawabanku terhadap hal itu masih belum bisa kuberikan untuk saat ini. `
-` Namun, bukan berarti aku putus asa. `
-` Aku pasti akan menghancurkan "red truth"...dan menunjukkan bahwa aku bisa membantah keberadaan penyihir...!" `
-` "Hmph. `
-` Sikap yang patut dipuji. `
-` Kau benar-benar pria yang seperti burung phoenix. `
-` Jangan mengecewakanku!`
-` Dengan demikian, mari kita mulai permainan keempat. `
-` Tetapi sebelum itu, `
-` Sepertinya kita kedatangan tamu baru." `
-` "Tamu..."`
-` "Kau mengingatnya, bukan?`
-` Gadis misterius yang muncul di akhir permainan terakhir tanpa diundang,yang merusak kesenanganku." `
-` "...Orang itu......"`
-` "Dia mengatakan dia ingin ikut bermain. `
-` Aku memberinya undangan resmi, untuk memasuki pertandingan ini. `
-` Ronove, tolong panggilkan."`
-` "...Itu tidak perlu.`
+` Kalau begitu, saya permisi dulu!`
+` Nah, Battler-kun, buka mulutnya—aaa~!"`
+`"Mggmffff!!"`
+`"Mmmffmmmff, *nyam*nyam*, ...*glek*.`
+` .....................`
+` ......H-hei, pagi, Beato...`
+` ......Syukurlah pagi ini kau sudah fit seratus persen rupanya."`
+`....................................`
+`Beato dan Battler saling bertatapan.`
+`{n}...Tampaknya keduanya sama-sama tak mengerti situasi yang dialami lawan bicaranya.`
+`"B-......Battleerr......?`
+` A-a-apa-apaan ini, Ronoveeeee,`
+` dia kelihatan segar bugar dan penuh semangaaaaat!!`
+` Dia tidak meringkuk memeluk lutut!`
+` Malah menyahut!`
+` {i:Malah} tadi dia lagi asyik makan!!"`
+`"Pukkukukukuku!!`
+` Bukan begitu, beliau memang memeluk lutut erat-erat di balik selimut sembari terlelap bak bayi.`
+` Sudah saya beri tahu bahwa waktunya bangun, tetapi beliau ogah beranjak dari ranjang.`
+` Soal makanannya, tampaknya beliau malah terlalu sibuk meladeni kucing nakal yang menyelinap masuk.`
+` Pu ku ku, puu ku ku ku ku!"`
+`"G-`
+`.........gwaaaaaaaaaaaaaaahhh...!!!`
+` Kaukibuli akuuuuuuuuuuu...!!"`
+`"Heh, ngaca tuh.`
+` Bukannya kau sendiri yang mengerjaiku habis-habisan di permainan kemarin?`
+` Entah apa yang terjadi di balik layar, tapi syukurlah pagi-pagi kau langsung kena batunya.`
+` ...Yah, pokoknya, kerja bagus, Ronove."`
+`"Pukkukuku, terima kasih kembali, Battler-sama."`
+`Kedua pria itu mengacungkan jempol seakan baru saja menjalin persaudaraan sejati, lalu tertawa terbahak-bahak bersama.`
+`Sejenak lamanya, Beato sengaja berlagak heboh demi menutupi rasa malunya......`
+`"Heh.`
+` Jangan memandangku serendah itu dong.`
+` Kaukira aku masih mendekam di sudut ruangan sambil memeluk lutut?"`
+`"*kekeh*.`
+` Lalu siapa dong orang yang menangis tersedu-sedu penuh sesal di permainan lalu?`
+` Harusnya kukumpulkan air matamu yang bercucuran itu dalam botol buat kujadikan parfum."`
+`"Di-diam.`
+` Waktu itu... uh, aku cuma sedikit terkecoh oleh akting murahan dan pelintiran ceritamu yang gila, itu saja.`
+` Memang memalukan, tapi jangan pernah berharap trik murahan begitu bakal mempan lagi."`
+`"Sudah barang tentu.`
+` Jangan membuatku kecewa gara-gara terus terjebak ke dalam trik yang sama berkali-kali, mengerti?`
+` *kekeh*kekeh*!"`
+`"Ihihi, ya, lihat saja nanti.`
+` Akan kubuktikan aku tipe pria yang makin kuat setiap kali dijatuhkan."`
+`"............Tapi, Beato."`
+`"Hm, ada apa?"`
+`"Jangan lakukan itu lagi."`
+`"Hoh?`
+` Memangnya kenaaapa?`
+` Jadi benar ya kau lemah menghadapi serangan dari arah belakang?"`
+`"............Aku dan kau ini musuh bebuyutan,`
+` dan kita takkan pernah bersatu.`
+` ...Sekarang aku memahaminya sejernih kristal.`
+` ......Jadi jangan pernah lagi melakukan hal menjijikkan seolah mengaburkan kenyataan itu."`
+`"*kekeh*kekeh*!`
+` Bilangnya begitu, tapi sekarang setelah kutahu itu titik lemahmu, ........."`
+`Beato mengira mereka masih saling berseloroh, ...padahal nada canda sudah lenyap dari raut wajah Battler sejak beberapa saat lalu.`
+`Beato merasa sorot matanya kini bagaikan permukaan teh hitam yang telah mendingin...`
+`"Kaudengar aku?`
+` Jangan pernah lakukan itu lagi."`
+`"..................`
+` ......Siapa tahuuu...`
+` Bisa saja kulakukan lagi tepat saat kau sudah lengah..."`
+`"Jangan lakukan itu lagi."`
+`"............hh, ..............."`
+`Tertembus tatapan matanya yang tajam lagi tak tergoyahkan, Beato menelan kembali celotehannya.`
+`Mungkin sebelumnya ia menyangka Battler bakal memecah kesunyian itu dengan gelak tawa.`
+`...Akan tetapi, air muka serius Battler tak berubah barang seujung kuku.`
+`Maka, demi mengoyak kesunyian tersebut, mau tak mau Beato sendiri yang mulai tertawa.`
+`"*kekeh*kekeh*, hahha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}ha{0}hahaha...!!`
+` Bagus, memang begitulah seharusnya.`
+` Kau dan aku adalah seteru yang sepadan.`
+` Betapa pun akrabnya hubungan kita nanti, takkan pernah kita melampaui garis batas sebagai musuh.`
+` Selama kau tak salah mengartikan itu, bagiku sudah cukup."`
+`"...Benar juga.`
+` Tadi aku nyaris lupa sesaat bahwa kaulah musuhku.`
+` Takkan kuperlihatkan lagi tingkah memalukan seperti itu.`
+` ......Aku takkan terpancing siasat licikmu lagi.`
+` Takkan pernah...!"`
+`"...........................`
+` ...Heh!`
+` Hahhahahyahhahha!!`
+` Tampaknya bukan cuma aku yang tak sabar menantikan permainan keempat.`
+` Aku puas sekali, Battler.`
+` Kemari, silakan duduk."`
+`"...Tentu.`
+` Boleh saja.`
+` ......Trik murahan semacam itu takkan mempan lagi."`
+`"Jangan cuma besar omong.`
+` Padahal soal misteri terakhir di permainan kemarin—misteri pembunuhan Nanjo—statusmu masih menyerah...!"`
+`".........Untuk yang satu itu masih kutangguhkan jawabanku.`
+` Tapi bukan berarti nyaliku ciut.`
+` Pasti kupatahkan ‘Red Truth’-mu itu lalu kubantah keberadaan penyihir—kujamin...!"`
+`"Hmph.`
+` Semangat yang patut dipuji.`
+` Kau memang lelaki bagaikan burung phoenix.`
+` Tak pernah mengecewakan harapanku!`
+` Kalau begitu, mari kita buka tirai permainan keempat."`
+`"Namun sebelum itu,`
+` tampaknya kita wajib menyambut kedatangan tamu baru."`
+`"Tamu......"`
+`"Pastinya kau masih ingat.`
+` Perempuan misterius yang muncul tanpa undangan tepat di pengujung permainan lalu dan merusak pertunjukanku."`
+`"......Dia........."`
+`"Katanya dia berkeinginan bergabung ke dalam permainan kita.`
+` Aku pun berinisiatif mengirimkan surat undangan resmi kepadanya.`
+` Ronove, panggil tamu kita kemari."`
+`"......Tak perlu.`
 ` Aku sudah di sini."`
-` Suara yang menjawab panggilan Beato tersebut terdengar dari kegelapan di sudut ruangan.`
-` Ketika Battler berbalik dengan terkejut, ia pun melihat gadis misterius itu di sana.`
-` "Wah, wah.`
-` Sungguh tidak sopan.`
-` Yang harus kau lakukan hanyalah menyapa kami begitu kau tiba."`
-` "Aku nggak biasa ngobrol dengan seseorang sebelum memukul mereka.`
-` Namun, jika sudah ku pukul, itu lain cerita."`
-` “Hoh, lalu apa yang akan kau katakan?”`
-` "<Good night,`
-` have a nice dream>."`
-` "\*terkekeh-kekeh\* Hahhahhahahahahahaha!`
-` Lucunya, betapa lucunya...!"`
-` Beato tertawa sambil bertepuk tangan. `
-` Tapi itu hanya Beato, tidak ada ekspresi lain yang muncul di wajah Battler kecuali senyuman getir. `
-` "...Whew. `
-` Kau memang pejuang sejati." `
-` "............" `
-` Pandangan Battler dan gadis itu saling bertemu, lalu ia mengangkat bahu sambil berkata. `
-` Namun gadis itu tidak menjawab, hanya membalas dengan tatapan dingin. `
-` "...Kau telah membantuku di akhir permainan sebelumnya. `
-` Terima kasih." `
-` "Aku tidak butuh balasan. `
-` Kau hanya terlalu malas. `
-` Aku hanya menyuruhmu membuka mata." `
-` "Kuhhyahhyahhya! `
-` Itu benar, berhentilah bermalas-malasan, Battler, hyahhyahha!" `
-` Beato mencoba tertawa seolah-olah ingin menghiburnya, tetapi tawanya tak sampai ke telinga gadis itu. `
-` Dia sama sekali tidak melakukan apa-apa selain menatap Battler dengan mata sedingin es. `
-` "......Ya, sepertinya ada seseorang yang membenciku." `
-` "Aku hanya kesal kau tidak menganggap pertarungan ini dengan serius." `
-` "Jadi maksudmu aku tidak serius...?" `
-` "Jangan bilang bahwa kelakuan konyol tadi itu keseriusanmu. `
-` ...Jangan membodohiku. `
-` Sampai kapan kau berniat ikut-ikutan dalam sandiwara si penyihir ini?" `
-` "...Aku melawan Beato dengan caraku sendiri. `
-` Tentu saja, aku melakukannya dengan serius." `
-` "Benarkah? `
-` ......Jangan membuatku tertawa. `
-` "Kau terus-terusan minum teh dan berbincang-bincang dengan penyihir, dan kau mengatakan itu pertarungan yang serius? `
-` Simpan saja leluconmu pada gaya rambutmu." `
-` "...Ya, itu karena awalnya aku belum terbiasa dengan permainan penyihir ini, dan aku sudah mengalami banyak hal yang berat. `
-` Namun, akhirnya aku mulai mengerti cara untuk bertarung, dan aku mulai menguasainya. `
-` ...Jika prilakuku yang menyedihkan membuatmu berpikir aku tidak serius, kau salah besar." `
-` "......Begitukah?" `
-` "Tentu saja, aku tahu aku harus mendekatinya lebih jauh lagi sebelum bisa mencengkeram kerah Beato. `
-` Tapi tak peduli seberapa jauh jarak itu, tetap saja ada batasnya. `
-` Dan di setiap pertandingan yang berlalu, aku terus-menerus memperkecil jarak itu selangkah demi selangkah!" `
-` "Tidak peduli berapa lama waktu yang dibutuhkan, aku akan mendekati penyihir itu, dan aku pasti akan mengalahkannya. `
-` ...Mungkin butuh seribu tahun, seperti ucapannya. `
-` ...Meski begitu, aku pasti akan menang cepat atau lambat. `
-` Kenapa? `
-` Karena aku sama sekali tidak menerima kekalahan. `
-` Aku tidak akan berhenti melangkah maju mendekatinya! `
-` Dengan kata lain, ada satu hal yang bisa kukatakan dengan pasti." `
-` "......Aku pasti akan menang melawan penyihir itu suatu saat! `
-` Begitulah." `
-` "Kau tidak terdengar seperti sedang terburu-buru. `
-` Apa kau memang berusaha untuk menang? `
-` Bahkan hal yang terbatas pun bisa menjadi tak berujung jika kau menanganinya dengan cara yang salah. `
-` Kini, kau telah menjadi Achilles yang bahkan tak mampu mengungguli seekor kura-kura. `
-` ......Aku paham. Jadi ini yang aku butuhkan. `
-` Jika terus begini, Tidak mungkin kau bisa mengalahkan Penyihir Tak Terbatas, bahkan setelah miliaran tahun." `
-` "...Siapa kau? `
-` Bukan berarti kau akan tersambar petir jika hanya menyebutkan namamu." `
-` "............" `
-` Pada saat itu, gadis itu terdiam, menatap lurus ke mata Battler. `
-` Awalnya, Battler terkejut oleh ketegasan tatapannya, dan pandangannya sedikit goyah, tetapi kemudian matanya perlahan-lahan mulai tersedot ke dalam pupil yang menatapnya. `
-` ...Lalu, di dalam mata itu, ia melihat cahaya yang pernah ia lihat sebelumnya... `
-` Battler terkejut betapa miripnya mata itu dengan mata seorang gadis yang pasti tidak mungkin ada di sini, `
-` ...meskipun itu mustahil. `
-` "...Aku tahu ini bodoh, `
-` ...tetapi untuk suatu alasan, ini terasa benar bagiku. `
-` Tetapi itu tidak mungkin benar. `
-` ...Orang itu seharusnya masih berumur 6 tahun. `
-` ............Jangan bilang... `
-` ...Ange, kau kah itu......?" `
-` "......... `
-` Jika aku mengatakan "benar", ...apa kau akan percaya?" `
-` "Nn......" `
-` "Aku gantu pernyataanku. `
-` Jika aku mengatakan "aku adalah rekanku, percayalah padaku", `
-` apa kau akan mempercayainya? `
-` Apa kau akan begitu saja mempercayai seorang gadis yang tidak dikenal dan baru pertama kali kau temui hanya karena dia sedikit mirip dengan seseorang yang kau kenal?” `
-` ...Itu karena kau terlalu baik hati, makanya kau begitu mudah tertipu di permainan terakhir dan menangis kencang. `
-` ...Kau mengatakannya sendiri. `
-` Anak itu berumur 6 tahun kan? `
-` Apa aku terlihat berumur 6 tahun? `
-` Jika aku mengatakan bahwa aku adalah anak itu, apakah kau akan begitu saja mempercayai cerita tersebut? `
-` "...Jika kau berkata seperti itu, `
-` ...tidak mungkin aku bisa membalasnya. `
-` ...Maaf. `
-` Itu benar, aku terlalu lembut. `
-` Dan seharusnya hal itu sudah jelas bagiku setelah pertandingan terakhir. `
-` ...Itukah yang kau maksud saat mengatakan bahwa aku tidak serius?" `
-` "Ya. `
-` Kau mungkin berpikir kau sedang bertarung melawan seorang penyihir, tapi kau hanya bergaul dengannya dan bermain-main. `
-` ...Kau hanya berpura-pura bertarung dalam permainan catur yang ramah." `
-` "Itu mungkin pertarungan yang serius bagi kalian berdua, `
-` tapi jika dilihat dari jauh, aku hanya melihat kalian bermain-main dan mengikuti aturan seolah-olah kalian adalah teman baik." `
-` "...... `
-` ...Ihihihi. `
-` Kasarnya." `
-` "Namun, selama kau belum bisa menang dalam permainan ini, kau tidak akan bebas dari tempat ini. `
-` ...Itulah alasan aku datang. `
-` Aku datang untuk mengakhiri permainan ini. `
-` ...Kau mengatakan bahwa kau hampir berhasil menangkap penyihir itu, tetapi seperti hamster yang berputar-putar di dalam roda." `
-` "\*terkekeh-kekeh\*! `
-` Begituya? Mahkluk yang berputar-putar di tempat, malam demi malam?” `
-` "Sekilas, kau mungkin mengira bahwa berlari di dalam roda itu tak berujung. `
-` ...Penyihir Tak Terbatas {f:5:Beatrice}. `
-` Sama sepertimu. `
-` Dia berpikir sedang bertarung, tapi sebenarnya dia hanya berlari-lari di dalam roda sementara membuat dirinya terlihat bodoh." `
-` "...Ini bukanlah permainan. `
-` Ini tak lebih dari sebuah sangkar untuk mengurungnya... selamanya." `
-` "Hoh. `
-` ...Kamu mengibaratkan Tak Terbatas-ku seperti roda tempat tikus bermain? `
-` Menarik, menarik, \*terkekeh\*..." `
-` "Sesuatu yang tak terbatas dalam suatu dimensi tertentu bisa jadi tidak tak terbatas dalam dimensi yang lebih tinggi. `
-` Fakta bahwa spons Menger memiliki luas permukaan tak terhingga hanya relevan dalam dunia dengan dimensi kurang dari tiga dimensi. `
-` Dalam dunia tiga dimensi yang nyata, spons Menger memiliki massa nol. `
-` Bukan hanya tidak tak terbatas, tetapi bahkan tidak ada." `
-` "\*terkekeh-kekeh\*...! `
-` Sungguh gadis yang sangat tegas. `
-` Sepertinya kau layak sebagai lawanku." `
-` "......Siapa...sebenarnya dirimu?" `
-` "Aku adalah rekanmu. `
-` Dan musuh dari penyihir. `
-` ......Tentu saja, kau tidak harus mempercayaiku. `
-` Tidak ada yang bisa membuktikan bahwa aku adalah rekanmu. `
-` Sebaliknya, lebih baik kau tetap waspada agar kau tetap merasa curiga padaku." `
-` "......Kau benar. `
-` Terakhir kali berakhir dengan cukup buruk. `
-` Setidaknyaku harus sangat berhati-hati. `
-` ...Aku tidak akan tertipu dua kali." `
-` "\*terkekeh-kekeh\*...!" `
-` Beato tertawa dengan nada yang sangat amat senang, yang hanya membuat Battler merasa malu. `
-` "Orang tidak akan tertipu begitu saja tanpa alasan. `
-` Itu hanya terjadi jika mereka tidak memeriksa sendiri dan menyerahkan semuanya kepada orang lain. `
-` ...Mengatakan bahwa kau mengira lampu lalu lintas sudah hijau hanya karena melihat orang lain mulai menyeberang bukanlah alasan yang bisa diterima jika terjadi kecelakaan. `
-` Paham...?" `
-` "Ya, ...aku paham. `
-` ...Kamu menyuruhku untuk tidak begitu saja menerima informasi yang diberikan orang lain kepadaku, melainkan berpikir sendiri. `
-` ......Dulu, aku begitu saja menerima semua sihir yang diajarkan Beato kepadaku. `
-` {i:Aku berhenti berpikir}. `
-` Itu sebabnya aku tidak berguna." `
-` Battler meringis saat mengingat berbagai kekalahan menyakitkan yang dialaminya. `
-` ...Penyihir itu menatapnya dan tertawa kembali, sambil bersikap seolah-olah tak peduli. `
-` "Aku akan memberimu nasihat yang menguntungkanmu. `
-` Tentu saja, tidak perlu percaya begitu saja pada semua yang kukatakan. `
-` Karena tak ada yang bisa membuktikan bahwa aku adalah rekanmu." `
-` Di permainan terakhir, {f:5:Virgilia}, yang awalnya kupikir sebagai rekan, rupanya berada di pihak penyihir. `
-` ...Battler tak bisa melupakan senyuman menyeramkan yang terpancar dari wajah {f:5:Virgilia}, seseorang yang dulu pernah ia anggap dapat dipercaya dan diandalkan. `
-` "Jadi, aku tidak mengharapkanmu untuk mempercayaiku tanpa syarat. `
-` Sebaiknya kau anggap saja nasihatku ini sebagai sebuah pendapat yang perlu dipertimbangkan. `
-` Lagi pula, ...pemain yang bertarung melawan penyihir dalam permainan ini {i:adalah kau}." `
-` "...Itu benar. `
-` Mengatakan bahwa aku kalah karena mengikuti langkah-langkah orang luar hanyalah alasan yang terlalu menyedihkan." `
-` "Oh ya! `
-` Lawanku adalah Battler. `
-` Kau tidak lebih dari sekedar orang luar. `
-` Kau harus camkan itu. `
-` \*terkekeh\*!" `
-` "Tidak, aku bukan orang luar. `
-` Bersama {f:5:Beatrice} dan Ushiromiya Battler... `
-` dan aku yang memandang dari atas, rasanya hampir seperti pertarungan yang berbentuk segitiga. `
-` Sekilas, hal ini mungkin tidak terlihat seperti front persatuan, tetapi memiliki front persatuan tidak selalu berarti harus berjuang bersama." `
-` "Hoh. `
-` Sungguh kalimat yang aneh.” `
-` "Barusan, dia menggambarkan pertarungan denganmu sebagai upaya mendekati lawan. `
-` Tetapi kau tidak bisa mengukur jarak hanya dengan satu mata. `
-` Hanya dengan dua mata, benda-benda terlihat dalam tiga dimensi, dan hanya dengan itu jarak bisa dinilai. `
-` ...Bahkan ketika kau memiliki dua bidang penglihatan, itu tidak berguna jika keduanya berada di tempat yang sama. `
-` Kau bisa menargetkan penyihir dengan lebih akurat ketika mereka berjauhan." `
-` "...Menembak dari posisi dan sudut yang berbeda. `
-` ...Jadi, pada dasarnya, itu adalah tembakan silang. `
-` Heheh, menarik." `
-` "Kita saling menembak... dari berbagai posisi... dan sudut yang berbeda. `
-` ...Jadi, aku tidak akan akur dengan siapa pun. `
-` Begitulah caraku menjaga jarak dan menjebak si penyihir dengan serangan penjepit." `
-` "......Apa kau tidak masalah dengan ini, Battleer? `
-` "Gadis ini mungkin merupakan jebakan yang kubuat, bukan? `
-` Dia mungkin mengucapkan hal-hal yang masuk akal hanya untuk mendapatkan kepercayaanmu, bukan...?" `
-` "...Mungkin. `
-` Dia mengatakan hal itu terus menerus. `
-` ...Tentu saja, aku tidak akan meneria sarannya mentah-mentah. `
-` "Tapi soal apakah dia bisa dipercaya atau tidak, aku bisa memikirkannya sendiri dan mengambil keputusan. `
-` Selama aku tidak berhenti berpikir, aku tidak akan tertipu oleh siapa pun lagi...!" `
-`"\*terkekeh-kekeh\*!! `
-` Betapa percaya dirinya, Ushiromiya Battleer! `
-` Setelah kau bicara begitu banyak, `
-` itu membuatku menipumu lagi, tahu......? `
-` Aku tidak sabar ingin melihat ekspresi wajahmu saat sadar bahwa kau telah ditipu lagi! `
-` Sungguh menyenangkan, kuhhahahahahahahaha!!" `
-` "......Kelihatannya kau mengenal namaku, tapi aku tidak tahu namamu. `
-` ...Katakan padaku." `
-` Untuk beberapa saat, gadis itu terdiam, tanpa sekali pun mengubah raut wajahnya. `
-` ...Dia tampak seolah-olah tidak bisa memutuskan apakah akan menyebutkan namanya atau tidak...atau mungkin, dia sedang memikirkan nama apa yang akan dia sebutkan saat itu juga. `
-` "...Gretel." `
-` "Gretel? `
-` Namamu?" `
-` "Dasar bodoh, itu namaku. `
-` Paggil aku Gretel." `
-` "Kalau begitu, apakah aku perlu menamai diriku Hansel? `
-` Ihihihi, hanya bercanda, aku Ushiromiya Battler! `
-` Panggil Battler." `
-` "......Senang bertemu denganmu. `
-` ...Aku benci jabaat tangan. `
-` Jangan anggap ini serius." `
-` "...Ah, sungguh? maaf. `
-` Lagipula, belum tentu kau adalah rekanku. `
-` ...Dan kau baru saja menyuruhku untuk tetap waspada." `
-` Battler menarik kembali tangan kanannya yang sebelumnya ia ulurkan. `
-` Senyum pahitnya menghilang...dan berganti dengan tekad yang kuat untuk menghadapi permainan keempat yang baru ini. `
-` "Battler, `
-` ...Pikirkanlah secara matang mengapa kau harus mengalahkan penyihir ini. `
-` ...Kau tidak bisa berhenti pada hal yang abstrak, seperti “Aku akan mengalahkannya karena aku tidak suka”. `
-` ...Miliki keyakinan yang kuat bahwa kau pasti akan mengalahkan penyihir itu dan melarikan diri dari dunia ini." `
-` "......Karena pasti ada... `
-` ...seseorang yang menunggumu pulang. `
-` ...Demi anak itu juga, `
-` ........." `
-` Mungkin ada sesuatu yang ingin ia katakan. `
-` Gretel mengepalkan tagan di depan dadanya dan menundukkan kepala, sejenak ia kehabisan kata-kata. `
-` Seolah-olah memecah keheningan itu, Beato angkat bicara dengan suara tegas. `
-` "Baiklah, itu sudah cukup sebagai perkenalan untuk Gretel atau siapa pun itu!" `
-` Ayo, ingatlah, apa yang terjadi pada 4 Oktober! `
-` Kuhhihihihihihihi, biarkan tirai terbuka untuk permainan keempat!!" `
-` Pada saat yang sama, seolah-olah diterpa hembusan angin kencang yang tiba-tiba, jam yang telah diputar mundur ke tanggal 4 Oktober 1986... mulai berputar. `
-` Saat kami masih berada di ruang teh sang penyihir, laut berwarna biru keabu-abuan dan pulau Rokkenjima yang hijau terbentang di bawah kami, `
-` ...dan kami dapat melihat sebuah perahu yang sedang menuju ke sana, dengan jejak air yang membentang di belakangnya. `
-` Langit sudah mendung, dan sepertinya penghalang badai topan akan segera menutupi pulau itu. `
-` Di sana ada perahu yang bersandar di pelabuhan... `
-` ...dan Gohda, yang membantu membongkar muatannya. `
-` Kemudian, `
-` ...setelah semua penumpangnya turun, `
-` ...perahu itu mulai menjauh dari pantai. `
-` Para kerabat itu perlahan-lahan tersembunyi di balik pulau. `
-` "Ahhahahaha! `
-` Kau terlihat bersemangat seperti biasanya, Maria." `
-` "Maria-chan, kau akan tersandung jika tidak berhati-hati. `
-` Hati-hati...!" `
-` "Uu-uu-uu-!! `
-` Jatuh, jatuuuh, tenggelam, tenggelam, \*cekikikan\*!" `
-` ...Sepupu-sepupu yang sudah lama tak kutemui dan sangat kucintai itu berlari melintasi pantai, `
-`...lalu tersapu oleh jalan setapak di hutan yang mengarah ke rumah besar itu, dan menghilang. `
-` Tentu saja, Onii-chan juga terlihat di antara mereka. `
-` "...Sialan!! `
-` Tunggu sebentar, Maria!! `
-` Dasar bocah nakal!" `
-` "\*cekikikan\*! Uu-uu-uu-! `
-` \*cekikikan\*!" `
-` Maria onee-chan, sosok yang kucintai, mulai berlari, dan Onii-chan mengejarnya. `
-` Mereka tersapu oleh hutan. `
-` Di belakang mereka, Ayah dan Ibu pun tersapu. `
-` Orang tua yang lain juga tersapu... `
-` ...Mereka tersapu, hanya menyisakan aku sendirian... `
-` Dasar bodoh... `
-` Sampai kapan kau bercanda dan bermain-main dengan penyihir di tempat seperti ini...? `
-` Cepat kembali, ...Onii-chan...! `
-` Jangan tinggalkan aku sendirian...! `
-` Dan sadarilah. `
-` Sadarilah betapa kejam dan sepi dunia tempat aku terisolasi ini... `
+`Suara yang menyahuti panggilan Beato itu terdengar dari balik kegelapan di sudut ruangan.`
+`Battler menoleh dengan kaget mendapati perempuan misterius tadi tahu-tahu sudah berdiri di sana.`
+`"Ya ampun.`
+` Sungguh tak sopan.`
+` Kalau sudah tiba, setidaknya sampaikanlah salam sepatah dua patah kata."`
+`"Aku tak punya kebiasaan menyapa orang sebelum menghajarnya.`
+` Tapi bakal kuberi salam setelah selesai menghajar."`
+`"Hoh, dan apa salamnya?"`
+`"<Selamat tidur,`
+` semoga mimpi indah>."`
+`"*kekeh*kekeh*, hahhahhahahahahahaha!`
+` Menghibur sekali, sungguh menghibur...!"`
+`Beato terkekeh riang sambil bertepuk tangan.`
+`Namun hanya Beato yang tertawa; di wajah Battler tak terbit apa pun selain senyum kecut.`
+`"......Fiuh.`
+` Jadi kau tipe yang main tinju dulu baru bertanya belakangan, ya."`
+`".............................."`
+`Battler beradu pandang dengan perempuan itu, mengangkat bahu sembari berujar.`
+`{n}Namun perempuan tersebut bungkam seribu bahasa, hanya membalasnya dengan tatapan dingin membeku.`
+`"......Kau menolongku di permainan lalu tepat di detik-detik genting.`
+` Terima kasih banyak."`
+`"Aku tak butuh ucapan terima kasih.`
+` Tingkahmu saat itu cuma terlampau {i:lembek}.`
+` Aku hanya menyuruhmu lekas sadar diri."`
+`"Kuhhyahhyahhya!`
+` Benaaar sekali, Battler memang lembek, hyahhyahha!"`
+`Beato tertawa menimpali, tetapi perempuan itu tak menggubrisnya barang sedikit.`
+`Ia tak berbuat apa-apa selain menatap Battler lekat-lekat dengan sorot mata sedingin es.`
+`"...............Yah, kelihatannya ada yang membenciku berat nih."`
+`"Aku cuma muak melihatmu bertarung setengah hati."`
+`"Kaubilang aku tak serius......?"`
+`"Jangan bilang kelakuan memalukan tadi kaubilang bertarung dengan {i:serius}?`
+` ......Kau pikir aku ini bodoh, apa?`
+` Sampai kapan kau berniat menari di atas panggung sandiwara murahan si penyihir ini?"`
+`"...Aku melawan Beato pakai caraku sendiri.`
+` Dan ya, aku sungguh-sungguh."`
+`"Sungguh-sungguh?`
+` .........Jangan buat aku tertawa.`
+` Kau cuma minum teh dan berbincang akrab dengan seorang penyihir sepanjang keabadian lalu kausebut itu bertarung sungguh-sungguh?`
+` Cukup model rambutmu saja yang jadi bahan lelucon."`
+`"......Ya, kuakui awalnya aku masih canggung menghadapi permainan penyihir ini, dan babak belur dihajar habis-habisan.`
+` Tapi sekarang, akhirnya aku mulai melihat cara bertarung dan celah untuk menghadapinya.`
+` ...Kalau tingkah menyedihkanku selama ini membuatku tampak bermain-main di matamu, maka kaulah yang keliru."`
+`".........Oh ya?"`
+`"Tentu saja, aku sadar jarak yang harus kupangkas sebelum sanggup mencengkeram kerah baju Beato masih jauh sekali."`
+`"Akan tetapi, sejauh mana pun jarak tersebut membentang, tetap ada batasnya.`
+` Dan tiap kali permainan bergulir, selangkah demi selangkah kupangkas jarak itu tanpa henti!"`
+`"Tak peduli berapa lama waktu terkuras, aku akan memojokkan penyihir itu dan pasti kusudahi dengan skakmat.`
+` ......Meminjam kalimat andalannya sendiri, barangkali bahkan perlu ‘seribu tahun’ bagiku.`
+` ...Meski begitu, pada akhirnya, kemenangan pasti ada di tanganku."`
+`"Kenapa?`
+` Karena aku takkan pernah sudi mengakui kekalahan.`
+` Aku takkan pernah berhenti melangkah, dan akan terus mengejarnya!`
+` Jadi ringkasnya, cuma satu hal yang bisa kupastikan."`
+`"......Suatu hari nanti aku pasti mengalahkan penyihir itu!`
+` Begitu tekadku."`
+`"Sabar sekali ya kau ini.`
+` Kau niat menang tidak sih?`
+` Sesuatu yang terbatas pun bakal menjelma tak terbatas kalau kau memperlakukannya dengan keliru.`
+` Saat ini kau sudah tak ubahnya Achilles yang mustahil menyusul seekor kura-kura."`
+`".........Begitu rupanya. Pantas saja kehadiranku dibutuhkan.`
+` Dengan cara begitu, semiliar tahun lagi pun mustahil kau menang melawan Sang Penyihir Tanpa Akhir."`
+`"......Siapa kau sebenarnya?`
+` Takkan rugi kan kalau menyebutkan namamu."`
+`"................................."`
+`Sejenak perempuan itu membungkam, menatap lurus menembus kedua mata Battler.`
+`Semula Battler sempat goyah dan melengos tipis tertahan ketajaman tatapan tersebut, namun selagi sepasang mata itu terus menghunjam matanya, perlahan ia merasa terseret ke dalamnya.`
+`......Dan di relung terdalam sana, ia menangkap kilau cahaya yang rasanya pernah dilihatnya entah di masa lalu...`
+`Serta-merta Battler tersentak betapa tatapan itu amat mirip dengan mata seorang gadis kecil yang mustahil berada di tempat ini,`
+` ......namun hal itu mutlak tak masuk akal.`
+`"...Memang kedengarannya konyol sih,`
+` ......tapi entah kenapa firasatku berkata begitu.`
+` Meski mustahil juga rasanya.`
+` ......Soalnya dia seharusnya masih berumur enam tahun.`
+` ............Jangan-jangan kau ini...`
+`.........Ange, bukankah kau............?"`
+`"........................`
+` Andai kujawab ya, ...apa kau mau memercayaiku?"`
+`"Hh..............."`
+`"Biar kuperjelas.`
+` Seandainya kukatakan ‘Aku di pihakmu, jadi percayalah padaku’,`
+` apa kau akan percaya?`
+` Apa kau langsung memercayai begitu saja perempuan asing yang baru kaulihat seumur hidup cuma gara-gara sorot matanya mirip seseorang yang kaukenal?"`
+`"......Justru karena watakmu kelewat mudah percaya begitu, di permainan lalu kau gampang sekali ditipu sampai menangis getir."`
+`"......Kau sendiri yang bilang barusan.`
+` Anak itu enam tahun, bukan?`
+` Memangnya tampangku kelihatan seperti bocah enam tahun?`
+` Namun kendati jelas begitu, kalau aku mengaku sebagai dia, masih saja hendak kautelan mentah-mentah ceritaku?"`
+`"......Kalau kaubilang begitu sih,`
+` ...betul juga katamu."`
+`"...Maaf.`
+` Ya, aku memang terlalu naif.`
+` Seharusnya permainan lalu sudah memberiku pelajaran telak.`
+` ......Itukah maksudmu tadi saat menegurku belum serius?"`
+`"Benar.`
+` Kau mungkin mengira sedang bertempur melawan si penyihir, padahal aslinya cuma bersenang-senang dan mengakrabkan diri dengannya.`
+` ......Kau hanya main catur persahabatan."`
+`"Barangkali di mata kalian berdua itu terasa bagai adu nyali serius,`
+` tetapi dari sudut pandangku di kejauhan, kalian cuma terlihat seperti sahabat karib yang asyik bermain sambil dilindungi aturan."`
+`".....................`
+` ......Ihihihi.`
+` Pedas amat omonganmu."`
+`"Selama kau tak sanggup memenangkan permainan ini, kau takkan pernah terbebas dari tempat ini.`
+` ......Karena itulah aku datang kemari.`
+` Demi menyudahi permainan ini sampai tuntas.`
+` ......Kau mengoceh terus memangkas jarak menuju si penyihir, padahal sebenarnya kau tak ada bedanya dengan hamster yang berlarian di dalam roda."`
+`"*kekeh*kekeh*!`
+` Oh, makhluk kecil itu? Binatang yang terus berlari berputar-putar dalam roda sepanjang malam?"`
+`"Sekilas mungkin tampak seolah berlari memutari roda itu berlangsung tiada akhir.`
+` ......Penyihir Tanpa Akhir, {f:5:Beatrice}.`
+` Persis seperti dirimu.`
+` Dan dialah sosok yang berlari tanpa ujung di dalam roda itu, mengira dirinya sedang bertempur padahal cuma menertawakan diri sendiri."`
+`"......Ini bukan permainan.`
+` Ini tak lebih daripada sangkar untuk mengurungnya selama keabadian."`
+`"Hoh.`
+` ......Kausamakan keabadianku dengan sekadar roda mainan tikus?`
+` Menarik, menarik sekali, *kekeh*..."`
+`"Hal yang tak terbatas pada suatu dimensi lazimnya menjadi terbatas di dimensi yang lebih tinggi.`
+` Spons Menger boleh jadi berluas permukaan tak terhingga, namun itu cuma berlaku pada dunia berdimensi kurang dari tiga.`
+` Di dunia nyata tiga dimensi, massanya nol.`
+` Jangankan tak terhingga, eksistensinya saja nihil."`
+`"*kekeh*kekeh*kekeh*...!`
+` Sungguh perempuan yang lancang dan lantang.`
+` Tampaknya kau cukup pantas menyebut dirimu sebagai musuhku."`
+`"............Siapa... sebenarnya kau?"`
+`"Aku sekutumu.`
+` Sekaligus musuh para penyihir.`
+` .........Tentu saja, kau tak perlu memercayainya."`
+`"Tak ada yang sanggup membuktikan aku benar-benar di pihakmu.`
+` Malah, jauh lebih baik bila kau tetap berwaspada hingga meragukan diriku sepenuhnya."`
+`".........Kau benar.`
+` Kemarin aku terbakar hebat gara-gara lengah.`
+` Kewaspadaan minimal semacam itu mutlak kubutuhkan.`
+` ...Aku pun sudah muak terus-terusan dibodohi."`
+`"*kekeh*kekeh*kekeh*kekeh*......!"`
+`Beato tertawa penuh kepuasan dengan gaya yang dirancang semata-mata demi merendahkan Battler.`
+`"Manusia tak pernah tertipu tanpa sebab.`
+` Begitu mereka lalai memeriksa kenyataan sendiri dan menyerahkan penilaian kepada orang lain—saat itulah mereka tertipu.`
+` ......Beralasan ‘kusangka lampunya sudah hijau soalnya orang lain sudah mulai menyeberang’ takkan membenarkanmu kalau sampai tertabrak di tengah jalan.`
+` Paham...?"`
+`"Ya... aku paham.`
+` ......Maksudmu jangan menelan mentah-mentah informasi yang disuapkan orang lain, melainkan berpikirlah memakai kepalaku sendiri.`
+` .........Selama ini aku cuma menelan bulat-bulat sihir yang dipertunjukkan Beato kepadaku."`
+`"{i:Aku telah berhenti berpikir}.`
+` Itu sebabnya sama sekali tidak berguna."`
+`Battler mengernyit tatkala mengenang kekalahan demi kekalahannya yang getir.`
+` ...Menyaksikan hal itu, sang penyihir kembali tertawa pongah.`
+`"Aku akan memberimu saran yang menguntungkan pihakmu.`
+` Tentu saja, kau tak boleh menelan bulat-bulat perkataanku begitu saja.`
+` Karena tak seorang pun mampu memberi jaminan mutlak bahwa aku berdiri di sisimu."`
+`Di permainan sebelumnya, {f:5:Virgilia}, sosok yang kukira kawan seiring, rupanya berada di pihak penyihir pula.`
+`......Battler masih belum sanggup mengusir bayangan senyum ganjil di wajah {f:5:Virgilia}—orang yang sempat dianggapnya dapat diandalkan—dari benaknya.`
+`"Oleh karena itu, kau tak wajib memercayaiku mentah-mentah.`
+` Cukup perlakukan saranku sebatas bahan pertimbangan semata.`
+` Lagi pula, ......pemain yang tengah berhadapan dalam permainan melawan penyihir itu {i:adalah kau}."`
+`"...Ya, kau benar.`
+` Mengeluh kalah gara-gara mengikuti langkah orang luar cuma jadi dalih terlampau menyedihkan."`
+`"Tepat sekali!`
+` Lawanku adalah Battler.`
+` Kau tak lebih dari sekadar penonton pinggir lapangan.`
+` Syukurlah kalau kau sadar posisi itu.`
+` *kekeh*!"`
+`"Bukan, aku bukan orang luar.`
+` {f:5:Beatrice}, Ushiromiya Battler,`
+` ...dan aku dengan sudut pandang dari atas kalian... akan bertarung dalam formasi menyerupai segitiga.`
+` Sepintas memang tak tampak sebagai front bersama, namun berjuang berdampingan bukanlah satu-satunya wujud front bersama."`
+`"Hoh.`
+` Sungguh ganjil buah pikirmu itu."`
+`"Baru saja, dia mengibaratkan pertarungannya melawanmu sebagai upaya memangkas jarak.`
+` Namun kau tak bisa mengukur jarak memakai satu mata saja.`
+` Barulah lewat sepasang mata segalanya tampak tiga dimensi, sehingga jarak dapat terukur akurat."`
+`"......Selain itu, memiliki dua sudut pandang pun percuma bila keduanya bertempat di titik yang persis sama.`
+` Kau bisa membidik sang penyihir secara jauh lebih presisi apabila kedua sudut pandangnya berjauhan."`
+`"......Menembak dari posisi berlainan dengan sudut tembak berbeda.`
+` ...Jadi mirip tembakan silang, ya.`
+` Heheh, menarik juga."`
+`"Kita bakal membidik dari posisi berlainan... dan sudut yang berbeda.`
+` ......Itulah sebabnya aku takkan berkawan akrab dengan siapa pun.`
+` Demi menjaga jaraku sendiri dan menjebak si penyihir dalam serangan jepit."`
+`".........Kau yakin tak keberatan dengan ini, Battlerr?`
+` Siapa tahu perempuan ini justru penyergap yang kusiapkan sendiri lho?`
+` Jangan-jangan dia cuma melempar kata-kata meyakinkan demi memancing kepercayaanmu...?"`
+`"......Mungkin saja.`
+` Dia sendiri terus-terusan mengulang peringatan itu dari tadi.`
+` ...Jadi tentu saja, aku takkan sembarang menelan mentah-mentah nasihatnya."`
+`"Tapi aku bisa berpikir sendiri dan menentukan apakah sarannya layak dipercaya atau tidak.`
+` Selama aku tak berhenti berpikir demi diriku sendiri, aku takkan tertipu siapa pun lagi...!"`
+`"*kekeh*kekeh*kekeh*!!`
+` Keyakinan yang menggebu-gebu, Ushiromiya Battleerr!`
+` Mendengar sesumbar begitu mantap, rasanya malah membuatku ingin...`
+`mengibulimu sekali lagi, tahu...?`
+` Penasaran betul aku hendak melihat raut mukamu kelak sewaktu menyadari kau tertipu lagi!`
+` Aku suka semangatmu, kuhha{0}ha{0}ha{0}ha{0}ha{0}hahaha!!"`
+`"......Jadi rupanya kau sudah tahu namaku, sementara aku belum tahu namamu.`
+` ...Beri tahu aku namamu."`
+`Selama beberapa jenak, perempuan itu membisu tanpa sedikit pun perubahan raut di wajahnya.`
+`...Ia tampak bagai tengah menimbang-nimbang haruskah menyebut nama atau tidak, atau justru baru mengarang panggilan apa yang hendak dipakai saat itu juga.`
+`"......Gretel."`
+`"Girdel?`
+` Kau pakai begituan?"`
+`"Itu namaku, dasar tolol.`
+` Panggil aku Gretel."`
+`"Kalau begitu haruskah aku menyebut diriku Hansel?`
+` Ihihihi, bercanda deh—aku Ushiromiya Battler!`
+` Panggil saja Battler."`
+`"............Salam kenal.`
+` ...Aku benci jabat tangan.`
+` Jangan diambil hati."`
+`"...Ya, betul juga, maaf.`
+` Lagi pula, belum tentu kau benar-benar berada di pihakku.`
+` ......Dan kau baru saja mengingatkan diriku agar tetap waspada."`
+`Battler menarik kembali tangan kanan yang sempat diulurkannya.`
+`Senyum masamnya langsung menguap, berganti ekspresi tekad membara menyambut permainan baru yang kini menapaki putaran keempat.`
+`"Battler.`
+` ......Renungkanlah dalam-dalam alasan mengapa kau mutlak harus mengalahkan penyihir ini.`
+` ......Kau tak boleh berhenti pada alasan dangkal macam ‘Dia bikin kesal makanya kuhabisi’.`
+` ......Peganglah keyakinan kokoh bahwa kau pasti menumbangkan si penyihir dan lolos dari dunia ini."`
+`".........Sebab di luar sana pasti ada...`
+`......seseorang yang menanti kepulanganmu.`
+` ......Demi dirinya pula, kau harus...`
+`..........................."`
+`Barangkali ada sesuatu yang mengganjal pikirannya.`
+` Gretel mengepalkan tinju di depan dada lalu menundukkan kepala diam-diam, terhenyak kehilangan kata sejenak lamanya.`
+`Dengan suara lantang penuh kuasa, Beato memecah kesunyian tersebut.`
+`"Bagus, cukuplah kiranya perkenalan diri untuk Gretel atau siapa pun namanya itu!`
+` Ayo, coba ingat kembali apa yang terjadi pada tanggal 4 Oktober!`
+` Kuhhihihihihihihi, tirai permainan keempat resmi dibuka!!"`
+`Serentak bersama suaranya, jarum jam yang telah diputar mundur menuju tanggal 4 Oktober 1986 ......berputar kencang bagai diterjang badai topan mendadak.`
+`Dari ketinggian ruang teh sang penyihir, laut biru kelabu dan hijaunya Pulau Rokkenjima membentang luas di bawah pandangan kami,`
+` ......dan terlihat perahu penumpang melaju menuju ke sana seraya meninggalkan buih ombak di belakangnya.`
+`Langit telah diselimuti mendung tebal, dan rintangan badai topan seakan sebentar lagi bakal mengisolasi pulau tersebut.`
+`Perahu itu merapat ke dermaga,`
+` .........dan tampak Gohda yang sedari tadi menunggu sedang membantu menurunkan muatan dan penumpang.`
+`Dan akhirnya,`
+` ......seluruh penumpang telah turun dari perahu,`
+` .........lalu kapal pun bertolak menjauhi pulau.`
+`Para sanak saudara mulai tertelan masuk ke dalam pulau.`
+`"Ahhahahaha!`
+` Masih lincah saja kau ya, Maria."`
+`"Maria-chan, hati-hati nanti tersandung.`
+` Hati-hati jalan...!"`
+`"Uu-uu-uu!!`
+` Mau jatuuuh mau jatuuuh, mau tenggelaaam mau tenggelaaam, *cekikikan*!"`
+`...Seluruh sepupuku tercinta yang begitu kurindukan berhamburan melintasi pantai,`
+` ......lalu lenyap tertelan jalan setapak hutan menuju mansion.`
+`Dan tentu saja, Onii-chan pun tampak di antara mereka.`
+`"......Sialaa~n!!`
+` Tunggu, tunggu dulu, Mariaaaa!!`
+` Gesit betul bocah satu ini!"`
+`"*cekikikan*! Uu-uu-uu!`
+` *cekikikan*cekikikan*!"`
+`Maria onee-chan yang kusayangi melesat jauh, dan Onii-chan berlari mengejar di belakangnya.`
+`Mereka berdua ditelan pekatnya rimba.`
+`Menyusul di belakang, Mama dan Papa ikut ditelan oleh hutan.`
+`Sanak keluarga lain satu per satu pun turut tersapu masuk...`
+`......Tersapu pergi, meninggalkan diriku seorang diri...`
+`Dasar bodoh......`
+`Sampai kapan kau mau terus bersenda gurau bermain bersama penyihir di tempat seperti ini......`
+`Cepatlah pulang, ......Onii-chan......!`
+`Jangan tinggalkan aku sendirian...!`
+`Dan sadarilah.`
+`Sadarilah betapa kejam dan sunyinya dunia tempat diriku tercampakkan seorang diri ini...`

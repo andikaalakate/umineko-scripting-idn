@@ -91,7 +91,7 @@
 `Bahkan senja pertama belum dimulai. `
 `Terlalu awal untuk menyerah. `
 `"Benar. `
-`Dan, teori itu tidak dibantah dengan red truth. `
+`Dan, teori itu tidak dibantah dengan Red Truth. `
 `......Saat ini, Teori Battler belum terpatahkan. `
 `Terlalu awal juga mengatakan kalau kamu telah menang." `
 `"Nn, ya, itu benar. `
@@ -107,7 +107,7 @@
 `Segera... `
 `*kekeh*kekeh*...!" `
 `Semua kerabat dan Nanjo terlihat di tempat makan. `
-`Nanjo duduk sendirian, melihat hujan dan angin diluar dengan tenang. `
+`Nanjo duduk sendirian, melihat hujan dan angin di luar dengan tenang. `
 `Krauss duduk sesuai peringkatnya, dengann Natsuhi berdiri di sampingnya. `
 `Kerabat lainnya berkumpul dengan posisi yang berlawanan di ujung meja, saling berbisik... `
 `"...Apakah itu benar?" `
@@ -222,7 +222,7 @@
 `Tapi karena suara ketukan, ekspresinya dipenuhi kekecewaan. `
 `Karena Kinzo mungkin tidak akan mengetok. `
 `"...Permisi. `
-`Aku telah selesai menutup mansion." `
+`Saya telah selesai menutup mansion." `
 `Itu Gohda dan Kumasawa. `
 `Tidak seperti Gohda yang kuat, `
 `sangat langkah bagi Kumasawa, dengan tubuhnya yang tua, untuk bekerja semalam ini. `
@@ -253,8 +253,8 @@
 `Kamu masih bersemangat. `
 `Aku yakin kamu akan bekerja dengan semangat sampai umurmu seratus tahun." `
 `"Nyonya, `
-`maaf, tapi aku telah mempersiapkan makanan ringan. `
-`aku bisa menyediakannya kapan pun, jadi minta saja" `
+`maaf, tapi saya telah mempersiapkan makanan ringan. `
+`saya bisa menyediakannya kapan pun, jadi minta saja" `
 `"Terima kasih. `
 `Kamu sungguh perhatian. `
 `...Tawarkan untuk mengisi ulang kopi kepada mereka." `
@@ -434,7 +434,7 @@
 `"Darah semakin naik ke kepalanya... `
 `Kita hanya bisa membiarkannya bicara." `
 `"...Y-Yah lalu, Ayah. `
-`Langkah apa yang akan kamu ambil terkait ahli waris ?" `
+`Langkah apa yang akan kamu ambil terkait ahli waris?" `
 `"Hmph...... `
 `Karena aku telah kecewa kepada kalian semua, aku tidak ingin memberikannya kepada siapa pun. `
 `Karena itu, keluarga Ushiromiya akan berakhir di sini. `
@@ -677,7 +677,7 @@
 `"...Dengar!! `
 `Ini bukanlah candaan. `
 `Ini adalah taruhan terakhirku, upacara terakhirku, yang paling aku inginkan dalam hidupku! `
-`Sekaran ada lebih dari 13 manusia di pulau ini. `
+`Sekarang ada lebih dari 13 manusia di pulau ini. `
 `Singkatnya, jumlah itu cukup untuk kugunakan sebagai tumbal dalam ritualku! `
 `Jadilah tumbal untuk ritualku!!" `
 `"...Kinzo-san, ...kamu tidak... `
@@ -727,9 +727,9 @@
 `Bangkitlah, Pasukan Memorial Pendragon...!!" `
 `Ketika Kinzo mengangkat tangannya seperti penyanyi opera dan berteriak kepada penonton, `
 `udara pecah seperti kaca, ......dan muncul garis tubuh dari tiga orang yang seharusnya tidak diundang di pulau ini... `
-`"Chiester {ruby:forty‐five:45}, hadir...!" `
-`"Chiester {ruby:four‐one‐zero:410}, hadiiirr!" `
-`"Chiester {ruby:double‐oh:00}, hadir, pak." `
+`"Chiester {ruby:empat-lima:45}, hadir...!" `
+`"Chiester {ruby:empat-satu-nol:410}, hadiiirr!" `
+`"Chiester {ruby:nol-nol:00}, hadir, pak." `
 `Tiga gadis dengan wujud aneh tiba-tiba muncul di belakang Kinzo. `
 `Dari mana? `
 `Kapan? `
@@ -849,7 +849,7 @@
 `datar seperti biasanya. `
 `Tubuhnya lemas, ...terjatuh, dan darahnya bercucuran di lantai... `
 `"......Genji-sama........." `
-`"......Kami hanyalah...bidak penyihir. `
+`"......Kami hanyalah...Piece penyihir. `
 `......Tidak lebih, ......tidak lebih..." `
 `Dari kelemahan dan rasa frustrasi... `
 `tidak, ...wajah pasrah dari Shannon dan Kanon, tidak ada yang memiliki harapan bahwa mereka akan diselamatkan. `
@@ -931,13 +931,13 @@
 `"Jangan pikirkan. `
 `Dorongan sebesar ini dibutuhkan untuk membangunkanku dari mimpiku." `
 `"Ini adalah temanku, pelayan yang dapat diandalkan dan salah satu dari 72 Iblis Agung, Ronove." `
-`"Senang bertemu dengan anda" `
+`"Senang bertemu dengan Anda" `
 `Dia memperkenalkannya untuk siapa? `
 `...Krauss dan Kyrie, yang masih terduduk di lantai, Nanjo, Gohda dan Kumasawa... `
 `hanya bisa kaget melihat pria paruh baya yang tidak mereka kenali... `
 `Hanya Shannon dan Kanon yang tampaknya mengenalnya, dan mereka menunduk dengan hormat... `
-`"...Jadi, aku tidak bisa menyapa Genji. `
-`Aku harap dia bisa menepati janjinya tanpa rasa sakit." `
+`"...Jadi, saya tidak bisa menyapa Genji. `
+`Saya harap dia bisa menepati janjinya tanpa rasa sakit." `
 `"Serangan langsung ke kepalanya menyebabkannya mati dengan sekejap...! `
 `Dia tidak sempat merasa sakit." `
 `"Begitu? `
@@ -955,7 +955,7 @@
 `"...Bahkan jika aku menolak, hal seperti itu tidak akan diizinkan bagi mereka yang dipanggil oleh kekuatanmu. `
 `Sesuai kehendakmu, Grandmaster." `
 `"......Meski begitu, sungguh orang yang menakutkan. `
-`Dipikir-pikir dia memanggil Pasukan Saudari Chiester, lalu aku, dan bahkan {f:5:Virgilia}... `
+`Dipikir-pikir dia memanggil Pasukan Saudari Chiester, lalu saya, dan bahkan {f:5:Virgilia}... `
 `...Meskipun terbatas hanya di daerah tertentu, tapi tak terbayangkan dia bisa melampaui Nona... Sangat menakutkan. `
 `Keluarga Ushiromiya sangat menakutkan." `
 `"Supaya berhasil melakukan ritual untuk menghidupkan kembali {f:5:Beatrice}, Aku akan berusaha sekeras mungkin. `
@@ -974,13 +974,13 @@
 `......Aku harap dia tidak menyerah." `
 `"......Dia telah mempelajari banyak hal, kan? `
 `Setelah sejauh ini, dia tidak akan menyerah. `
-`Mungkin, aku bisa bilang begitu. `
+`Mungkin, saya bisa bilang begitu. `
 `Pu ku ku! `
 `......Kalau begitu, sudah saatnya kita menikmati panggung tempat kita berdiri? `
 `Kali ini tokoh utamanya adalah Grandmaster. `
-`Aku berharap penulisan kali ini berbeda seperti milik Nona." `
+`Saya berharap penulisan kali ini berbeda seperti milik Nona." `
 `Ketika Kinzo berkonsentrasi pada kekuatan sihirnya, ...sebuah cahaya berkumpul di udara, berputar, `
-`...dan lingkaran sihir tergambar dengan cahaya merah. `
+`...dan Magic Circle tergambar dengan cahaya merah. `
 `Dan dengan suara seperti kaca pecah, ......iblis baru terlihat dari sana. `
 `"...Kerja bagus karena telah menjawab panggilanku. `
 `...Gaap, salah satu dari 72 Iblis Agung...!" `
@@ -1048,7 +1048,7 @@
 `"Data Link siap. `
 `Nihi! `
 `Haruskah kita membidik?" `
-`"Tidak, aku tidak mengizinkannya. `
+`"Tidak, saya tidak mengizinkannya. `
 `Mereka adalah korban yang berharga. `
 `Tunggu izin dari Grandmaster." `
 `"Tuan {f:5:Goldsmith} yang hebat...! `
@@ -1075,7 +1075,7 @@
 `*kekeh*kekeh*..." `
 `"......Ya tampaknya, pria memang selalu aneh. `
 `Aku tidak mengerti esensi dari bermain dengan risiko tinggi." `
-`"Astaga, aku kira kamu menyukainya." `
+`"Astaga, saya kira Anda menyukainya." `
 `"Tentu saja. `
 `Jika seorang pria berbisik tentang hal yang berisiko dan cinta, aku akan jatuh cinta. `
 `...Tapi kalau dia ganteng!" `
@@ -1123,7 +1123,7 @@
 `...Aaaah, seriusan, biarkan aku bersantai dulu... `
 `Jangan buat orang-orang aneh itu semakin banyak...!! `
 `"*kekeh*kekeh*kekeh*! Aku tidak bisa melakukan itu, mereka akan semakin banyak!! `
-`Aku akan melanggar aturan "lingkaran tertutup" bodoh yang selalu diagung-agungkan manusia, lagi dan lagi...! `
+`Aku akan melanggar aturan "Closed Circle" bodoh yang selalu diagung-agungkan manusia, lagi dan lagi...! `
 `Selamat datang di permainanku, `
 `Gaap!" `
 `"......Lama tidak berjumpa, Riiche. `
@@ -1137,8 +1137,8 @@
 `...Senyuman itu terasa mengerikan. `
 `"Sepertinya dia teman Beato. `
 `...Artinya dia termasuk orang aneh di antara orang aneh lainnya. `
-`Ngomong-ngomong, mereka mengatakan sesuatu tentang closed circle, tapi apa maksudnya?" `
-`"Novel misteri pembunuhan yang terjadi di tempat yang tertutup dari dunia luar, seperti Rokkenjima sekarang, sering disebut lingkaran tertutup. `
+`Ngomong-ngomong, mereka mengatakan sesuatu tentang Closed Circle, tapi apa maksudnya?" `
+`"Novel misteri pembunuhan yang terjadi di tempat yang tertutup dari dunia luar, seperti Rokkenjima sekarang, sering disebut Closed Circle. `
 `Karena tempatnya tertutup dari dunia luar, mirip seperti lingkaran yang tertutup. `
 `...Karena itu, biasanya, jumlah tokoh dan tersangka terbatas." `
 `"Memiliki kandidat tersangka baru yang ditambahkan dari luar lingkaran melangar etika novel misteri. `
@@ -1169,7 +1169,7 @@
 `...Apa maksudnya...?" `
 `"Seperti yang dikatakannya. `
 `...Ingatlah senja pertama di permainan pertama. `
-`...Ketika mayat orang-orang dewasa ditemukan di gudang kebun dengan lingkaran sihir yang tergambar di atasnya. `
+`...Ketika mayat orang-orang dewasa ditemukan di gudang kebun dengan Magic Circle yang tergambar di atasnya. `
 `Ingat?" `
 `Episode 1. `
 `Senja pertama. `
@@ -1194,7 +1194,7 @@
 `...Singkatnya, sampai akhir tidak jelas apakah itu benar-benar Ayah atau tidak. `
 `"Jika perdebatan ini terjadi di permainan pertama, `
 `Aku mungkin akan menyatakan begitu, karena identitas Ayah dan yang lainnya mustahil untuk dipastikan, ada kemungkinan salah satu dari mereka hanya mayat palsu. `
-`...Lagi pula, Beato tidak mengatakan apapun dengan red truth saat itu." `
+`...Lagi pula, Beato tidak mengatakan apapun dengan Red Truth saat itu." `
 `"Selamat. Itu benar. `
 `......Kematian palsu adalah hal dasar dalam misteri. `
 `Bahkan jika kamu menyuruh dokter memeriksa mayatnya, kamu tidak akan percaya kalau kamu curiga dia merupakan salah satu dari komplotan pelaku. `
@@ -1202,23 +1202,23 @@
 `"Kamu bisa mencurigai kematian palsu di semua mayat, berhipotesis kalau salah satu atau lebih dari mereka adalah sang pelaku. `
 `...Itu adalah langkah yang tidak disukai Battler, tapi itu adalah langkah paling mendasar untuk menghadapi penyihir." `
 `"Ya, benar. `
-`Itulah mengapa Beato mulai menggunakan red truth. `
-`...Dengan red truth, dia bisa melakukan otopsi yang sempurna." `
+`Itulah mengapa Beato mulai menggunakan Red Truth. `
+`...Dengan Red Truth, dia bisa melakukan otopsi yang sempurna." `
 `"*kekeh*kekeh*! `
 `Begitulah. `
 `Umumnya, untuk senja pertama, `
-`Aku akan menggunakan red truth, mengonfirmasi kematian mereka berenam. `
-`Namun, seperti yang kamu tahu, strategiku sekarang berkebalikan dari sebelumnya, dan aku akan menggunakan red truth...!" `
-`"Karena kamu menggunakannya sebagai dasar untuk melakukan serangan balik, aku tidak akan menggunakan red truth dengan gampang. `
-`Aku akan membuatmu selemah mungkin hanya dengan satu red truth, sesedikit mungkin! `
-`Pada akhirnya, Artinya, saya akan mengizinkan semua pendapat yang berkaitan dengan ruangan tertutup, `
-`dan aku hanya perlu menghancurkan salah satunya dengan red truth." `
+`Aku akan menggunakan Red Truth, mengonfirmasi kematian mereka berenam. `
+`Namun, seperti yang kamu tahu, strategiku sekarang berkebalikan dari sebelumnya, dan aku akan menggunakan Red Truth...!" `
+`"Karena kamu menggunakannya sebagai dasar untuk melakukan serangan balik, aku tidak akan menggunakan Red Truth dengan gampang. `
+`Aku akan membuatmu selemah mungkin hanya dengan satu Red Truth, sesedikit mungkin! `
+`"Artinya, tidak peduli bagaimana pun aku mengizinkanmu mengoceh sesuka hati soal teorimu tentang tiap Locked Room, pada akhirnya,`
+` aku hanya perlu menghancurkan salah satunya dengan satu Red Truth saja."`
 `"Ihihi! `
 `Walaupun kamu selalu mengganguku, saat aku mulai menyerang balik, kamu akan kembali bersembunyi di dalam cangkangmu. `
 `Hentikan candaanmu." `
-`"Bagaimanapun, aku tidak mau menggunakan red truth, aku ingin jadi orang pelit saja! `
+`"Bagaimanapun, aku tidak mau menggunakan Red Truth, aku ingin jadi orang pelit saja! `
 `Aku ingin menghabisi Battleeer!! `
-`Tapi bagaimana aku bisa memastikan kematian seseorang tanpa red truth? `
+`Tapi bagaimana aku bisa memastikan kematian seseorang tanpa Red Truth? `
 `Aku khawatir. `
 `...Kemudian, Gaap memberikanku ide! `
 `Caranya sangat simpel. `
@@ -1235,12 +1235,12 @@
 `"......Yang jelas, `
 `bahkan jika setengah kepala mereka dihancurkan, kita tidak boleh berasumsi bahwa mereka sudah meninggal saat itu." `
 `"aku paham. `
-`...Sejak Beato bersikap sok kuat dan menolak menggunakan red truth, kita akan mencurigai semuanya. `
+`...Sejak Beato bersikap sok kuat dan menolak menggunakan Red Truth, kita akan mencurigai semuanya. `
 `...Tentu saja, Aku nggak bakal percaya teori pembunuhan dengan sihir yang dilakukan oleh para Chiester nee-san yang menyebalkan itu." `
 `"*cekikik* `
 `Kamu menjadi lebih pintar. `
 `...Jika ini terjadi di permainan pertama, kamu akan percaya segalanya." `
 `"*kekeh*kekeh*! `
 `Seperti yang kuharapkan dari seorang rival. `
-`Karena tidak adanya red truth sekarang, dia bisa membayangkan apapun yang dia mau dan berargumen sesukanya. `
-`Di saat-saat terakhir, di saat yang paling cocok, aku akan langsung menghabisinya dengan red truth...!" `
+`Karena tidak adanya Red Truth sekarang, dia bisa membayangkan apapun yang dia mau dan berargumen sesukanya. `
+`Di saat-saat terakhir, di saat yang paling cocok, aku akan langsung menghabisinya dengan Red Truth...!" `
