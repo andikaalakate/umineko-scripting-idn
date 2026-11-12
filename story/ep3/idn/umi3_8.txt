@@ -65,7 +65,7 @@
 `"Apa itu?! `
 `Tulisan aneh ini tidak hanya di sini, tapi juga ada di tempat lain?! `
 `Haha, mana mungkin ini adalah deklarasi perang dari penyihir hutan {f:5:Beatrice}, kan?" `
-`Hideyoshi mencoba mengolok-oloknya, tapi menatap lingkaran sihir menyeramkan ini sambil mendengarkan angin dan hujan benar-benar membuatnya terasa seperti pesan dari penyihir. `
+`Hideyoshi mencoba mengolok-oloknya, tapi menatap Magic Circle menyeramkan ini sambil mendengarkan angin dan hujan benar-benar membuatnya terasa seperti pesan dari penyihir. `
 `...Cat merah cerah yang menetes membuat orang berpikir tentang darah, yang membuatnya semakin menyeramkan. `
 `Hideyoshi mencoba membuka pintu, tapi pintu itu sudah terkunci. `
 `...Secara umum, ruang tamu tidak pernah dikunci. `
@@ -86,14 +86,14 @@
 `Mereka aman, kan? `
 `Aku akan pergi memeriksa, dan saat di sana, aku akan melihat apakah tidak ada pelayan di sana." `
 `"Kalau begitu, kita berpisah. `
-`Sementara kau pergi ke rumah tamu untuk melihat bagaimana keadaan anak-anak itu, kami akan menyelidiki di dalam mansion." `
+`Sementara kau pergi ke guesthouse untuk melihat bagaimana keadaan anak-anak itu, kami akan menyelidiki di dalam mansion." `
 `"......Aku tidak mau memikirkannya, `
-`tapi mungkin lingkaran sihir aneh ini tidak hanya ada di tempat-tempat yang sudah kita temukan." `
+`tapi mungkin Magic Circle aneh ini tidak hanya ada di tempat-tempat yang sudah kita temukan." `
 `"...Kita mungkin terjebak dalam permainan aneh Ayah. `
 `...Aku akan menemuinya dan mendengarkan situasinya. `
 `...Walaupun, aku ragu dia akan mendengarkanku." `
 `Para orang dewasa berpisah. `
-`Hasilnya, mereka memastikan bahwa keempat anak itu aman di tempat yang sesebut kamar sepupu, di lantai dua rumah tamu. `
+`Hasilnya, mereka memastikan bahwa keempat anak itu aman di tempat yang sesebut kamar sepupu, di lantai dua guesthouse. `
 `Mereka tampaknya begadang semalam bermain. `
 `Semua dari mereka mendengkur dengan keras, jadi Rosa memutuskan untuk tidak membangunkan mereka. `
 `Selain itu, Nanjo, yang telah kembali lebih awal malam sebelumnya untuk beristirahat, juga aman. `
@@ -124,7 +124,7 @@
 `Mungkin Nii-san dan yang lain telah menemukan sesuatu seperti itu di mansion." `
 `"Dokter Nanjo, `
 `apakah kai mendengar sesuatu tentang ini?" `
-`"...Maaf, saya tidak tau apa yang sedang terjadi. `
+`"...Maaf, saya tidak tahu apa yang sedang terjadi. `
 `Namun... ya, tentu saja, `
 `saya bisa membayangkan Kinzo-san merencanakan sesuatu dalam skala besar." `
 `"...Mungkin sebaiknya kita kembali ke mansion untuk saat ini? `
@@ -132,7 +132,7 @@
 `"Jika saya tidak mengganggu, saya juga akan ikut." `
 `"Aku... aku akan tinggal di sini. `
 `...Anak-anak sedang tidur di atas. `
-`Kita tidak tau apa yang sedang terjadi. `
+`Kita tidak tahu apa yang sedang terjadi. `
 `Kita tidak bisa meninggalkan mereka sendirian." `
 `"...Benar. `
 `Aku akan tinggal bersama Rosa-san dan menjaga tempat ini. `
@@ -142,7 +142,7 @@
 `Pada saat yang sama, di mansion... `
 `Dengan cara yang sulit dipercaya, ...atau mungkin dengan cara yang tidak mengenakan... `
 `Perkiraan Rudolf tepat. `
-`...Lingkaran sihir yang sama yang digambar di pintu ruang boiler dan ruang tamu...ditemukan di beberapa tempat di seluruh mansion. `
+`...Magic Circle yang sama yang digambar di pintu ruang boiler dan ruang tamu...ditemukan di beberapa tempat di seluruh mansion. `
 `"Aniki...! `
 `Bagaimana keadaan Ayah?" `
 `"Tidak ada gunanya. `
@@ -151,29 +151,29 @@
 `"...Tidak ada tanda-tanda para pelayan. `
 `...Ke mana mereka menghilang...?" `
 `"Ini tidak lucu. `
-`Ayah dan para pelayan bersembunyi, dan ada lingkaran sihir aneh di seluruh mansion. `
+`Ayah dan para pelayan bersembunyi, dan ada Magic Circle aneh di seluruh mansion. `
 `...Apa yang sedang terjadi di dunia ini...?!" `
 `Tidak hanya di pintu ruang boiler dan pintu ruang tamu. `
 `Ada dua di lantai dua... `
 `dan satu di lantai tiga, total lima lingkaran. `
-`Semua lingkaran sihir itu sama, dan semua pintu terkunci, jadi mereka tidak bisa memeriksa isi ruangan. `
+`Semua Magic Circle itu sama, dan semua pintu terkunci, jadi mereka tidak bisa memeriksa isi ruangan. `
 `"...Bagaimanapun, kita tangani ruang boiler dulu. `
 `Gawat kalau sesuatu rusak dan terbakar atau meledak. `
 `...Jadi kita butuh kuncinya." `
 `"Kuncinya seharusnya ada di kotak kunci di ruang pelayan." `
 `Mereka mencari di kotak kunci itu. `
-`Karena setiap pelayan membawa kunci utama mereka sendiri, kunci-kunci itu tidak disimpan di sana. `
+`Karena setiap pelayan membawa Master Key mereka sendiri, kunci-kunci itu tidak disimpan di sana. `
 `Tapi, semua kunci pribadi seharusnya ada di sana. `
 `"......Aku tidak percaya mereka berhasil memasukkan begitu banyak kunci ke dalam sana." `
 `"...Itu tidak ada di sini. `
 `Tidak peduli seberapa keras kita mencari, kunci ruang boiler tidak ada di sini." `
 `"Lihat, Aneki. `
-`...Hanya kunci-kunci untuk ruangan yang memiliki lingkaran sihir yang digambar di atasnya... `
+`...Hanya kunci-kunci untuk ruangan yang memiliki Magic Circle yang digambar di atasnya... `
 `yang benar-benar hilang." `
 `"...Benar. `
 `...Betapa menyebalkannya..." `
-`"Seolah-olah ada yang tidak ingin kita masuk ke kamar-kamar dengan lingkaran sihir itu. `
-`...Tidak, mereka repot-repot membuat lingkaran sihir itu terlihat jelas, jadi mungkin mereka ingin kita masuk..." `
+`"Seolah-olah ada yang tidak ingin kita masuk ke kamar-kamar dengan Magic Circle itu. `
+`...Tidak, mereka repot-repot membuat Magic Circle itu terlihat jelas, jadi mungkin mereka ingin kita masuk..." `
 `"Aku pikir yang terakhir. `
 `...Ini bukan film, jadi menghancurkan pintu mungkin tidak mungkin. `
 `Memecahkan jendela mungkin bisa jadi solusi." `
@@ -184,7 +184,7 @@
 `"Selamat pagi. `
 `...Aku dengar ada hal aneh yang terjadi." `
 `"Selamat pagi, Dokter Nanjo. `
-`...Maaf telah membangunkan anda begitu pagi." `
+`...Maaf telah membangunkan Anda begitu pagi." `
 `"Ada apa? `
 `Apakah kau menemukan surat atau sesuatu? `
 `Aku yakin kau sudah menemukan sesuatu seperti itu sekarang..." `
@@ -192,9 +192,9 @@
 `Aku juga yakin ini adalah lelucon besar atau permainan Ayah... `
 `Tapi jika itu benar, seharusnya ada surat yang memberitau kita tentang hal itu. `
 `Seperti surat yang diberikan kepada Maria-chan." `
-`"Bagaimana jika surat Maria-chan sebenarnya adalah pengumuman yang memberitahu kita bahwa permainan sudah dimulai? `
+`"Bagaimana jika surat Maria-chan sebenarnya adalah pengumuman yang memberi tahu kita bahwa permainan sudah dimulai? `
 `Aturan permainan, "coba selesaikan teka-teki nisan", sudah dijelaskan dengan jelas." `
-`"Lalu, apa yang mungkin diwakili oleh lima lingkaran sihir yang kita temukan di mansion? `
+`"Lalu, apa yang mungkin diwakili oleh lima Magic Circle yang kita temukan di mansion? `
 `...Dan pelayan-pelayan yang hilang?" `
 `"...Natsuhi nee-san, `
 `berapa banyak pelayan yang ada hari ini secara total...?" `
@@ -202,7 +202,7 @@
 `......Genji, Gohda... `
 `...lima orang, tapi kenapa?" `
 `"...Jadi, ada lima pelayan. `
-`Ada juga lima lingkaran sihir. `
+`Ada juga lima Magic Circle. `
 `...Mungkin hanya kebetulan, tapi aku tidak suka itu." `
 `"...Nii-san, `
 `ayo kita pecahkan jendela. `
@@ -227,7 +227,7 @@
 `Tirai itu terbang ke samping. `
 `...Mereka bisa melihat ke ruang tamu yang mereka kenal baik. `
 `Mereka sedikit lega. `
-`...Mereka pikir mungkin ada lingkaran sihir aneh lain di dalam ruangan, `
+`...Mereka pikir mungkin ada Magic Circle aneh lain di dalam ruangan, `
 `atau mungkin jejak upacara aneh. `
 `Bagaimanapun, mereka tidak ingin berlama-lama di luar dalam hujan, `
 `jadi keenam orang itu: Krauss, Natsuhi, Eva, Hideyoshi, Rudolf, dan Nanjo, masuk ke ruang tamu bersama-sama. `
@@ -266,7 +266,7 @@
 `Kalau kau tidak bisa membantah, mending mundur saja. `
 `Giliranmu. `
 `Kalau kau tidak melakukan sesuatu atau lewat... `
-`atau menyerah, kita tidak akan kemana-mana." `
+`atau menyerah, kita tidak akan ke mana-mana." `
 `"............am." `
 `"...Hah? `
 `Apa itu? `
@@ -287,10 +287,10 @@
 `Siapa peduli dengan permainanmu?! `
 `Aku tidak akan ikut-ikutan dengan ituuuuu!! `
 `Kalau giliranmu tidak akan datang sampai giliranku selesai, maka tunggu saja selamanya!! `
-`Aaaah, aku tidak tau, aku tidak tau, aku tidak mengerti!! `
+`Aaaah, aku tidak tahu, aku tidak tahu, aku tidak mengerti!! `
 `Aku tidak akan menerima penyihir atau sihir, aku tidak akan menerima sesuatu yang kacau!! `
 `Uuooooooooooohhh, aku bilang jangan bicara padakuuuuuuuuuuuuuuuuuuuuu!!!" `
-`...Aku tidak tau apa-apa lagi. `
+`...Aku tidak tahu apa-apa lagi. `
 `Setelah melihat sesuatu yang kacau ini, bagaimana aku bisa menolaknya...? `
 `Aku berjalan tanpa tujuan di taman mawar. `
 `...Hujan dan angin kencang, tapi itu tidak berarti tubuhku basah. `
@@ -313,8 +313,8 @@
 `...Semakin aku tendang tanah ini, `
 `......semakin terasa hal itu tidak mungkin terjadi. `
 `Tapi, karena alasan itu, aku tidak bisa menjelaskannya dengan apa pun selain sihir... `
-`"...Kalau itu adalah ruangan tertutup dengan kunci yang terkunci di dalamnya, `
-`aku tau itu mungkin merupakan perpanjangan dari hal-hal yang sering kau lihat dalam novel detektif." `
+`"...Kalau itu adalah Locked Room dengan kunci yang terkunci di dalamnya, `
+`aku tahu itu mungkin merupakan perpanjangan dari hal-hal yang sering kau lihat dalam novel detektif." `
 `"...Tapi itu...? `
 `Benda besar yang mencolok itu...? `
 `Sialan......" `
@@ -327,7 +327,7 @@
 `"......Aku yakin kau sudah mati. `
 `Jadi, kau selamat." `
 `"Tidak, aku memang sudah mati. `
-`...Sekarang, aku hanyalah bidak catur yang kalah yang berkeliaran di luar papan catur." `
+`...Sekarang, aku hanyalah Piece catur yang kalah yang berkeliaran di luar papan catur." `
 `"Kau guru Beato, kan? `
 `Jadi, dengan kata lain, kau juga seorang penyihir." `
 `"...Ya, itu benar." `
@@ -348,7 +348,7 @@
 `Kita sudah melewati level trik dan hal-hal yang bisa dijelaskan dengan pelaku manusia!! `
 `Aaaaaaaaaaahh, sialan, sialan, sialan, sialan!!" `
 `"Tenanglah. `
-`...Aku hanyalah sebuah bidak di papan permainan anak itu. `
+`...Aku hanyalah sebuah Piece di Game Board anak itu. `
 `Setelah dihilangkan dari papan itu, aku bukan lagi makhluk yang mampu melakukan apa pun. `
 `Tapi kau adalah lawan anak itu. `
 `Selama kau tidak menyerah, kau akan selalu memiliki kekuatan untuk membalas." `
@@ -362,7 +362,7 @@
 `Tolong, berikan aku sihir yang hebat untuk menghancurkan dadanya dengan satu pukulan...!! `
 `Hah, yang benar saja!" `
 `"Aku dengar dalam sihir Jepang, ada upacara untuk memohon hujan. `
-`Apakah kau tau tentang itu?" `
+`Apakah kau tahu tentang itu?" `
 `"Upacara hujan? `
 `Itu yang kau lempar barang ke api dan menari sebagai persembahan? `
 `...Itu bukan sihir. `
@@ -398,26 +398,26 @@
 `...Seperti upacara hujan yang baru saja kita bicarakan." `
 `"Apakah orang-orang zaman dahulu menyadari bahwa ada penjelasan ilmiah, `
 `bahwa api menghasilkan panas yang menyebabkan arus udara naik yang memanggil awan? `
-`Bahkan tanpa memahami hal-hal ini, mereka setidaknya tau hasilnya." `
+`Bahkan tanpa memahami hal-hal ini, mereka setidaknya tahu hasilnya." `
 `"...Itu mungkin terjadi sering kali. `
 `Hal itu disebut "pengetahuan nenek moyang". `
-`Bahkan tanpa memahami alasannya, melalui pengalaman yang panjang, mereka tau mereka akan mendapat hasil. `
+`Bahkan tanpa memahami alasannya, melalui pengalaman yang panjang, mereka tahu mereka akan mendapat hasil. `
 `...Fenomena yang prinsipnya tidak mereka pahami mungkin sama dengan sihir bagi mereka." `
 `Seperti yang baru saja dikatakan orang ini, orang-orang kuno yang tidak memahami prinsip-prinsip itu mungkin percaya, `
 `kalau melalui upacara hujan, keinginan mereka akan sampai ke langit dan membuat hujan turun. `
 `Bagi mereka, itu tentu saja sihir. `
 `Selama mereka tidak memahami arus udara naik... `
 `"Kalau kau menekan tombol listrik, lampu akan menyala. `
-`...Anak-anak tidak tau prinsip ilmiah di balik mengapa lampu menyala, `
-`mereka hanya tau hasilnya saat menekan saklar. `
+`...Anak-anak tidak tahu prinsip ilmiah di balik mengapa lampu menyala, `
+`mereka hanya tahu hasilnya saat menekan saklar. `
 `Jika mereka mendapatkan hasil tersebut tanpa mengetahui prinsip-prinsipnya, bukankah itu membuatnya terasa seperti sihir bagi mereka?" `
 `"......Itu cukup menarik. `
 `...Ya, secara logis, itu benar. `
-`...Misalnya, aku tidak tau kenapa tabung Braun di TV menampilkan gambar. `
+`...Misalnya, aku tidak tahu kenapa tabung Braun di TV menampilkan gambar. `
 `Tapi, menurutku, melihat gambar di TV adalah hal yang sangat normal. `
-`Bahkan kalau aku tidak memahami prinsip di balik tabung Braun, setidaknya ali tau "Kalau aku menekan tombol, aku bisa menonton TV". `
+`Bahkan kalau aku tidak memahami prinsip di balik tabung Braun, setidaknya aku tahu "Kalau aku menekan tombol, aku bisa menonton TV". `
 `...Itu sama saja dengan mengadakan upacara hujan tanpa memahami arus naik. `
-`...Dengan kata lain, kalau aku tidak tau prinsipnya, bahkan TV pun sama seperti sihir... `
+`...Dengan kata lain, kalau aku tidak tahu prinsipnya, bahkan TV pun sama seperti sihir... `
 `atau bahkan sihir itu sendiri, mungkin." `
 `"Apa kau tahu struktur tabung Braun? `
 `Pernahkah kau membongkarnya dan melihat bagian dalamnya?" `
@@ -435,7 +435,7 @@
 `"Y-Ya, sekarang memang tidak bisa dibuktikan, `
 `...tapi nanti, aku bisa membongkar TV di suatu tempat dan menunjukkan padamu, dan langsung memenangkan argumen!" `
 `"Jadi, dengan kata lain, `
-`teori "magis"ku gremlin terkunci di dalam tabung Braun dan menampilkan gambar dengan sihir... `
+`"Magic Theory"-ku gremlin terkunci di dalam tabung Braun dan menampilkan gambar dengan sihir... `
 `tidak mungkin dibantah sampai kita bisa membuktikan isi tabung Braun, kan?" `
 `"......Erk, `
 `......apa sih, ini salah satunya? `
@@ -463,7 +463,7 @@
 `Meskipun hanya ada satu kucing di dalam kotak, `
 `kotak itu berisi seekor kucing hidup dan seekor kucing mati, membentuk dunia terpisah yang aneh. `
 `Itulah yang kini menjadi Rokkenjima. `
-`...Pulau ini kini menjadi dunia yang berbeda di mana teori ilmiah dan teori magis dapat ada secara bersamaan. `
+`...Pulau ini kini menjadi dunia yang berbeda di mana teori ilmiah dan Magic Theory dapat ada secara bersamaan. `
 `...Bagi seorang penduduk dunia sains seperti dirimu, `
 `sekilas, mungkin terasa seolah-olah pulau ini telah tersedot ke dalam dunia sihir. `
 `Itu mungkin tidak salah, tetapi tidak akurat. `
@@ -501,7 +501,7 @@
 `jumlahnya berkurang oleh keputusan dan menjadi satu." `
 `"......Jadi, kalau dari kata-katamu itu, `
 `...pulau ini saat ini adalah dunia sebelum melihat ke dalam tabung Braun, kan...? `
-`Makanya, teori sains dan teori sihir tidak bisa dibantah. `
+`Makanya, teori sains dan Magic Theory tidak bisa dibantah. `
 `Dan karena keduanya tidak bisa dibantah-" `
 `"Keduanya bisa ada sebagai kebenaran. `
 `Oleh karena itu, baik penyihir maupun sihir dapat ada. `
@@ -511,7 +511,7 @@
 `......Apakah kau paham...?" `
 `".........Dengan kata lain, `
 `...seberapa hebatpun sihir yang ditunjukkan Beato kepadaku, `
-`...itu hanyalah pernyataan dari sebuah "teori sihir", dan tidak membantah posisiku." `
+`...itu hanyalah pernyataan dari sebuah "Magic Theory", dan tidak membantah posisiku." `
 `"Jadi, 'tak peduli jenis sihir apa yang Beato tunjukkan padaku di dunia ini, `
 `itu tidak bisa menjadi bukti kalau sihir itu ada'." `
 `"Benar. `
@@ -524,7 +524,7 @@
 `"......Aku... mengerti... `
 `...Tetap saja, `
 `dengan argumen itu, jika aku menunjukkan argumen yang kuat dengan "teori sains" ku, `
-`dan bertabrakan langsung dengan "teori sihir" miliknya, aku juga tidak bisa mengalahkannya. `
+`dan bertabrakan langsung dengan "Magic Theory" miliknya, aku juga tidak bisa mengalahkannya. `
 `Di atas itu, keputusan akhir tidak akan datang sampai kita melihat ke dalam tabung Braun." `
 `"......Di mana tabung Braun di dunia ini? `
 `...Karena itu ada, seharusnya tidak ada alasan bagi kita untuk berdebat. `
@@ -576,7 +576,7 @@
 `"Mari kita kembali. `
 `Ke tempat pertempuran." `
 `"...O-Oh, Battler...! `
-`Kemana kamu pergi? `
+`Ke mana kamu pergi? `
 `*terkekeh*! `
 `Aki kira pecundang tidak pernah kembali untuk lebih." `
 `"...Maaf telah membuatmu menunggu. `
@@ -586,7 +586,7 @@
 `Bukankah itu tidak mungkin dijelaskan tanpa fantasi? `
 `Hihhyahhahahahahahahahahahahahaah?!" `
 `"...Nyonya, `
-`bukankah anda baru saja berjanji untuk bersikap baik dan lebih anggun?" `
+`bukankah Anda baru saja berjanji untuk bersikap baik dan lebih anggun?" `
 `"Ahhyahahahahaha, oh tidak, oh tidak. `
 `Aku jadi sangat senang saat melihat wajah Battler. `
 `Lihat, lihat, lihat, bagaimana kau akan menanggapi pertarungan tadi, Battler? `
@@ -632,11 +632,11 @@
 `D-dengan balasan itu...?! `
 `Kekuatan itu, `
 `...m-mungkinkah...?!" `
-`"...Apakah anda lupa, Nyonya? `
+`"...Apakah Anda lupa, Nyonya? `
 `Itu adalah Teknik Pengurangan Dunia Berlapis. `
-`Kekuatan Penyihir Terbatas, penangkal kekuatan Penyihir Tak Terbatas. `
+`Kekuatan Penyihir Terbatas, penangkal kekuatan Penyihir Tanpa Akhir. `
 `Hanya Penyihir Tak Berbatas yang dapat merasakannya, dan teknik ini paling efektif melawan penyihir semacam itu." `
-`"Kotak Kucing Schrodinger?! `
+`"Schrödinger's Cat Box?! `
 `......Si penyihir tua itu... Apa maksudnya memberi petunjuk seperti itu!!" `
 `"Tidak ada waktu lagi. `
 `Termasuk lima pelayan dan Kakek, ada enam mayat! `

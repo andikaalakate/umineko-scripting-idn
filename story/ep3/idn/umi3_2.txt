@@ -5,7 +5,7 @@
 `Apalagi karena saat itu kita masih kecil, dalam enam tahun ini kita semua sudah banyak berubah. `
 `Kalau aku tidak diperkenalkan tadi, mungkin aku pun tidak akan mengenalimu." `
 `"Serius? `
-`Aku langsung tau dia Battler kok. `
+`Aku langsung tahu dia Battler kok. `
 `Dan saat dia buka mulut, aku makin yakin." `
 `"Uu-. `
 `Maria baru ketemu. `
@@ -13,7 +13,7 @@
 `"Benar juga. `
 `Maria-sama saat itu baru berusia tiga tahun." `
 `"Yah, aku juga sama. `
-`Aku cuma tau Maria saat dia berusia tiga tahun, dan karena dia sudah tumbuh besar begini, tentu saja aku tidak akan mengenalinya." `
+`Aku cuma tahu Maria saat dia berusia tiga tahun, dan karena dia sudah tumbuh besar begini, tentu saja aku tidak akan mengenalinya." `
 `Setelah makan siang, kami semua pergi berjalan-jalan di pantai, berbincang, dan bersantai. `
 `Orang tua kami sepertinya sedang membicarakan sesuatu yang rumit dan mencurigakan, jadi kami meninggalkan mereka. `
 `...Seperti yang sudah kuduga sejak awal, pembicaraan berpusat padaku, karena aku sudah enam tahun tidak datang. `
@@ -29,7 +29,7 @@
 `Kau tahu, itu agak menyakitkan, loh." `
 `"Ayolah, ini sudah enam tahun lalu, kan? `
 `Justru aku yang kasihan, dipaksa mengingat...!" `
-`"...Jadi maksud anda, anda tidak ingat dengan baik karena itu sudah enam tahun lalu? `
+`"...Jadi maksud Anda, Anda tidak ingat dengan baik karena itu sudah enam tahun lalu? `
 `Saya bisa mengingatnya sejelas seolah baru kemarin..." `
 `"Shannon punya ingatan yang bagus ya. `
 `Kau masih ingat dengan jelas hal-hal yang Battler lakukan dan katakan waktu itu, ya?" `
@@ -206,7 +206,7 @@
 `Aku tidak pernah menganggap keluarga Ushiromiya sebagai keluarga bangsawan, ...tapi cinta dengan seorang pelayan... `
 `Tidak pernah kubayangkan akan ada dua pasangan Romeo dan Juliet tepat di sampingku... `
 `Bibi Eva mungkin akan menjadi penghalang bagi cinta George-aniki dan Shannon-chan. `
-`Kalau Bibi Eva sampai tau bahwa Shannon-chan adalah pasangan dari satu-satunya putra kesayangannya, `
+`Kalau Bibi Eva sampai tahu bahwa Shannon-chan adalah pasangan dari satu-satunya putra kesayangannya, `
 `dia mungkin akan menjerit marah karena merasa Shannon telah merebut George-nya yang berharga. `
 `Dan hubungan antara Jessica dan Kanon-kun mungkin akan sama sulitnya. `
 `Bibi Natsuhi juga sangat keras dalam hal seperti itu. `
@@ -366,8 +366,8 @@
 `"T-Terima kasiiiiih, `
 `{f:5:Beatrice}!!" `
 `Wajah Maria, yang tadi penuh kesedihan, kini berubah menjadi senyum lebar. `
-`Maria tau. `
-`Dia tau tidak ada yang mustahil bagi sihir {f:5:Beatrice}. `
+`Maria tahu. `
+`Dia tahu tidak ada yang mustahil bagi sihir {f:5:Beatrice}. `
 `Jadi dia yakin {f:5:Beatrice} pasti bisa menemukan mawar itu dengan mudah, meski dirinya tidak bisa... `
 `{f:5:Beatrice} menutup matanya pelan, seolah mendengarkan sesuatu di tengah angin dan hujan. `
 `Lalu dia mendengarnya, membuka matanya, dan berkata. `
@@ -445,7 +445,7 @@
 `...Maria, `
 `kau bisa membuka matamu sekarang." `
 `"......Uu-? `
-`Dimana mawarnya? `
+`Di mana mawarnya? `
 `Tidak ada di sini. `
 `Tidak ada." `
 `"Bukan di sana, tapi di sini. `
@@ -461,7 +461,7 @@
 `...Melihat itu, {f:5:Beatrice} juga tersenyum, terlihat cukup puas. `
 `Sekarang, aku bisa menghancurkan dan memperbaiki jiwa siapapun yang aku mau, bukan hanya jiwa sebuah mawar, dan membunuh serta menghidupkan kembali sesuka hatiku. `
 `Datanglah, penghalang badai kini telah memisahkan Rokkenjima dari dunia luar. `
-`Sekarang saatnya bagi Penyihir Emas, {f:5:Beatrice}, untuk tampil sebagai Penyihir Tak Terbatas. `
+`Sekarang saatnya bagi Penyihir Emas, {f:5:Beatrice}, untuk tampil sebagai Penyihir Tanpa Akhir. `
 `{f:5:Beatrice} mengeluarkan sebuah amplop berhias lambang keluarga dari sakunya, Elang Bersayap Satu, dan memberikannya kepada Maria. `
 `Maria bersorak gembira karena terpilih menjadi utusan penyihir. `
 `"Nah, Kinzo, `
@@ -470,7 +470,7 @@
 `Bagaimana denganmu? `
 `Apakah kau sudah menyiapkan cukup koin untuk bertaruh dalam permainan malam ini...?" `
 `"Tentu saja. Aku sudah siap sepenuhnya, {f:5:Beatrice}...!! `
-`Aku telah mengumpulkan banyak sekali potongan. `
+`Aku telah mengumpulkan banyak sekali Piece. `
 `Aku siap secara fisik dan mental! `
 `Jadi, mari kita pasang taruhan. `
 `Semua yang kau berikan akan kembali padamu pada akhirnya. `
@@ -499,17 +499,17 @@
 `...Sudah lama sekali. `
 `Sepertinya kau sudah mengingatku. `
 `Kau selalu menjadi pria yang menganggap kesetiaan dengan serius." `
-`"Sudah cukup lama sejak surat terakhir anda... `
-`Tidak ada satu hari pun saya, Ronove, melupakan bahwa saya melayani anda, Nyonya. `
-`Saya lebih takut kalau anda telah melupakan saya. `
-`Lagi pula, anda bisa sangat pelupa." `
+`"Sudah cukup lama sejak surat terakhir Anda... `
+`Tidak ada satu hari pun saya, Ronove, melupakan bahwa saya melayani Anda, Nyonya. `
+`Saya lebih takut kalau Anda telah melupakan saya. `
+`Lagi pula, Anda bisa sangat pelupa." `
 `"*terkekeh*terkekeh*...! `
 `Begitu ya, benar, aku memang sering lupa. `
 `Aku bahkan lupa dengan sarkasmu sampai aku mendengarnya lagi." `
 `“Nyonya, silakan ambil ini.” `
 `Dengan gerakan yang berlebihan namun elegan, dia membungkuk dengan hormat... `
 `dan menyodorkan Cincin Kepala Keluarga Ushiromiya yang baru saja dia tangkap kepada {f:5:Beatrice}. `
-`"Ini adalah Cincin Kepala Keluarga Ushiromiya, dikembalikan kepada anda oleh Ushiromiya Kinzo. `
+`"Ini adalah Cincin Kepala Keluarga Ushiromiya, dikembalikan kepada Anda oleh Ushiromiya Kinzo. `
 `Sekarang cincin ini kembali berada di tangan tuannya." `
 `"Benar. `
 `Ini adalah Kinzo yang mengumumkan dimulainya permainan. `
@@ -523,7 +523,7 @@
 `"Salam. `
 `Izinkan saya memperkenalkan diri. `
 `Nama saya Ronove, dan saya melayani di sisi Nyonya {f:5:Beatrice}. `
-`Sungguh suatu kehormatan bertemu dengan anda." `
+`Sungguh suatu kehormatan bertemu dengan Anda." `
 `"Lihat? `
 `Mulutnya terbuka lebar dan dia tidak bisa menutupnya, kan? `
 `*terkekeh*terkekeh*!" `
@@ -533,8 +533,8 @@
 `Ini tidak masuk akal, hentikan!!" `
 `"Oh ya, Battler, `
 `apakah kau menyadarinya? `
-`Apakah kau sadar kalau bertemu dengannya adalah "Devil Proof" sejati? `
-`"D-Devil Proof...?! `
+`Apakah kau sadar kalau bertemu dengannya adalah "Devil's Proof" sejati? `
+`"B-Devil's Proof...?! `
 `Apa maksudmu...?" `
 `"Dia mungkin tidak terlihat seperti itu, tapi pria ini adalah salah satu dari 72, iblis sejati. `
 `Dengan kata lain, aku telah membawa iblis tepat di depanmu, yang benar-benar membuktikan kalau mereka ada. `
@@ -542,13 +542,13 @@
 `Ronove memegang pangkat mulia di neraka, sebagai Iblis Agung tertinggi peringkat ke-27. `
 `Dia adalah pria yang cukup berguna. `
 `Aku memanggilnya dengan biaya tinggi dan membuatnya melayaniku." `
-`"Merupakan kehormatan bagi saya untuk bertemu dengan anda. `
+`"Merupakan kehormatan bagi saya untuk bertemu dengan Anda. `
 `Meskipun nama saya tercantum di antara para bangsawan neraka, `
 `sekarang saya bertugas sebagai kepala furnitur {f:5:Beatrice}-sama, yang meskipun seorang manusia biasa, adalah Penyihir Agung yang begitu hebat hingga iblis pun lari darinya." `
 `"*terkekeh*terkekeh*terkekeh*terkekeh* Dia pria yang sangat berguna, tapi kata-katanya begitu sombong. `
 `Sayangnya, kadang-kadang dia lupa menghormati tuannya." `
 `"Tidak ada rincian dalam kontrak saya tentang cara saya berbicara. `
-`Apakah anda ingin mengubah kontrak itu?" `
+`Apakah Anda ingin mengubah kontrak itu?" `
 `"Itu membuatku terhibur, jadi tidak apa-apa. `
 `*terkekeh*terkekeh*!" `
 `{f:5:Beatrice} membalikkan punggungnya kepadanya, terkekeh. `
@@ -558,15 +558,15 @@
 `"Saya adalah orang lain yang telah menjadi korban kemauan Nyonya. `
 `Dalam hal itu, saya yakin kita bisa menjadi teman baik. `
 `Ini adalah jabat tangan persahabatan. `
-`...Tentu saja, ini sama sekali bukan berarti anda masuk ke dalam kontrak dengan iblis, jadi jangan takut." `
+`...Tentu saja, ini sama sekali bukan berarti Anda masuk ke dalam kontrak dengan iblis, jadi jangan takut." `
 `"Maaf, tapi aku sedang berada di tengah-tengah pertarungan besar dengan tuanmu. `
 `Aku hanya berjabat tangan dengan musuh setelah kita saling memukul di lapangan sekolah yang basah kuyup dan sudah kelelahan, seperti yang biasa dilihat dalam drama remaja. `
 `Ingat itu." `
 `"Saya mengerti. `
-`Untuk berjabat tangan dengan anda, Battler-sama, saya harus menciptakan suasana yang sesuai di tempat yang tepat, `
-`bertukar kata-kata manis dan bahasa tubuh dengan anda yang sejalan dengan hati anda. `
+`Untuk berjabat tangan dengan Anda, Battler-sama, saya harus menciptakan suasana yang sesuai di tempat yang tepat, `
+`bertukar kata-kata manis dan bahasa tubuh dengan Anda yang sejalan dengan hati Anda. `
 `Ketika kesempatan tiba, saya akan mengatur pertemuan semacam itu." `
-`"Aku harus akui, aku sangat menyukai situasi seperti itu. `
+`"Saya harus akui, saya sangat menyukai situasi seperti itu. `
 `Pu ku ku ku...!" `
 `Saat Ronove tertawa mengejek, ia berbisik kepada Battler, mendekatkan wajahnya hingga hidung mereka hampir bersentuhan. `
 `Battler, wajahnya memerah setelah begitu dekat dengan sesama jenis, mendorongnya menjauh. `
@@ -574,14 +574,14 @@
 `Begitu ya, orang yang tepat untuk pelayan Beato..." `
 `"Merupakan kehormatan menerima pujian seperti itu. `
 `Saya sangat percaya diri dengan kemampuan menyeduh teh saya, jadi tolong nantikan waktu minum teh. `
-`Membuat kue adalah salah satu hobi saya, jadi tolong jangan ragu untuk meminta camilan apa pun yang anda inginkan." `
+`Membuat kue adalah salah satu hobi saya, jadi tolong jangan ragu untuk meminta camilan apa pun yang Anda inginkan." `
 `"Seperti yang kuharapkan dari pasangan sesama jenis. `
 `Kalian sudah akur sejak awal. `
 `Aku iri." `
 `"Astaga, astaga. `
-`Saya mohon maaf telah membuat anda cemburu, Nyonya. `
+`Saya mohon maaf telah membuat Anda cemburu, Nyonya. `
 `Saya tidak akan diam-diam merebut tamu Anda dari Anda."`
-`"Baiklah, aku akan pergi sebentar untuk kembali ke posisiku sebagai kepala furnitur dan menyapa para bawahan saya. `
+`"Baiklah, saya akan permisi sebentar untuk kembali ke posisi saya sebagai kepala furnitur dan menyapa para furnitur lainnya. `
 `Mohon maaf atas ketidakhadiran singkatku." `
 `"Benar. `
 `Hanya kambing-kambing biasa dan Tujuh Saudari yang digunakan dalam upacara yang telah muncul. `
@@ -592,8 +592,8 @@
 `"...Ihihi. `
 `Jika itu anggun, aku harus meragukan definisi kata anggun." `
 `"Benarkah? `
-`Kalau begitu saya rasa anda sudah punya kesempatan untuk bermain dengan para saudari itu. `
-`Dari ekspresi anda, sepertinya mereka tetap nakal seperti biasa. `
+`Kalau begitu saya rasa Anda sudah punya kesempatan untuk bermain dengan para saudari itu. `
+`Dari ekspresi Anda, sepertinya mereka tetap nakal seperti biasa. `
 `Padahal saya selalu mengingatkan mereka untuk bertindak lebih pantas sebagai pelayan {f:5:Beatrice}-sama. `
 `Anak-anak yang merepotkan..." `
 `"Jika itu masalahmu, jangan khawatir. `
@@ -630,7 +630,7 @@
 `Banyak dari mereka akan muncul." `
 `"Ketika pintu ke Tanah Emas dibuka, aku akan memanggil kembali semua furniturku dan membangun kastil baruku di sini, di Rokkenjima. `
 `Kemudian aku berencana mengundang semua teman lamaku, dan kita akan minum dan menari bersama selama tiga hari dan tiga malam." `
-`"...Tentu saja, aku juga berencana mengundang keluarga Kinzo, kau tau? `
+`"...Tentu saja, aku juga berencana mengundang keluarga Kinzo, kau tahu? `
 `Kau juga, kalau kau mau. `
 `*terkekeh*terkekeh*...!" `
 `"...Jadi begitukah maksudmu? `
@@ -655,13 +655,13 @@
 `"Benar. `
 `Semakin kau menyerah, semakin berpihak kepadaku permainan ini. `
 `Bukankah catur juga sama? `
-`Dalam proses mengurung raja masing-masing, kita menukar beberapa bidak. `
+`Dalam proses mengurung raja masing-masing, kita menukar beberapa Piece. `
 `Tentu saja, aku belum mengurung raja mu." `
-`"...Dan lebih jauh lagi, kau mengerahkan segala upaya hanya untuk membantu raja mu melarikan diri, dan telah kehilangan beberapa bidak kepadaku, serta keunggulan yang besar. `
+`"...Dan lebih jauh lagi, kau mengerahkan segala upaya hanya untuk membantu raja mu melarikan diri, dan telah kehilangan beberapa Piece kepadaku, serta keunggulan yang besar. `
 `Sudah sewajarnya kalau perkembangan selanjutnya akan cenderung menguntungkanku." `
 `“.........Sial......” `
 `"Mulai sekarang, kau mungkin akan panik berusaha menghindari skakmatku. `
-`...Tapi, saat kau melakukannya, akan aku curi bidak-bidakmu satu per satu. `
+`...Tapi, saat kau melakukannya, akan aku curi Piece-mu satu per satu. `
 `Pada akhirnya, kau akan kehilangan segalanya kecuali rajamu, dan kau tidak akan bisa lari mau sekeras apapun usahamu. Lalu kau akan menerima skakmat yang sesungguhnya." `
 `"...Kau bicara besar terakhir kali, bukan? `
 `Sesuatu tentang bagaimana kau tidak akan pernah menerimaku dan akan menyiksaku dengan siksaan abadi. `
@@ -670,10 +670,10 @@
 `*terkekeh*terkekeh*terkekeh*, hah-hah-hah-hah-hah-hah-hah-ha!!" `
 `"Kinzo-sama sudah secara terbuka menunjukkan lokasi emas tersembunyi di nisan di bawah potret saya. `
 `Aturan berlaku sama bagi semua yang dapat membaca nisan. `
-`Jika anda menemukan emas itu, saya akan mengembalikan semuanya kepada anda." `
-`"Malam ini, saya meminta agar anda menikmati pertarungan kecerdasanmu dengan Kinzo-sama sepenuhnya. `
+`Jika Anda menemukan emas itu, saya akan mengembalikan semuanya kepada Anda." `
+`"Malam ini, saya meminta agar Anda menikmati pertarungan kecerdasanmu dengan Kinzo-sama sepenuhnya. `
 `Saya berdoa dengan sungguh-sungguh supaya malam ini akan menjadi malam yang intelektual dan elegan. `
-`—{f:5:Beatrice} si Emas." `
+`—{f:5:Beatrice} sang Emas." `
 `Ketika Maria selesai membaca surat yang {f:5:Beatrice} berikan padanya, semua orang terdiam sejenak. `
 `Lalu, mereka semua memecah keheningan secara bersamaan... `
 `"K-Konyol. `
@@ -758,7 +758,7 @@
 `Natsuhi-san, yang perlu kita lakukan hanyalah bertanya pada Ayah dan selesai, kan...?! `
 `Apakah semuanya akan baik-baik saja jika Ayah hanya mengatakan bahwa dia tidak tahu tentang surat itu?" `
 `"Nii-san, `
-`Ambil tanggung jawab dan buat dia mengaku kalau dia tidak tau tentang surat itu. `
+`Ambil tanggung jawab dan buat dia mengaku kalau dia tidak tahu tentang surat itu. `
 `Ini bukan waktunya untuk takut hanya karena dia sedang dalam mood buruk, ya?!" `
 `Si bodoh itu, dia masih takut pada Ayah di usianya yang sudah tua. `
 `Andai saja dia menyerah dan mati saja... `
@@ -806,7 +806,7 @@
 `Tidak ada hubungannya dengan kalian semua yang masih muda. `
 `Lupakan saja." `
 `“Aku akan melupakannya jika bisa...!” `
-`"Aku tau itu sulit. `
+`"Aku tahu itu sulit. `
 `Tapi lupakan dulu. `
 `...Orang tua kalian sedang berjuang mati-matian untuk membuat masa depan kalian sedikit lebih cerah. `
 `Tolong, jangan melihat orang tua kalian yang terluka dengan mata dingin saat mereka kembali." `

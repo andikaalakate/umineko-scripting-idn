@@ -1,8 +1,8 @@
 `"Hahahaha, wahahahaha! `
-`Aku tidak mengira bidak Lady {f:5:Bernkastel} akan muncul di akhir...!" `
-`"...Aku telah mencari permainan yang cocok untuk bidak sepertimu. `
+`Aku tidak mengira Piece Lady {f:5:Bernkastel} akan muncul di akhir...!" `
+`"...Aku telah mencari permainan yang cocok untuk Piece sepertimu. `
 `...Aku yakin kamu akan suka." `
-`"Ada apa dengan bidak itu?! `
+`"Ada apa dengan Piece itu?! `
 `Siapa orang itu, siapa?! `
 `Dia tidak mengatakan namanya! Jahatnya!! `
 `Hei, tidakkah kamu berpikir begitu?!" `
@@ -152,9 +152,9 @@
 `Lady {f:5:Bernkastel} tidak akan bisa menang..." `
 `"Ya, benar. `
 `Permainanmu benar-benar mengagumkan. `
-`Permainanmu benar-benar mengagumkan sehingga {f:5:Bernkastel} tidak akan bisa menang, bahkan jika itu seratus tahun, `
-`atau bahkan seribu tahun." `
-`"...Itulah sebabnya aku menjadikamu penyihir sebagai gantinya karena kamu mengizinkanku untuk meminjamnya. `
+`{f:5:Bernkastel} bahkan bisa menghabiskan seratus tahun, `
+`atau bahkan seribu tahun di sini, namun ia tetap takkan mampu menang melawan Game Board ini—sungguh sedemikian mengagumkan dan sempurnanya." `
+`"...Itulah sebabnya, sebagai ganti meminjamkan papan itu kepadaku, aku menjadikanmu seorang penyihir. `
 `......Jika aku berhenti menjadi pengawasmu, kamu akan kembali menjadi manusia. `
 `...Pastikan kamu tidak lupa, tidak peduli sehebat apa sihirmu, ...kamu hanya penyihir sementara." `
 `"...A-Aku paham. `
@@ -173,8 +173,8 @@
 `...Kamu seharusnya bisa mengalahkan {f:5:Bernkastel} tanpa kesulitan. `
 `...Tapi anak itu tidak gampang menyerah. `
 `Dia akan menantangmu lagi dan lagi." `
-`"Itulah masalahnya. `
-`...Itu telah dikonfirmasi oleh anda, Lady {f:5:Lambdadelta}. `
+`"Itu bukan masalah. `
+`...Itu telah dikonfirmasi oleh Anda, Lady {f:5:Lambdadelta}. `
 `...Permainanku sempurna." `
 `"Ya, benar, sempurna. `
 `......Tapi apakah kamu, pemainnya, juga sempurna?" `
@@ -201,7 +201,7 @@
 `Kemungkinan untuk kalah selalu ada. `
 `Karena itu, aku akan-" `
 `".........Inilah kenapa kamu tidak berguna. `
-`Kamu tidak perlu menjadi papan permainan. `
+`Kamu tidak perlu menjadi Game Board. `
 `Kamu cukup menjadi sangkar burung yang mengunci {f:5:Bernkastel} di sini selamanya." `
 `"...Apa peran dari sangkar burung? `
 `Memastikan burung itu tidak kabur. `

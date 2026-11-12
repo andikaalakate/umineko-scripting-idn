@@ -165,12 +165,12 @@
 `"......Sepertinya pendapat publik tentang semua yang telah kamu lakukan sangat tepat.." `
 `"*kekeh*kekeh*kekeh*!! `
 `Benar sekali, ya, benar sekali. `
-`...Silahkan, sakiti aku sesukamu. `
+`...Silakan, sakiti aku sesukamu. `
 `Segera, kamu akan menghadapi kritik yang sama. `
 `...Budaya Jepang mengajarkan kalau orang baik seharusnya hidup dalam kemiskinan, sedangkan orang kaya mati saja. `
 `Tidak peduli apa yang kamu lakukan dan tidak kamu lakukan, kamu akan menjadi simbol iri dan kebencian di seluruh Jepang. `
-`...*kekeh*kekeh*kekeh*!" `
-`"Aku penasaran akan seberubah apa hidupmu... `
+`"...*kekeh*kekeh*kekeh*!`
+` Aku penasaran betapa terpelintirnya kelak hidupmu setelah menjalani hidup seperti ini...?"`
 `Kamu tidak memiliki rekan! `
 `Tidak ada yang akan mendengarkan kekhawatiranmu. `
 `Menghinamu akan menjadi olahraga harian masyarakat. `
@@ -204,7 +204,7 @@
 `kutukan dari tumpukkan emas dan pemimpin keluarga Ushiromiya, `
 `...dan juga... `
 `...nama Penyihir Emas, {f:5:Beatrice}. `
-`......Nikmatin kegilaan ini, semasa hidupmu , sesuai dengan nama penyihir itu...!" `
+`......Nikmatin kegilaan ini, semasa hidupmu, sesuai dengan nama penyihir itu...!" `
 `"Aku tidak butuh. `
 `Yang lebih penting, katakan padaku. `
 `...Di hari itu, apa yang terjadi di Rokkenjima? `
@@ -291,7 +291,7 @@
 `...jadi Ange, juga, `
 `menerimanya seolah itu memang benar-benar... `
 `tidak, `
-`seolah itu sudah pasti benar. `
+` seolah memang begitulah adanya—menerimanya begitu saja.`
 `Karena itu, sejak dia dipercayai sebagai penyihir, `
 `ketika dia mendengar nama Penyihir Emas ditujukkan padanya, dia hanya merasakan "Baru sadar?" `
 `Namun, dia yakin satu hal. `
@@ -385,7 +385,7 @@
 `...ku." `
 `"...Gantinya, aku akan mencari Fragment dengan dunia ideal seperti yang kamu mau, dunia di mana keluargamu pulang. `
 `......Aku berjanji keinginanmu akan terpuasakan. `
-`...Papan permainan {f:5:Beatrice} di 1986 cukup sempurna." `
+`...Game Board {f:5:Beatrice} di 1986 cukup sempurna." `
 `"...Aku berencana memberimu Fragment yang ideal sebagai hadiah hari ini, tapi aku masih belum bisa menemukannya. `
 `......Ini adalah takdir yang tak bisa dihindari. `
 `Aku belum pernah melihat seperti itu sejak terakhir kali aku bertarung dengan {f:5:Lambdadelta}." `
@@ -418,7 +418,7 @@
 `"Ini bukanlah duniaku. `
 `...Aku akan menemukan duniaku sendiri. `
 `Siapa namamu." `
-`"Penyihir Kepastian, {f:5:Bernkastel}. `
+`"Penyihir Keajaiban, {f:5:Bernkastel}. `
 `Dan dengan nama itu, `
 `Aku akan mengakuimu sebagai Penyihir Emas, {f:5:Ange Beatrice}. `
 `...Untuk sekarang, kamu adalah penyihir." `

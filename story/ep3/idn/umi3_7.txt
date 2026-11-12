@@ -21,18 +21,18 @@
 `Gohda mengikuti aturan itu di luar, tapi di dalam hatinya, dia menganggapnya sebagai trik anak-anak. `
 `...Awalnya, saja sih. `
 `"......Ini memang menyeramkan. `
-`Ya, aku bisa mengerti mengapa pelayan-pelayan sebelumnya mudah panik." `
+`Ya, saya bisa mengerti mengapa pelayan-pelayan sebelumnya mudah panik." `
 `Dia bisa memahami bagaimana seseorang yang berkeliling di malam menyeramkan seperti ini... `
 `mungkin percaya kalau mereka melihat hantu jika mereka `
 `melihat tirai renda berayun di angin dari jendela yang tidak ditutup. `
 `"Jadi, jika kau mengejek penyihir dalam lukisan, ada kutukan. `
 `...Sepertinya bahkan ada pelayan yang mengalami cedera serius dan mengundurkan diri. `
-`...Yah, aku tidak ingin itu terjadi. `
+`...Yah, saya tidak ingin itu terjadi. `
 `Ingat umur. `
-`Mungkin aku tidak akan mendapat tempat kerja sehangat ini lagi... `
+`Mungkin saya tidak akan mendapat tempat kerja sehangat ini lagi... `
 `Aaah. `
 `Wanita dalam lukisan, `
-`Aku bekerja dengan tulus, jadi tolong beri aku sedikit ketenangan." `
+`Saya bekerja dengan tulus, jadi tolong beri saya sedikit ketenangan." `
 `Gohda berdoa kepada lukisan itu, tangannya tergenggam, seolah-olah dia berada di kuil Shinto... `
 `Pada saat itu, ...dia merasa mendengar suara. `
 `Dapur? `
@@ -75,7 +75,7 @@
 `...Jarak antara apa yang dia katakan dan apa yang dia lakukan cukup lucu. `
 `"Siapa yang akan percaya pada penyihir, siapa yang akan percaya pada sihir atau kutukan...? `
 `...Ayo, `
-`...tunjukkan padaku apa yang sebenarnya kau...! `
+`...tunjukkan kepada saya wujud Anda yang sebenarnya...! `
 `Rasakan itu!" `
 `...Dia membuka tutup panci tekan. `
 `Dan terbaring di sana... `
@@ -123,7 +123,7 @@
 `Kuhihihihi, yang pertama menang, yang pertama menang, kan?! `
 `Ayo, cari, cari, temukan dia, temukan dia...! `
 `Jangan ketauan oleh kerabat di ruang makan, kan? `
-`Dan jangan ketahuan oleh anak-anak di rumah tamu, kan? `
+`Dan jangan ketahuan oleh anak-anak di guesthouse, kan? `
 `Cari dengan diam, bunuh dengan diam! `
 `Lagi pula, ini masih hanya senja pertama! `
 `Dia tidak ada di guesthouse. `
@@ -160,8 +160,8 @@
 `"A-Apa kau pikir kami akan melakukan itu untukmu?!" `
 `"Itu tidak perlu." `
 `"{f:5:Beatrice}-sama...!" `
-`"...... Lagi pula, bahkan aku sudah muncul sekarang. `
-`...Aku yakin kau sudah terbangun." `
+`"...... Lagi pula, bahkan saya sudah muncul sekarang. `
+`...Saya yakin kau sudah terbangun." `
 `"Ronove, `
 `sudah lama sekali. `
 `...Ya, benar-benar lama sekali." `
@@ -171,7 +171,7 @@
 `...{f:5:Beatrice}." `
 `"Dia bahkan tidak menggunakan ‘sama’ untuk {f:5:Beatrice}-sama..." `
 `"Cukup. `
-`Apa kau tidak tau siapa dia? `
+`Apa kau tidak tahu siapa dia? `
 `...Nama "{f:5:Beatrice}" itu sendiri adalah miliknya. `
 `Aku hanya mewarisinya darinya. `
 `...Ini adalah guruku, `
@@ -180,7 +180,7 @@
 `Yang sebelumnya..." `
 `Kupu-kupu emas muncul satu per satu dari taman mawar dan mulai berkumpul di sekitar Kumasawa... `
 `Kemudian, setelah dia terbungkus kilauan emas, dia meledak dan menghilang, dan bentuk Kumasawa tidak lagi ada di sana. `
-`...Alih-alih, ada Penyihir Emas lain, ......yang pernah mengajarkan jalan Penyihir Tak Terbatas kepada {f:5:Beatrice}, `
+`...Alih-alih, ada Penyihir Emas lain, ......yang pernah mengajarkan jalan Penyihir Tanpa Akhir kepada {f:5:Beatrice}, `
 `dan satu-satunya orang yang pernah dipanggil Guru oleh {f:5:Beatrice}. `
 `Rambutnya panjang, indah, dan tampak sangat muda, `
 `dan sosoknya dalam gaun elegan itu tidak mungkin disangka sebagai seorang wanita tua... `
@@ -194,7 +194,7 @@
 `...Atau mungkin aku harus bersyukur kau ada di sini. `
 `......Aku mulai sedikit bosan." `
 `"...Seperti biasa, sepertinya kau bermain-main dengan orang-orang tak bersalah dalam permainan yang keji. `
-`...Aku yakin sudah mengajarimu beberapa kali kalau kekuatan Penyihir Tak Terbatas tidak boleh digunakan untuk menyusahkan orang." `
+`...Aku yakin sudah mengajarimu beberapa kali kalau kekuatan Penyihir Tanpa Akhir tidak boleh digunakan untuk menyusahkan orang." `
 `"Jangan bilang begitu, Guru. `
 `Bukankah kebosanan adalah musuh alami kita? `
 `Ini hanya sedikit bumbu untuk melarikan diri dari itu." `
@@ -231,9 +231,9 @@
 `Reuni ini lebih lama datangnya daripada kunjungan komet. `
 `Mungkin aku akan menerima keramahanmu. `
 `......Dan jika sepertinya ada kesalahan yang dibuat, `
-`...Aku akan memintamu mengembalikan namaku dan gelar Penyihir Tak Terbatas." `
+`...Aku akan memintamu mengembalikan namaku dan gelar Penyihir Tanpa Akhir." `
 `"*terkekeh*terkekeh*! `
-`Jadi, bahkan gelar Penyihir Tak Terbatas memiliki kebijakan perpanjangan lisensi? `
+`Jadi, bahkan gelar Penyihir Tanpa Akhir memiliki kebijakan perpanjangan lisensi? `
 `...Seperti yang kau inginkan, Guru. `
 `Lihatlah telah menjadi betapa indahnya muridmu ini, `
 `dan lihatlah betapa jauh dia melampauimu sejak lama...!" `
@@ -251,12 +251,12 @@
 `Kesalahanku yang satu-satunya... `
 `adalah menjadi muridmu dengan harapan mendapatkan tingkat kekuatan yang begitu kecil, mengerti iiiiiiiit?" `
 `"Apa yang kamu sebut sihir? `
-`Apa yang kamu sebut Penyihir Abadi? `
+`Apa yang kamu sebut Penyihir Tanpa Akhir? `
 `...Yang kamu miliki hanyalah kekuatan yang bisa didapatkan hanya dengan menyadarinya, kan? `
 `Dan kamu bertindak seolah-olah itu begitu hebat dan mengesankan. `
 `Giliranmu sudah lama berakhir, Guruuuuuuuuuuuuu!!" `
 `"......Aku... `
-`Aku... aku tidak tau lagi apa yang sedang terjadi...! `
+`Aku... aku tidak tahu lagi apa yang sedang terjadi...! `
 `Apa yang sedang terjadi di depan mataku ini...?!" `
 `"...Kasihan sekali. `
 `Sepertinya muridku sedang menyusahkanmu. `
@@ -346,7 +346,7 @@
 `Sungguh memalukan bagi seorang penyihir yang lupa menghormati hal-hal suci. `
 `Apa kau pikir raksasa biasa bisa menahan Tombak Dewa?!" `
 `"...Benar. `
-`Tak peduli seberapa banyak logam manusia yang anda miliki, anda tidak bisa menahan Tombak Dewa. `
+`Tak peduli seberapa banyak logam manusia yang Anda miliki, Anda tidak bisa menahan Tombak Dewa. `
 `Sebuah Skakmat Epaulette yang indah oleh Nyonya." `
 `"Tidak mungkin! `
 `{f:5:Beatrice}-sama?!!" `
@@ -459,9 +459,9 @@
 `...aduh...duh..." `
 `{f:5:Beatrice} memasang senyum pahit penuh keberanian palsu, `
 `tetapi seutas darah menggantung dari mulutnya, membuatnya terlihat semakin menyedihkan. `
-`"Gelar dan kekuatan Penyihir Tak Terbatas. `
+`"Gelar dan kekuatan Penyihir Tanpa Akhir. `
 `Kau akan mengembalikannya padaku sekarang, beserta nama {f:5:Beatrice}. `
-`... Kau terlalu muda untuk menyebut dirimu Penyihir Tak Terbatas." `
+`... Kau terlalu muda untuk menyebut dirimu Penyihir Tanpa Akhir." `
 `"......Berhenti... `
 `Maafkan aku, Guru... `
 `Aku hanya bercanda, ya...?" `
@@ -532,7 +532,7 @@
 `...Kapan...kau......?" `
 `"Dari awalnya, aku tidak memanggil sepasang Menara Bahu. `
 `Ada empat menara. `
-`Guru, kau ceroboh melangkahi batas kematian Pion Baris Ketujuh yang diciptakan oleh dua menara tersembunyi, `
+`Guru, kau ceroboh melangkahi batas kematian Benteng Baris Ketujuh yang diciptakan oleh dua menara tersembunyi, `
 `yang bersembunyi di kedua sisimu." `
 `"...Itu adalah ketidaksopanan dariku untuk mengatakan skak. `
 `Aku benar-benar harus meminta maaf. `
@@ -576,10 +576,10 @@
 `menjadi pelayan berwujud kambing yang muncul satu per satu. `
 `Satu per satu, mereka berdiri tegak tanpa bicara di barisan di belakang punggung Ronove. `
 `"Kali ini, apa yang harus dilakukan dengan enam mayat? `
-`Polanya ruangan tertutup lagi?" `
+`Polanya Locked Room lagi?" `
 `"...Aku sedang tidak mau berpikir sekarang. `
 `Aku serahkan padamu, Ronove. `
-`...Sebuah ruangan tertutup yang luar biasa untuk menyiksa Battler, kalau kau mau." `
+`...Sebuah Locked Room yang luar biasa untuk menyiksa Battler, kalau kau mau." `
 `"Tentu saja. `
 `Maka itu akan menjadi luar biasa." `
 `"*terkekeh*terkekeh*terkekeh* Hahhhahahahahahahahaha...!! `
@@ -600,11 +600,11 @@
 `"Oh, maafkan aku. `
 `Tapi itu bukan salahku. `
 `Lagi pula, kalau Battler menutup rapat matanya, menggertakkan giginya, dan menunjukkan ekspresi yang begitu pahit padaku, `
-`itu hanya keluar begitu saja dari mulutku, kau tau... `
+`itu hanya keluar begitu saja dari mulutku, kau tahu... `
 `Kuhhihihhyahhyahaah!!" `
 `"Jadi, Battler-sama, `
-`mengapa anda tidak kembali ke meja tanpa kehilangan semangat? `
-`Nyonya sedang menanti serangan balikmu, anda tau...?" `
+`mengapa Anda tidak kembali ke meja tanpa kehilangan semangat? `
+`Nyonya sedang menanti serangan balikmu, Anda tahu...?" `
 `"Berhenti menggangguku!! `
 `Bagaimana mungkin aku bisa membuat argumen balasan?!" `
 `"Sejak awal, semuanya sudah berantakan saat menara itu muncul dari tanah!! `
@@ -629,7 +629,7 @@
 `Di manga dan novel ringan, di anime dan film! `
 `Beberapa remaja nakal mendapatkan segudang kemampuan khusus aneh, dan mereka meledakkan segala macam hal dengan nasib dunia dipertaruhkan!" `
 `"Kau juga suka itu, kan?! `
-`Aku tau, jangan sembunyikan, kau suka, kan, hi-hyahhyahhyah!! `
+`Aku tahu, jangan sembunyikan, kau suka, kan, hi-hyahhyahhyah!! `
 `Bukankah hal yang kau sukai baru saja ditampilkan di depan matamu?" `
 `"Kenapa kau percaya di manga dan anime, tapi tidak percaya padakuuuuuuuuu?? `
 `Percayalah, percayalah, percayalah! `

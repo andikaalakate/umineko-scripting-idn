@@ -25,7 +25,7 @@
 `Tindakan yang paling terlarang dalam pembacaan tarot adalah mencoba memprediksi hal yang sama dua kali. `
 `Melakukan hal itu sama dengan mengejek hasil ramalan... `
 `dan juga menodai makhluk-makhluk yang lebih tinggi dari manusia yang memberikan wahyu melalui kartu tarot. `
-`Namun, Kinzo tau. `
+`Namun, Kinzo tahu. `
 `Kartu tarot tidak boleh digunakan dua kali karena...karena mereka tidak lebih dari sekadar penghasil angka acak, `
 `membacanya dua kali secara alami akan menyebabkan hasil yang berbeda muncul. `
 `...Oleh karena itu, membacanya dua kali hanyalah dilarang demi menjaga mistik dari hasil kartu tarot tersebut. `
@@ -172,19 +172,19 @@
 `......Namun, kau sudah bertambah tua, bukan? `
 `Apakah bertahun-tahun benar-benar telah berlalu bagimu?" `
 `"Hari-hari saya selalu penuh dan memuaskan. `
-`...Tampaknya anda sendiri telah menjalani kehidupan yang cukup memuaskan, Ronove-sama." `
+`...Tampaknya Anda sendiri telah menjalani kehidupan yang cukup memuaskan, Ronove-sama." `
 `"Ya. `
 `Terima kasih. `
-`......Dan Shannon, sudah lama juga sejak terakhir kali aku melihatmu. `
+`......Dan Shannon, sudah lama juga sejak terakhir kali saya melihatmu. `
 `Kau telah tumbuh menjadi sangat cantik. `
 `Dan, sepertinya kau telah tumbuh menjadi cukup kuat. `
 `Syukurlah." `
 `"......Terima kasih banyak." `
 `"...Nee-san, siapa sebenarnya..." `
 `"Ini akan menjadi pertemuan pertama kita, Kanon-kun. `
-`...Aku, Ronove, telah dipercaya untuk memegang posisi sebagai kepala furnitur {f:5:Beatrice}-sama. `
-`...Aku adalah teman lama Genji-san, `
-`dan aku juga furnitur, sama sepertimu. `
+`...Saya, Ronove, telah dipercaya untuk memegang posisi sebagai kepala furnitur {f:5:Beatrice}-sama. `
+`...Saya adalah teman lama Genji-san, `
+`dan saya juga furnitur, sama sepertimu. `
 `Meskipun majikan yang kulayani berbeda." `
 `Raut ketegangan sama sekali tidak menghilang dari wajah Kanon. `
 `...Tergantung pada majikan yang dilayani furnitur, mereka bisa saja bersikap baik, brutal, atau yang lainnya. `
@@ -200,7 +200,7 @@
 `Dia memegangi kepalanya dengan kedua tangannya, matanya terpejam rapat, ...saat dia merenungkan langkah selanjutnya. `
 `...Ataukah dia sedang dalam penderitaan...? `
 `"......Grandmaster......" `
-`"Aku telah memberitahu Kinzo dua hal. `
+`"Aku telah memberi tahu Kinzo dua hal. `
 `Ada kabar baik dan kabar buruk. `
 `...Kabar baiknya adalah dia mendapat keberuntungan untuk bersatu kembali denganku sebelum upacara berakhir. `
 `Kabar buruknya adalah Kinzo telah terpilih sebagai tumbal pertama dalam upacara ini." `
@@ -208,7 +208,7 @@
 `Sama sekali tidak ada yang bisa kulakukan soal itu. `
 `Karena itu benar-benar diputuskan oleh rolet yang berubah-ubah." `
 `"...P-Pembohong. `
-`Kami tau kau hanyalah seorang pembunuh yang membunuh demi kesenangan..." `
+`Kami tahu kau hanyalah seorang pembunuh yang membunuh demi kesenangan..." `
 `"Hentikan, Kanon-kun..." `
 `"...Jadi, Kinzo, `
 `bukankah sudah saatnya kau memutuskan untuk menerima kekalahanmu? `
@@ -300,9 +300,9 @@
 `"Benar sekali. `
 `...Berterimakasihlah padaku, furnitur. `
 `Malam ini, hari-hari penderitaan kalian akhirnya akan berakhir. `
-`Kalian seharusnya berterima kasih padaku karena telah datang ke sini untuk memberitahu kalian hal ini." `
+`Kalian seharusnya berterima kasih padaku karena telah datang ke sini untuk memberi tahu kalian hal ini." `
 `"......Tentu saja. `
-`Jika itu adalah keinginan anda." `
+`Jika itu adalah keinginan Anda." `
 `"...G- `
 `Genji-sama..." `
 `Genji telah menyetujui pengumuman kejam penyihir itu dengan sikapnya yang biasa, tanpa mengangkat alis sedikitpun. `
@@ -313,7 +313,7 @@
 `Kalian telah melayani dengan baik hingga hari ini. `
 `Kerja keras itu sekarang sudah berakhir." `
 `"...Sudah kuduga darimu, Genji. `
-`Sebagai sesama furnitur, aku bangga telah mengenalmu." `
+`Sebagai sesama furnitur, saya bangga telah mengenalmu." `
 `"Shannon, `
 `...apakah kau memiliki keberatan?" `
 `"...Tidak." `
@@ -333,8 +333,8 @@
 `"Tidakkah kau setidaknya menitikkan air mata pahit karena tidak bisa menghabiskan satu malam pun dengan pria yang kau cintai? `
 `Benar-benar wanita yang membosankan." `
 `"...... `
-`Perasaan ini tidak bisa dipahami oleh orang seperti anda, {f:5:Beatrice}-sama. `
-`...Jika anda menginginkan nyawa kami, tolong terimalah. `
+`Perasaan ini tidak bisa dipahami oleh orang seperti Anda, {f:5:Beatrice}-sama. `
+`...Jika Anda menginginkan nyawa kami, tolong terimalah. `
 `Kami akan melaksanakan tugas itu dengan baik." `
 `"...Baiklah. `
 `Kata-kata yang sangat bagus..." `
@@ -384,7 +384,7 @@
 `Seolah-olah si manis ini punya kesempatan melawanku... `
 `Heheheheheheheheheheheheh." `
 `"............Nng." `
-`"Buktikan bahwa kau bisa mengalahkan perabotanku, Tujuh Pasak Api Penyucian. `
+`"Buktikan bahwa kau bisa mengalahkan furniturku, Tujuh Pasak Api Penyucian. `
 `Jika kau berhasil menang, `
 `......gimana ya. `
 `Aku akan membiarkanmu memilih lima orang yang akan lolos dari menjadi salah satu dari 13 tumbal. `
@@ -422,11 +422,11 @@
 `Aku ingin menjadi manusia...dan memiliki cinta yang normal...! `
 `Aku ingin tahu kalau...lautan itu biru, sepertimu!" `
 `"......Betapa mudanya. `
-`Aku jadi iri." `
+`Saya jadi iri." `
 `"Itulah sebabnya aku menyukai yang muda. `
 `...Genji, Shannon, mundurlah. `
 `Kanon, Lucifer, majulah." `
-`"Sesuai perintah anda." `
+`"Sesuai perintah Anda." `
 `"............" `
 `"...Hehheheheheheheheheheheh. `
 `Aku tidak menyukainya. `
@@ -462,7 +462,7 @@
 `......Sial, sialaaaaaaan!" `
 `"Ayolah, jangan berpaling, lihatlah baik-baik, yaaaaaa?? `
 `Sihir itu ada, ini adalah fantasi, jadi berhentilah bermain detektif. `
-`Aku tau rahasiamu, kau sebenarnya tidak terlalu suka berpikir panjang, kan?? `
+`Aku tahu rahasiamu, kau sebenarnya tidak terlalu suka berpikir panjang, kan?? `
 `Kalau begitu berhentilah, berhentilaaaah, *terkekeh*terkekeh*! `
 `Lihat, lihat, ini pasti fantasi, pasti fantasi, kihhihihyahyahhyahhyahhyahhyahhyaaaaaahhh!!" `
 `"Diam, diam, diiaaaaaaaam...!!! `
@@ -544,7 +544,7 @@
 `"......Hoh. `
 `*terkekeh*terkekeh*!" `
 `"Inilah sebabnya mengapa manusia begitu menakutkan. `
-`...Apakah anda mau teh hitam?" `
+`...Apakah Anda mau teh hitam?" `
 `"Aku tidak butuh untuk saat ini. `
 `Ini sangat menghibur, aku bahkan tidak membutuhkannya...!" `
 `"...K... `
@@ -816,7 +816,7 @@
 `Suara seperti kumbang yang melompat-lompat menjadi semakin ganas dan memenuhi ruangan. `
 `Penghalang merah itu mulai terpotong dan terkikis seolah-olah oleh kapak, gergaji...tidak, sebuah gergaji mesin saat ini... `
 `"......Betapa bodohnya. `
-`Padahal kau pasti tau kalau penghalangmu tidak bisa sepenuhnya melindungimu dari gadis-gadis ini. `
+`Padahal kau pasti tahu kalau penghalangmu tidak bisa sepenuhnya melindungimu dari gadis-gadis ini. `
 `Kenapa...?" `
 `"......Karena aku tidak bisa mengabaikannya." `
 `Sambil Shannon menutupi Kanon, yang sudah berada di batasnya, terkapar di lantai, dia membalas dengan tegas. `
@@ -858,7 +858,7 @@
 `"Itu bukanlah penyesalaaaaaaan, ini yang namanya hidup!! `
 `Apa-apaan ini tentang tidak keberatan jika kau mati, hanya karena kau diberi cincin?! `
 `Aaaaah, aku tidak bisa memahaminya, ini tidak dapat dimengerti, mengecewakan, keterlaluan, mengejutkan, dan semuanya sia-siaaaaaaaa!!" `
-`"...Nyonya, mungkin anda bertindak sedikit kurang anggun." `
+`"...Nyonya, mungkin Anda bertindak sedikit kurang anggun." `
 `"Diam, furnitur!! `
 `Shannooooonn, apa kau pikir aku akan membiarkanmu mati begitu mudaaaahnyyyyyyaaaaaa?! `
 `Sekaranglah saatnya untuk menggigit lidaaaaaahmuuu!!" `
@@ -888,7 +888,7 @@
 `......Dan dia terjatuh dengan lembut, `
 `...tanpa suara, `
 `......dan tertidur. `
-`Jiwanya telah dikirim ke dunia di mana penyihir jahat dan perabotannya tidak bisa mencapainya, `
+`Jiwanya telah dikirim ke dunia di mana penyihir jahat dan furniturnya tidak bisa mencapainya, `
 `tidak peduli seberapa jahat mereka menyiksanya... `
 `Adegan ini membuat {f:5:Beatrice} dan Tujuh Saudari tercengang. `
 `...Hanya Ronove yang menyunggingkan senyum misterius. `
@@ -920,7 +920,7 @@
 `tapi Ronove berbicara dengan pelan kepada Genji dengan senyuman yang menenangkan. `
 `"Kau telah bekerja keras. `
 `Kau adalah pelayanku yang terhebat. `
-`...Sebagai hadiah terakhir, aku akan menganugerahkan kepadamu tidur yang damai yang pantas untuk semua kerja keras yang telah kau lakukan." `
+`...Sebagai hadiah terakhir, saya akan menganugerahkan kepadamu tidur yang damai yang pantas untuk semua kerja keras yang telah kau lakukan." `
 `"Apa?! `
 `Tunggu, itu bukan kapasitasmu untuk...!" `
 `Ketika Ronove menjentikkan jarinya, `

@@ -9,7 +9,7 @@
 `Ketika aku menyipitkan mata, menatap ke dalam kegelapan, aku melihat sesuatu yang tampak seperti saklar lampu. `
 `...Selain itu, ada saklar bertuliskan "buka" dan "tutup". `
 `Saat aku dengan memberanikan diri menekan saklar itu, `
-`lampu-lampu redup, seperti yang biasa ditemukan di tambang batu bara, menyala secara dimana-mana, `
+`lampu-lampu redup, seperti yang biasa ditemukan di tambang batu bara, menyala di sana-sini, `
 `membuat tangga yang membentang ke bawah tanah tampak samar-samar... `
 `Anehnya, tempat itu justru terlihat lebih suram setelah lampu-lampu itu menyala. `
 `Di dekat saklar lampu itu terdapat saklar bertuliskan "buka" dan "tutup". `
@@ -26,15 +26,15 @@
 `Air itu jatuh ke selokan yang dipasang di sepanjang tangga, lalu dengan cepat dan tanpa suara mengalir ke dalam kegelapan bawah tanah. `
 `Seolah-olah air itu menyuruhku untuk bergerak lebih cepat... `
 `Tangga itu terus berbelok-belok. `
-`Aku tidak tau seberapa jauh aku sudah turun, tapi kurasa ini jauh lebih dalam dari satu lantai. `
+`Aku tidak tahu seberapa jauh aku sudah turun, tapi kurasa ini jauh lebih dalam dari satu lantai. `
 `Akhirnya, ......sebuah pintu logam yang kasar muncul. `
 `Dan di sana, ada tulisan yang dibuat dengan cat merah gelap. `
 `...Tulisan itu mungkin sudah ada sejak lama. `
-`— {p:1:Pada senja kesepuluh, di akhir perjalanan, engkau akan memperoleh kekuatan Taman Emas, seklai dan untuk terakhir kalinya.} `
+`— {p:1:Pada senja kesepuluh, perjalanan berakhir, dan engkau kan mencapai Kampung Halaman Emas.}`
 `Jantungku, yang sudah hampir meledak, berdebar semakin kencang begitu aku mengenali huruf-huruf merah tua itu... `
 `Tidak salah lagi... `
 `Ini adalah perhentian terakhir. `
-`...... Negeri Emas... Ayah...!! `
+`...... Tanah Emas... Ayah...!! `
 `Aku menenangkan hatiku yang berdebar-debar, entah bagaimana berhasil mengendalikan diri, dan kembali menyiapkan senapanku. `
 `...Tapi karena, pada akhirnya, aku tak bisa membuka pintu sambil memegang senapan dengan kedua tangan... `
 `...Aku menurunkan senapan, menahan napas dengan hati-hati, dan membuka pintu... `
@@ -270,7 +270,7 @@
 `Meskipun kita menyembunyikan lokasi sebenarnya, aku ingin melihat wajah kaget Krauss nii-san secepat mungkin." `
 `"...... `
 `......Tunggu sebentar, Rosa. `
-`Tunggu dulu sebelum memberitahu semua orang tentang hal ini." `
+`Tunggu dulu sebelum memberi tahu semua orang tentang hal ini." `
 `".........Hah? `
 `...Kenapa?" `
 `"...kau bodoh, bukankah itu jelas? `
@@ -308,7 +308,7 @@
 `Dalam hal itu, Rosa kurang lebih memahami mengapa Eva bersikap begitu berhati-hati. `
 `Namun di dalam hatinya, `
 `dia tidak bisa menghilangkan kecurigaannya kalau Eva ingin menyimpan seluruh emas itu untuk dirinya sendiri. `
-`...Karena dia tau kalau Eva setidaknya sama liciknya dengan kakak-kakaknya yang lain. `
+`...Karena dia tahu kalau Eva setidaknya sama liciknya dengan kakak-kakaknya yang lain. `
 `Dengan kata lain, Rosa ingin menggagalkan setiap kesempatan yang dimiliki Eva untuk menyimpan emas itu sendirian... `
 `dengan segera memberi tahu kakak-kakaknya tentang penemuan emas itu... `
 `"...... `
@@ -334,7 +334,7 @@
 `"...Oh? `
 `Jadi, kau memang berpikir begitu." `
 `"Keadaan sekitar keenam kematian itu menunjukkan hal itu dengan jelas. `
-`Sebuah kejahatan dari luar mustahil bisa menciptakan keenam kamar tertutup itu." `
+`Sebuah kejahatan dari luar mustahil bisa menciptakan keenam Locked Room itu." `
 `"...Dokter Nanjo mengatakan mereka semua sudah mati, tapi itu juga bohong. `
 `Ini semua adalah sandiwara rumit yang dirancang oleh Ayah. `
 `Semua pelayan hanya berpura-pura mati. `
@@ -356,7 +356,7 @@
 `"Tidak mungkin mayat yang terbakar itu benar-benar Ayah. `
 `...Dia mendapatkan mayat dengan jumlah jari kaki yang tepat dari suatu tempat... dan repot-repot membakarnya dengan cara menyeramkan, agar kita melihatnya." `
 `"...Aku yakin dia bersembunyi di suatu tempat, mengamati bagaimana kita akan bereaksi. `
-`...Aku yakin dia sudah tau kau telah mencapai Taman Emas, Nee-san." `
+`...Aku yakin dia sudah tahu kau telah mencapai Tanah Emas, Nee-san." `
 `"...Karena itulah kau harus segera mengumumkan kalau kau adalah pemenangnya. `
 `Aku yakin Ayah akan muncul entah dari mana untuk memberi tepuk tangan dan menyatakan kalau kau adalah penerusnya." `
 `"........................" `
@@ -367,7 +367,7 @@
 `"........ ...." `
 `"...Jelaskan posisimu dengan jelas, `
 `...Rosa." `
-`"......Aku ingin memberitahu mereka. `
+`"......Aku ingin memberi tahu mereka. `
 `Kita baru saja membuat aturan itu tadi malam. `
 `Kita tidak boleh begitu saja mengabaikannya." `
 `"Tentu saja, aku akan mengumumkannya di hadapan para saudara. `
@@ -382,7 +382,7 @@
 `"...Ya, tentu saja. `
 `Bahkan aku sendiri ingin memamerkannya ke wajah Nii-san secepat mungkin." `
 `"......Berapa lama kira-kira waktu yang kau butuhkan untuk berpikir?" `
-`"Aku tidak akan tau itu sampai aku memikirkannya." `
+`"Aku tidak akan tahu itu sampai aku memikirkannya." `
 `"......Apakah satu malam cukup?" `
 `"Aku tidak bisa menjanjikan kalau itu hanya akan memakan waktu satu malam...!" `
 `"Sebagai bentuk penghormatan kepadamu, sang Pewaris, aku akan mendukungmu selama satu malam. `
@@ -493,10 +493,10 @@
 `...Seluruh emas yang kuserahkan kepada Kinzo. `
 `Dan seluruh kekayaan yang ia kumpulkan melalui itu. `
 `Serta kehormatan dan kepemimpinan Keluarga Ushiromiya. `
-`Dan, aku akan mewariskan kekuatanku serta gelar Penyihir Tak Terbatas." `
+`Dan, aku akan mewariskan kekuatanku serta gelar Penyihir Tanpa Akhir." `
 `"...Gelar... `
 `Penyihir..." `
-`"Aku akan mewariskan seluruh kekuatan sihirku... serta gelar Penyihir Emas dan Penyihir Tak Terbatas. `
+`"Aku akan mewariskan seluruh kekuatan sihirku... serta gelar Penyihir Emas dan Penyihir Tanpa Akhir. `
 `...Mengikuti teladan Pendahuluku, aku akan menyerahkan namaku, {f:5:Beatrice}, bersama dengan gelar itu. `
 `...Kini kau boleh menyebut dirimu dengan nama itu!" `
 `Eva menelan ludah. `
@@ -506,7 +506,7 @@
 `dan berubah menjadi tempat megah yang tampak seperti aula audiensi. `
 `Di dalam aula audiensi itu, terdapat kerumunan pengikut dan saudara-saudara {f:5:Beatrice}, `
 `serta kupu-kupu emas yang tak terhitung jumlahnya yang merayakan upacara suksesi pertama dalam seribu tahun ini. `
-`Ketika ia menengok, ia melihat {f:5:Beatrice} duduk di singgasana yang hanya boleh diduduki oleh Penyihir Tak Terbatas, memegang tongkat emas, `
+`Ketika ia menengok, ia melihat {f:5:Beatrice} duduk di singgasana yang hanya boleh diduduki oleh Penyihir Tanpa Akhir, memegang tongkat emas, `
 `memerintah dengan kemegahan yang mempesona. `
 `Tanpa diperintah oleh siapapun, Eva secara otomatis berlutut, menundukkan kepalanya... `
 `Seorang pelayan berbentuk kambing dengan hormat menyerahkan tongkat emas berbentuk Elang Bersayap Satu kepada {f:5:Beatrice}. `
@@ -514,9 +514,9 @@
 `ia meletakkan ujung tongkat tersebut di bahu Eva dan berbicara. `
 `Itu adalah pengumuman yang telah dinantikan selama seribu tahun. `
 `"Ushiromiya Eva. `
-`Kau telah memecahkan teka-teki nisan penyihir dengan luar biasa dan mencapai Taman Emas. `
+`Kau telah memecahkan teka-teki nisan penyihir dengan luar biasa dan mencapai Tanah Emas. `
 `...Aku memuji pencapaian itu... `
-`dan menyerahkan seluruh Sihir Tak Terbatas serta gelar Penyihir Emas dan Penyihir Tak Terbatas." `
+`dan menyerahkan seluruh Sihir Tanpa Akhir serta gelar Penyihir Emas dan Penyihir Tanpa Akhir." `
 `"Mulai saat ini, kau boleh menyebut dirimu dengan namaku, `
 `{f:5:Beatrice}...! `
 `Ayo, angkat wajahmu. `
@@ -536,7 +536,7 @@
 `"......Benar sekali. `
 `Pakaian yang sangat cocok dan indah untuk Penyihir Emas. `
 `Ayo, tunjukkan dirimu kepada semua orang ini. `
-`Biarkan mereka tau kalau penyihir baru itu memang dirimu...!" `
+`Biarkan mereka tahu kalau penyihir baru itu memang dirimu...!" `
 `Eva... tidak, {f:5:Beatrice} yang baru itu berbalik dengan malu-malu. `
 `Saat dia melakukannya, para pengikut penyihir, yang memenuhi aula audiens yang luas, `
 `menghormatinya dengan tepuk tangan yang terdengar seperti gemuruh laut... `
@@ -545,9 +545,9 @@
 `Ucapkanlah kata-kata selamat untuk {f:5:Beatrice} yang baru...!!" `
 `"{f:5:Beatrice} yang baru, `
 `selamat atas suksesi sebagai Penyihir Emas. `
-`...Aku harap kau akan mampu berdiri sendiri sebagai Penyihir Emas yang bangga, dan sebagai Penyihir Tak Terbatas." `
+`...Aku harap kau akan mampu berdiri sendiri sebagai Penyihir Emas yang bangga, dan sebagai Penyihir Tanpa Akhir." `
 `"...Y-Ya, ...aku akan berusaha sebaik mungkin..." `
-`"Aku mengharapkan ketenangan yang pantas bagi seorang Penyihir Tak Terbatas darimu, tidak seperti pendahulumu yang nakal. `
+`"Aku mengharapkan ketenangan yang pantas bagi seorang Penyihir Tanpa Akhir darimu, tidak seperti pendahulumu yang nakal. `
 `Hohohohohoho." `
 `"Guru, kita sedang berada di tengah upacara yang serius, jadi tolong, hentikan itu." `
 `"Selamat atas penobatan Penyihir Emas, `
@@ -555,12 +555,12 @@
 `...Nama saya Ronove. `
 `Saya adalah salah satu dari 72 iblis yang diizinkan untuk melayani Penyihir Emas." `
 `"Jika suatu saat qnda mengalami ketidaknyamanan sekecil apapun, `
-`tolong segera beri tau saya." `
+`tolong segera beri tahu saya." `
 `"...T-Terima kasih..." `
 `"Ronove memang kasar, tapi bisa diandalkan. `
 `Jika ada hal yang membingungkanmu di hari-hari awal sebagai penyihir, bicaralah dengan pria ini, dan dia seharusnya bisa membantumu." `
 `"......Pendahulu {f:5:Beatrice}-sama, `
-`sayang sekali saya tidak diizinkan untuk terus melayani anda, meskipun kita akhirnya bisa bersatu kembali seperti ini. `
+`sayang sekali saya tidak diizinkan untuk terus melayani Anda, meskipun kita akhirnya bisa bersatu kembali seperti ini. `
 `...Seribu tahun terakhir ini sangat menghibur bagi saya. `
 `Saya mengucapkan terima kasih yang sebesar-besarnya." `
 `"Memang. `
@@ -575,7 +575,7 @@
 `Dengan kata lain, kalau aku tidak menandatangani, kau tidak akan bisa menjadi penyihir. `
 `Jadi, berterima kasihlah sedikit padaku, ya?!" `
 `"Dia adalah Penyihir Kepastian, Lady {f:5:Lambdadelta}. `
-`Rekomendasi dari seorang penyihir di senat diperlukan untuk suksesimu sebagai Penyihir Tak Terbatas. `
+`Rekomendasi dari seorang penyihir di senat diperlukan untuk suksesimu sebagai Penyihir Tanpa Akhir. `
 `Lady {f:5:Lambdadelta} merekomendasikanmu dan menjadi walimu." `
 `"...T-Terima kasih..." `
 `"...Heeey, Beatooo! `
@@ -609,7 +609,7 @@
 `...Mereka memang sekelompok penjahat, tapi mereka berguna. `
 `Suruh mereka melakukan apapun yang kau inginkan." `
 `"Kami akan selalu berada di sisi {f:5:Beatrice}-sama. `
-`Silakan perintahkan kami untuk melakukan apapun yang anda inginkan. `
+`Silakan perintahkan kami untuk melakukan apapun yang Anda inginkan. `
 `Kami akan menyelesaikan tugas kami tanpa gagal...!" `
 `Bahkan setelah itu, banyak bangsawan dan pengikut datang serta menyampaikan ucapan selamat kepada penyihir baru tersebut. `
 `Saat ia menanggapi mereka dengan kebingungan, `
@@ -637,12 +637,12 @@
 `Bahkan jika penggambaran para penyihir aneh yang muncul satu demi satu ini hanyalah omong kosong darinya...! `
 `...Bukankah ini hampir seperti Bibi Eva berubah menjadi penyihir?!" `
 `"Tenanglah. `
-`Dia hanya menerima gelar "Penyihir Tak Terbatas"... dan mungkin akan menyebut dirinya seperti itu di masa depan. `
+` Dia sekadar menerima gelar "Penyihir Emas", dan kelak mungkin bakal menyebut dirinya demikian.`
 `...Upacara suksesi ini tentu saja tidak lebih dari sekadar sandiwara untuk mempromosikan "penjelasan" anak itu. `
 `Jangan sampai terjebak dalam trik yang sama berulang kali." `
 `"B-Benar juga... `
 `Seluruh upacara megah itu hanyalah tipuan belaka. `
-`Tapi setidaknya fakta kalau Bibi Eva telah memecahkan teka-teki prasasti itu. `
+`Tapi setidaknya fakta kalau Bibi Eva telah memecahkan teka-teki epitaf itu. `
 `...Dan pada saat yang sama, itu berarti dia telah menggantikan posisi Kepala Keluarga Ushiromiya." `
 `"...Dan setelah mendapatkan 10 ton emas, `
 `...Bibi Eva mungkin saja menyebut dirinya sebagai "Penyihir Emas"... ...Begitu saja...? `

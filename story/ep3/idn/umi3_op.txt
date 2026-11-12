@@ -6,7 +6,7 @@
 `...Tapi hal tersebut malah membuat aku ingin menyentuhnya. `
 `Terlihat ringan... namun begitu elegan sehingga sekilas saja memandangnya memberikan rasa kehormatan yang tak terlukiskan.`
 `...Aku selalu ingin merasakan bagaimana mennyentuh vas seperti itu.`
-``Namun, ...seperti yang dikatakan Kakek, itu adalah sesuatu yang tidak boleh disentuh. `
+`Namun, ...seperti yang dikatakan Kakek, itu adalah sesuatu yang tidak boleh disentuh. `
 `Sesuatu yang seindah ini seharusnya tidak pernah disentuh. `
 `Keindahan semacam itu hanya dapat ditemukan dalam sesuatu yang begitu mudah hancur. `
 `Karena itu, hanya dengan sentuhan jari seseorang seperti aku saja sudah cukup... `
@@ -31,13 +31,13 @@
 `"{f:5:Beatrice}! `
 `...Waaaah, hic, hic...!" `
 `"Oh, astaga... `
-`Kenapa kau menangis, dan di hari yang begitu cocok untuk pesta teh...?" `
+`Kenapa kau menangis, dan di hari yang begitu cocok untuk Tea Party...?" `
 `"...Aku memecahkan vas berharga kakek... `
 `Waah, Kakek pasti marah padaku. `
 `...Aku tidak tahu harus berbuat apa... `
 `Hic..." `
 `"Aku mengerti, itu memang mengkhawatirkan. `
-`Tuan sangat menjungjung tinggi vas ini, bukan ? `
+`Tuan sangat menjungjung tinggi vas ini, bukan? `
 `...Hohohoho, membayangkan bagaimana dia akan menghukummu membuat aku pun takut{f:5:Beatrice}." `
 `Kakek adalah orang yang sangat menakutkan.`
 `Dan jika kamu gagal mengikuti perintahnya sekali saja, dia akan marah besar, dengan amarah yang bahkan membuat malaikat jatuh di neraka gemetar. `
@@ -118,10 +118,10 @@
 `akan bisa mengembalikan vas itu ke bentuk aslinya selamanya." `
 `“Jadi, jika vas itu terus pecah dan pecah lagi, dia bisa memperbaikinya berulang kali...?” `
 `"Yah. `
-`Ketika seseorang mencapai tingkat itu, mereka dianggap sebagai Penyihir Abadi. `
+`Ketika seseorang mencapai tingkat itu, mereka dianggap sebagai Penyihir Tanpa Akhir. `
 `Itulah tingkat abadi yang harus dicapai oleh semua penyihir. `
 `Kami memberikan penghormatan tertinggi kepada penyihir-penyihir itu dan memanggil mereka dengan gelar tersebut." `
-`“Penyihir Abadi...” `
+`“Penyihir Tanpa Akhir...” `
 `"Benar sekali. `
 `...Bagi penyihir yang memiliki kekuatan untuk memperbaiki segala sesuatu tanpa henti, konsep kerusakan bahkan tidak ada. `
 `Mereka terbebas dari kesedihan yang disebabkan oleh kehilangan dan dijanjikan kebahagiaan abadi." `
@@ -129,7 +129,7 @@
 `Untuk melarikan diri dari kesedihan itu, orang-orang berdoa kepada dewa dan memohon kekuatan untuk menahan kesedihan mereka, percaya bahwa itu adalah ujian... `
 `Dengan kata lain, hidup manusia adalah perjalanan, mencari cara untuk menahan kesedihan. `
 `Dalam hal itu, seorang penyihir yang dapat menghidupkan kembali segala sesuatu akan terbebas dari semua kesedihan di dunia. `
-`...Sederhananya, itu berarti kebahagiaan abadi... ``
+`...Sederhananya, itu berarti kebahagiaan abadi... `
 `“Aku bertanya-tanya... apakah aku bisa menjadi penyihir sepertimu... dan mendapatkan kebahagiaan abadi.” `
 `"Kamu, Tuan putri...? `
 `Hohohoh. ...Itu adalah jalan yang panjang, sulit, dan berliku, kamu tahu?" `
@@ -152,7 +152,7 @@
 `"......... `
 `...Ah, sebuah mimpi. `
 `...Wajah itu mengingatkanku pada masa lalu..." `
-`Seorang Penyihir Abadi, ya? `
+`Seorang Penyihir Tanpa Akhir, ya? `
 `Pangkat yang dulu aku idam-idamkan sebagai pencapaian tertinggi...kini hanyalah salah satu gelar ku. `
 `Tidak, kau bahkan bisa menyebutnya kartu panggilku.`
 `"...Sesekali, dipanggil dengan nama itu bisa sangat memuaskan. `
@@ -161,7 +161,7 @@
 `...*tawa*tawa*tawa*." `
 `Dia menggelengkan kepalanya ringan. `
 `Jika itu level tertinggi, berarti tidak ada yang lebih tinggi.`
-`Sebuah jalan buntu abadi, awal dari kebosanan abadi. ``
+`Sebuah jalan buntu abadi, awal dari kebosanan abadi. `
 `"Aku ingat apa yang Guru katakan padaku. `
 `Ketika seseorang terbebas dari segala kesedihan, itu sama dengan kebahagiaan abadi. `
 `...Itulah yang membuatku berpikir... `
@@ -174,9 +174,9 @@
 `Kebosanan adalah racun terburuk yang membunuh semua penyihir. `
 `...Bahkan para Penyihir Agung yang diberi gelar "Nyonya" pun takut akan hal itu. `
 `Racun abadi itulah yang menyiksa mereka karena kebahagiaan abadi yang telah mereka capai... `
-`"Sekarang setelah aku mendapatkan nama Penyihir Abadi, aku benar-benar ingin berbicara dengan Guru lagi. `
+`"Sekarang setelah aku mendapatkan nama Penyihir Tanpa Akhir, aku benar-benar ingin berbicara dengan Guru lagi. `
 `...Apakah "kebahagiaan" benar-benar yang ada di akhir pelatihan kita? `
-`Dan apa itu "Kebahagiaan" ? Aku harap bisa membicarakan dengannya sekarang juga." `
+`Dan apa itu "Kebahagiaan"? Aku harap bisa membicarakan dengannya sekarang juga." `
 `'Latihan tidak pernah berakhir. `
 `Saat kau pikir kau telah mencapai level abadi, itulah saat yang tepat untuk meratapi ketidakdewasaanmu sendiri.' `
 `...Aku teringat kata-kata itu seolah-olah dia menjawabku secara langsung. `
@@ -203,11 +203,11 @@
 `Aku berikutnya, Aku berikutnyaaaa!" `
 `"Aaah,  haruskah kau terus membuat jeritan mengerikan itu?!?!" `
 `"""""""Eeep!!""""""" `
-`Hanya satu teriakan saja sudah cukup untuk membuat para Suster Seven Stakes yang berisik menghilang. `
-`Mereka hanya ingin bermain-main, bersenang-senang sepuasnya menghancurkannya. ``
-`Mereka hanya datang padaku untuk membersihkan setelahnya. ``
+`Hanya satu teriakan saja sudah cukup untuk membuat para Saudari Tujuh Pasak yang berisik menghilang. `
+`Mereka hanya ingin bermain-main, bersenang-senang sepuasnya menghancurkannya. `
+`Mereka hanya datang padaku untuk membersihkan setelahnya. `
 `...Sungguh, Furnitur ini tidak pernah membuatku bosan. `
-`Setelah furniture itu bersembunyi, ...yang tersisa hanyalah kekacauan yang berantakan, sisa-sisa mainan yang rusak. `
+`Setelah furnitur itu bersembunyi, ...yang tersisa hanyalah kekacauan yang berantakan, sisa-sisa mainan yang rusak. `
 `Ia tidak memiliki bentuk lagi. `
 `"...Sulit bahkan bagiku untuk mengingat bentuk aslinya dalam keadaan seperti ini. `
 `Lebih baik membuatnya mengingatnya sendiri, mungkin. `
@@ -250,7 +250,7 @@
 `Berkat itu, aku tidak mungkin bosan dalam waktu dekat." `
 `"*tawa*tawa*, *tawa*tawa*tawa*! `
 `Itu luar biasa. `
-`Kalau tidak, aku juga akan bosan. ` `
+`Kalau tidak, aku juga akan bosan.  `
 `Jadi, furniturku, `
 `Aku sudah memperbaikinya, jadi kamu bisa bermain sepuasnya." `
 `"Terima kasih banyak! `
@@ -270,7 +270,7 @@
 `"Bukan kamu yang mengatur acara ini! `
 `Battler-kun, `
 `Ayo kita lanjutkan dari terakhir kita tinggalkan, oke? `
-`Setelah mereka mengunci kamar Jessica-chan dengan kunci utama, bagaimana mereka mengembalikan kunci ke saku mayat yang ada di dalam kamar?" `
+`Setelah mereka mengunci kamar Jessica-chan dengan Master Key, bagaimana mereka mengembalikan kunci ke saku mayat yang ada di dalam kamar?" `
 `"...Yah, mungkin... `
 `...Itu dia, mereka menggunakan tali pancing atau semacamnya, mengirim kuncinya ke dalam kamar melalui celah pintu..." `
 `"Kyahhahahahahahaha!! `
@@ -303,7 +303,7 @@
 `Kenapa kau tidak sadar kalau keberanian palsumu itu malah membuat kita marah?" `
 `"Maaf, tapi... `
 `keberanian palsu dan keras kepala adalah keahlianku. `
-`Tidak peduli seberapa keras kalian mencoba mengacaukan masalah ini, aku pasti tidak akan menerima penyihir dan sihir...!" ``
+`Tidak peduli seberapa keras kalian mencoba mengacaukan masalah ini, aku pasti tidak akan menerima penyihir dan sihir...!" `
 `"Bahkan jika kamu tidak bisa menjelaskan apa pun dengan trik manusia? `
 `Apa kau bodoh?! `
 `Tahu dirilah!`
@@ -326,8 +326,8 @@
 `...Ah, apakah ini kebahagiaan abadi yang diperoleh penyihir di tingkat abadi?" `
 `"Aku mengerti, Aku mengerti. `
 `Ya, kebahagiaan ini memang menghibur. `
-`*tawa*tawa*tawa*tawa*! ``
+`*tawa*tawa*tawa*tawa*! `
 `Wahhahahahahahahahahahaha!! `
-`Aku akan menghidupkanmu berulang kali, membunuhmu berulang kali! ``
-`Mari kita lihat, jenis permainan pembunuhan apa yang akan terjadi di papan permainan berikutnya? `
+`Aku akan menghidupkanmu berulang kali, membunuhmu berulang kali! `
+`Mari kita lihat, jenis permainan pembunuhan apa yang akan terjadi di Game Board berikutnya? `
 `Ayo, bawa masuk. Biarkan permainan berikutnya dimulai, Ushiromiya Battleeer!!" `

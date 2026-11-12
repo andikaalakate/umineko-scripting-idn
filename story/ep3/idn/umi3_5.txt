@@ -28,14 +28,14 @@
 `"...Aku sudah mengenalmu sejak lama. `
 `Aku menganggapmu sebagai sahabat terbaikku, bahkan seperti seorang ayah. `
 `...Itulah mengapa aku sangat ingin kau memberitauku. `
-`Kau pasti tau. `
+`Kau pasti tahu. `
 `...Siapa aku ini..." `
 `"......... `
 `......Kenapa kau mengkhawatirkan hal seperti itu? `
 `Kau adalah {f:5:Beatrice}. `
 `Tuan rumah ini, bukan begitu? `
 `...Apa lagi yang ingin kau ketahui?" `
-`"......Aku tidak tau." `
+`"......Aku tidak tahu." `
 `"Apa ini? `
 `...Apakah kau bahkan tidak mengerti apa yang ingin kau ketahui? `
 `Sungguh misterius. `
@@ -119,7 +119,7 @@
 `...Dia bilang aku tidak akan dibebaskan sampai aku menganggukkan kepala setuju. `
 `...Pria yang terlalu memaksa." `
 `"Bukankah itu luar biasa. `
-`Semua orang tau Kakek terobsesi dengan okultisme, `
+`Semua orang tahu Kakek terobsesi dengan okultisme, `
 `...tapi siapa sangka dia memiliki kekuatan untuk mengekang Penyihir Agung {f:5:Beatrice}... `
 `...Heh, konyol. `
 `Siapa yang akan percaya cerita aneh seperti itu?" `
@@ -277,7 +277,7 @@
 `Orang ini baru saja mengatakan itu terlalu konyol untuk didengarkan. `
 `Yah, dia terlalu konyol untuk diajak bicara." `
 `"Saya sedang memanggang kue baru sekarang. `
-`Sampai siap, saya pikir anda mungkin menemukan cerita masa lalu Nyonya sebagai pengganti camilan yang sempurna. `
+`Sampai siap, saya pikir Anda mungkin menemukan cerita masa lalu Nyonya sebagai pengganti camilan yang sempurna. `
 `Pu ku ku...!" `
 `"...B-Bukankah sudah kubilang cukup membicarakanku?! `
 `Orang-orang yang tidak menyenangkan, kalian semua. `
@@ -289,20 +289,20 @@
 `Emosi pendek Beato yang khas wanita, yang tidak terlalu aku pahami menguasainya, dan dia mengubah tubuhnya menjadi kupu-kupu emas, tersebar, dan menghilang. `
 `Setelah itu, hanya Ronove dan aroma teh hitam yang tersisa... `
 `"...Aku merasa sedikit bersalah, seolah-olah aku membuatnya marah atau sesuatu." `
-`"Selama anda menyadarinya sendiri, saya tidak perlu mengatakan apa-apa lagi." `
+`"Selama Anda menyadarinya sendiri, saya tidak perlu mengatakan apa-apa lagi." `
 `"Tunggu sebentar. `
 `Bukankah kau yang memberikan pukulan terakhir?" `
 `"Pu ku ku ku. `
-`Astaga, apa maksud anda dengan itu? `
+`Astaga, apa maksud Anda dengan itu? `
 `Bagaimana dengan sedikit gula dan susu?" `
 `"...Susu saja sudah cukup. `
 `......Dan beberapa camilan teh juga boleh." `
 `"...Yah, masih akan sedikit lebih lama sebelum kuenya siap." `
 `"Bukankah kau bilang kita sudah punya sesuatu untuk digunakan sebagai pengganti camilan?" `
 `"...Tentu saja. `
-`Jika anda mau mendengarkan dengan tenang, saya akan melanjutkan ceritanya." `
+`Jika Anda mau mendengarkan dengan tenang, saya akan melanjutkan ceritanya." `
 `"Dia bilang sesuatu tentang homunculus. `
-`...Aku tau sedikit tentang itu. `
+`...Aku tahu sedikit tentang itu. `
 `Itu, kan?, `
 `Manusia buatan yang diciptakan dengan alkimia atau semacamnya?" `
 `"Tepat. `
@@ -366,7 +366,7 @@
 `"Saya mungkin tidak terlihat seperti itu, tapi saya adalah iblis. `
 `...Tolong jaga rahasia ini dari Nyonya, ya?" `
 `"...T-Tentu!" `
-`Beato, yang tau aku akan mencoba menjeratnya, telah menjadi sangat berhati-hati saat menggunakan merah. `
+`Beato, yang tahu aku akan mencoba menjeratnya, telah menjadi sangat berhati-hati saat menggunakan merah. `
 `Tidak disangka Ronove juga bisa menggunakan merah... `
 `Tapi, itu adalah merah dari pria yang licik. `
 `Aku tidak tahu sejauh mana aku bisa menerimanya, `
@@ -389,38 +389,38 @@
 `Ini akan menjadi kebalikan dari pengulangan langkah tanpa akhir, `
 `karena semua langkah akan hilang, dan itu akan menyebabkan semacam kebuntuan. `
 `Dalam catur, ini akan berakhir seri, seperti halnya sekak abadi. `
-`...Namun, tidak boleh ada seri dalam permainan antara anda dan Nyonya. `
+`...Namun, tidak boleh ada seri dalam permainan antara Anda dan Nyonya. `
 `Oleh karena itu, saya tidak dapat menjawab pertanyaan yang akan menyebabkan kebuntuan." `
 `"......Kau jelas ingin membingungkanku dengan mengatakan hal-hal yang tidak bisa dipahami, `
 `tapi intinya, kau mencoba mengelak dari pertanyaan, karena kau tidak bisa menggunakan merah untuk mengatakan sesuatu yang ajaib seperti homunculus ada, benar?" `
-`"Jika saya mengatakan dalam merah bahwa 'penyihir itu ada', apa yang akan anda lakukan, Battler-sama?" `
+`"Jika saya mengatakan dalam merah bahwa 'penyihir itu ada', apa yang akan Anda lakukan, Battler-sama?" `
 `"......Mu. `
 `...Percaya atau tidaknya itu adalah inti pertarungan kita, kan? `
 `Jika aku diberitahu begitu langsung, `
 `permainan akan berakhir." `
-`"Jika saya mengatakan 'penyihir itu ada' dalam warna merah, anda tidak akan punya ruang untuk berdebat. `
-`Namun, karena alasan itu tidak pernah dijelaskan kepada anda, Battler-sama, anda mungkin tidak akan menerimanya. `
-`Namun, setelah diberitahu begitu dalam warna merah, anda tidak akan punya ruang untuk berdebat dan tidak akan diperlihatkan bukti apa pun." `
+`"Jika saya mengatakan 'penyihir itu ada' dalam warna merah, Anda tidak akan punya ruang untuk berdebat. `
+`Namun, karena alasan itu tidak pernah dijelaskan kepada Anda, Battler-sama, Anda mungkin tidak akan menerimanya. `
+`Namun, setelah diberitahu begitu dalam warna merah, Anda tidak akan punya ruang untuk berdebat dan tidak akan diperlihatkan bukti apa pun." `
 `"Dalam situasi ini, `
-`meskipun anda tidak dapat mengakui kekalahan, anda tidak akan memiliki cara untuk membuat argumen balasan, dan hal itu akan menjadi kebuntuan. `
+`meskipun Anda tidak dapat mengakui kekalahan, Anda tidak akan memiliki cara untuk membuat argumen balasan, dan hal itu akan menjadi kebuntuan. `
 `Meskipun skakmat tidak akan tercapai, tidak akan ada langkah yang tersisa." `
-`"Karena anda tidak akan bisa memainkan langkah berikutnya, giliran Nyonya tidak akan pernah tiba, `
+`"Karena Anda tidak akan bisa memainkan langkah berikutnya, giliran Nyonya tidak akan pernah tiba, `
 `dan permainan akan berhenti di sana selamanya. `
-`Akibatnya, Nyonya tidak akan bisa memaksa anda untuk menyerah. `
+`Akibatnya, Nyonya tidak akan bisa memaksa Anda untuk menyerah. `
 `...Itu akan menjadi situasi buntu. `
 `Untuk menghindari hal itu, `
 `saya tidak dapat menjawab pertanyaan semacam ini dengan warna merah." `
 `"...Jadi, dengan kata lain, bisa dikatakan pertanyaan langsung dilarang? `
 `Ya, itu benar, kurasa. `
 `Kalau aku diberitau "seorang penyihir ada", aku harus menyerah dari awal." `
-`"Saya senang anda mengerti. `
-`Saya percaya kita mungkin bisa bekerja sama jika anda mengajukan pertanyaan dalam bentuk yang berbeda." `
+`"Saya senang Anda mengerti. `
+`Saya percaya kita mungkin bisa bekerja sama jika Anda mengajukan pertanyaan dalam bentuk yang berbeda." `
 `"...Bisakah kau membantuku dengan kalimat {f:5:Beatrice} yang dia hindari saat aku menyuruhnya mengulanginya? `
 `Tentang jumlah orang di pulau ini?" `
 `"Jika Nyonya menahan diri untuk mengulanginya, tentu saja saya tidak bisa menanggapi. `
 `Sebagai furnitur Nyonya, saya tidak bisa terlalu berani." `
 `Ronove membuat gestur berlebihan, berusaha berpura-pura seperti seorang pengikut setia. `
-`Orang ini benar-benar tidak tau malu. `
+`Orang ini benar-benar tidak tahu malu. `
 `"Heh. `
 `Tepat saat aku berpikir kau mungkin benar-benar berguna. `
 `...Aku akan menyerah dan mencari pertanyaan lain. `
@@ -445,7 +445,7 @@
 `Tidak, tidak, jika aku menerima itu, itu sama saja dengan menerima penyihir. `
 `Aku bisa menafsirkan bagian itu seperti ini. `
 `Dia mungkin... memiliki anak perempuan setelah kematiannya. `
-`Kakek pasti percaya bahwa jiwanya telah ditempatkan dalam tubuh fisik baru... `
+`Omongan soal jiwa yang ditanamkan ke tubuh baru itu... barangkali bermaksud...`
 `dan mungkin berpikir bahwa anak itu adalah reinkarnasi dari {f:5:Beatrice}... `
 `...Artinya, setidaknya 19 tahun yang lalu, Beato ada di pulau ini sebagai orang ke-19, `
 `...umm... `
@@ -459,9 +459,9 @@
 `"Oh, terima kasih. `
 `Itu benar-benar membantu." `
 `"Selamat. `
-`Dengan ini, anda telah membuktikan keberadaan potongan yang dikenal sebagai orang ke-19. `
-`Seorang manusia ke-19 yang dapat anda salahkan, persis seperti yang anda inginkan." `
-`"...Seekor domba kurban di mana anda dapat mengalihkan kesalahan atas kejahatan apa pun. `
+`Dengan ini, Anda telah membuktikan keberadaan Piece yang dikenal sebagai orang ke-19. `
+`Seorang manusia ke-19 yang dapat Anda salahkan, persis seperti yang Anda inginkan." `
+`"...Seekor domba kurban di mana Anda dapat mengalihkan kesalahan atas kejahatan apa pun. `
 `Betapa lucunya bahwa ternyata itu adalah Nyonya. `
 `Pu ku ku ku." `
 `Ronove tertawa tanpa rasa malu. `
@@ -481,13 +481,13 @@
 `Sang kakak tertua dari Tujuh Pasak, yang lebih suka menyiksaku daripada makan tiga kali sehari. `
 `...Jika aku tidak menganggap diriku beruntung melihat pantat seksi itu, aku tidak akan bisa mengikuti permainan penyiksaan mereka... `
 `"Ronove-sama. `
-`Jadi, anda masih di sini. `
+`Jadi, Anda masih di sini. `
 `Ini panggilan darurat dari {f:5:Beatrice}-sama." `
 `"Astaga, astaga, `
 `ada urusan mendesar apa kira-kira? `
 `...Sepertinya percakapanku dengan Battler-sama sudah agak lama." `
-`"Baiklah, Battler-sama, jika anda berkenan. `
-`Silakan lanjutkan permainan anda dengan Nyonya." `
+`"Baiklah, Battler-sama, jika Anda berkenan. `
+`Silakan lanjutkan permainan Anda dengan Nyonya." `
 `"Ya, ya. `
 `Aku akan menikmatinya sebaik mungkin. `
 `...Karena obrolanku jauh lebih lancar saat bersamamu, daripada dengannya. `
@@ -497,7 +497,7 @@
 `meskipun penampilan saya seperti ini, saya adalah furnitur Nyonya. `
 `...Saya tidak bisa melakukan apa pun yang tidak diinginkan oleh Nyonya. `
 `Apa yang saya katakan dalam warna merah seharusnya keluar dari mulut Nyonya. `
-`...Saya hanya mengumumkan kebenaran merah itu atas nama Nyonya saat dia sedang cemberut." `
+`...Saya hanya mengumumkan Red Truth itu atas nama Nyonya saat dia sedang cemberut." `
 `"Jadi dia benar-benar sedang cemberut ya? `
 `Ihihihi!" `
 `"Pu ku ku ku." `
@@ -505,10 +505,10 @@
 `"Ronove-sama, `
 `kita membuat {f:5:Beatrice}-sama menunggu. `
 `Mari kita bergegas." `
-`"Ya, aku akan pergi segera. `
+`"Ya, saya akan pergi segera. `
 `Baiklah, Battler-sama, sampai jumpa nanti. `
 `...Sepertinya kita akhirnya mulai bisa akur. `
-`Seperti yang kuduga, aku merasa kita akan bisa menjadi teman baik." `
+`Seperti yang kuduga, saya merasa kita akan bisa menjadi teman baik." `
 `"Tentu saja, jika yang kau maksud adalah teman gosip di belakang punggung Beato." `
 `"Ronove-sama!" `
 `"Ya, ya. `
@@ -516,7 +516,7 @@
 `Mungkin dia tidak suka melihatnya bertindak begitu ramah padaku, atau mungkin dia benar-benar disuruh bergegas. `
 `Ketika Pasak nee-chan mengeluarkan teriakan yang menggelegar, Ronove tertawa dengan ceroboh dan menghilang, seolah-olah melarikan diri... `
 `"...Hmph. `
-`Mengapa aku, kakak tertua dari Tujuh Pasak Penyucian, dipanggil untuk tugas sepele seperti ini?! `
+`Mengapa aku, kakak tertua dari Tujuh Pasak Api Penyucian, dipanggil untuk tugas sepele seperti ini?! `
 `...Padahal {f:5:Beatrice}-sama bisa saja menyuruh salah satu adik perempuan yang terlihat tidak ada pekerjaan lain. Aduh...!" `
 `"Kenapa begitu cemberut, nee-chan. `
 `Kalau lapar, makan kue atau sesuatu. `
@@ -539,7 +539,7 @@
 `...Nee-chan, bukankah sudah waktunya kau memotong kuku?" `
 `"Lucifer. `
 `...Itu adalah nama muliaku. `
-`furnitur terhormat yang melayani {f:5:Beatrice}-sama, dan kakak tertua dari Tujuh Pasak Penyucian." `
+`furnitur terhormat yang melayani {f:5:Beatrice}-sama, dan kakak tertua dari Tujuh Pasak Api Penyucian." `
 `"......Aku tidak seperti adik-adik perempuanku yang memalukan. `
 `Kalau kau tidak menunjukkan penghormatan yang pantas, kau akan menyesalinya." `
 `"...Dan mengapa aku harus menyesalinya, tepatnya? `
@@ -580,7 +580,7 @@
 `"......Terima kasih. `
 `...Itu adalah hari ketika aku dimarahi dengan keras oleh Ibu." `
 `Meskipun guru lesku telah berjanji untuk menjaga rahasia, `
-`...ternyata, mereka memberitahu Ibu tentang bagaimana aku mengeluh. `
+`...ternyata, mereka memberi tahu Ibu tentang bagaimana aku mengeluh. `
 `Ibu memarahiku dengan kejam, mengatakan namaku adalah aib bagi keluarga Ushiromiya. `
 `...Tentu saja, aku sudah berusaha sebaik mungkin. `
 `Tapi aku tidak memiliki kewibawaan Krauss nii-san, `
@@ -619,7 +619,7 @@
 `"kau tidak boleh mengatakan itu. `
 `Bukankah Rosa memiliki bakatnya sebagai desainer?" `
 `Secara harfiah, dia sedang melindungi Rosa, `
-`tapi semua orang tau kalau perusahaan Rosa tidak menguntungkan. `
+`tapi semua orang tahu kalau perusahaan Rosa tidak menguntungkan. `
 `"Sudah cukup. `
 `Ini bukan waktu untuk sarkasme. `
 `...Jadi, kau bisa berakhir di sana secara kebetulan...? `
@@ -632,7 +632,7 @@
 `"Tidak, tidak ada di sini sekarang..." `
 `"Itu tidak akan membantu. `
 `aku hanya berjalan acak. `
-`Bahkan kalau kau memberiku peta, aku tidak akan tau. `
+`Bahkan kalau kau memberiku peta, aku tidak akan tahu. `
 `...Dan sudah 20 tahun berlalu sejak saat itu. `
 `Mungkin aku tidak bisa mencapainya lagi bahkan jika aku masuk ke hutan..." `
 `"......Hmmmmmm..." `
@@ -658,7 +658,7 @@
 `"......Ya." `
 `Tanpa arah, secara acak, aku terus berlari, terus menerus. `
 `Tiba-tiba, aku menemukan sesuatu yang kupikir adalah jejak hewan. `
-`Aku sangat lelah dan tidak tau seberapa jauh aku sudah berjalan, `
+`Aku sangat lelah dan tidak tahu seberapa jauh aku sudah berjalan, `
 `jadi pada saat itu, aku secara alami mengambil jalan yang paling mudah. `
 `Saat aku melakukannya, ......tiba-tiba, tepat di depan mataku, pagar yang sangat, sangat tinggi muncul. `
 `Itu adalah pagar yang dihiasi dengan gaya gotik yang indah. `
@@ -688,7 +688,7 @@
 `Saat itu, aku akhirnya menemukan pohon besar, akar yang melengkung telah membengkokkan pagar. `
 `Mungkin pakaianku akan kotor, tapi kalau aku merangkak, sepertinya aku bisa menyelinap masuk... `
 `"......Dan di situlah kau menemukan mansion tersembunyi?" `
-`"Aku tidak tau apakah itu mansion tersembunyi yang kita bicarakan... `
+`"Aku tidak tahu apakah itu mansion tersembunyi yang kita bicarakan... `
 `Tetapi setidaknya, itu bukan tempat yang kita ketahui." `
 `Bukan berarti aku langsung keluar ke taman begitu melewati pagar. `
 `Aku harus terus melewati hutan liar yang luas setelah itu. `
@@ -708,7 +708,7 @@
 `...aku belum pernah melihat gaun elegan seperti itu kecuali dalam dongeng dan di panggung musikal. `
 `...Bagi seseorang untuk mengenakannya sebagai pakaian sehari-hari... Itu sendiri terasa sangat fantastis. `
 `Adegan misterius itu cukup membuatku kehilangan kesadaran akan kenyataan. `
-`Jika seseorang memberitahu aku saat itu bahwa itu hanyalah mimpi, `
+`Jika seseorang memberi tahu aku saat itu bahwa itu hanyalah mimpi, `
 `mungkin aku akan mengangguk patuh dan menunggu bangun di tempat tidurku... `
 `aku lupa menyembunyikan diri dalam keterkejutan aku, jadi dia akhirnya melihatku. `
 `Awalnya, ekspresinya tampak lesu, `
@@ -758,7 +758,7 @@
 `Saat dia mengatakan itu, dia memperlihatkan senyuman sedih sejenak. `
 `Karena aku dipenuhi campuran aneh antara ketegangan dan kegembiraan, aku tiba-tiba bertanya padanya dengan kasar. `
 `"...Umm, `
-`...apakah anda penyihir hutan, `
+`...apakah Anda penyihir hutan, `
 `...{f:5:Beatrice}?" `
 `"Benar. `
 `aku adalah {f:5:Beatrice}." `
@@ -822,7 +822,7 @@
 `...Dia sangat sombong, persis seperti gambaranku tentang seorang penyihir, `
 `...tapi dia entah bagaimana sangat kekanak-kanakan. `
 `Dia... bagaimana ya... terlalu jujur. `
-`...Dia memberi kesan seolah-olah dia tidak tau apa-apa tentang dunia." `
+`...Dia memberi kesan seolah-olah dia tidak tahu apa-apa tentang dunia." `
 `"Seolah-olah... dia datang dari negeri dongeng. `
 `...Dia benar-benar orang yang aneh." `
 `"...Apa yang terjadi setelah itu? `
@@ -834,7 +834,7 @@
 `"Ternyata begitu. `
 `Seorang selingkuhan yang jelas, mungkin begitu. `
 `...Astaga, astaga. `
-`Aku tidak tau seberapa muda dia, tapi bagus untuk Ayah." `
+`Aku tidak tahu seberapa muda dia, tapi bagus untuk Ayah." `
 `"...Kita bisa yakin ini bukan hubungan yang tidak pantas." `
 `"Bodoh, tidak mungkin pertemuan antara pria dan wanita tidak memiliki unsur sensualitas. `
 `Apa yang terjadi selanjutnya? `
@@ -875,7 +875,7 @@
 `"...... `
 `...Bagaimana aku berbeda?" `
 `"...... Hah?" `
-`Dia tidak tau tentang kebun binatang. `
+`Dia tidak tahu tentang kebun binatang. `
 `aku menjelaskan betapa serunya kebun binatang, `
 `tetapi sangat sulit bagi seseorang seperti dia, yang belum pernah mengunjungi kebun binatang, untuk memahaminya... `
 `Sebaliknya, saat aku menjelaskannya padanya, ekspresinya semakin muram. `
@@ -896,11 +896,11 @@
 `Yang aku pikirkan hanyalah... `
 `ini mungkin orang yang patut dikasihani. `
 `Dia tidak bisa meninggalkan mansion ini dengan kemauannya sendiri, seorang tawanan tanpa menyadarinya. `
-`...Dan dia tidak tau apa-apa tentang dunia luar, bahkan tidak memahami siapa dirinya. `
+`...Dan dia tidak tahu apa-apa tentang dunia luar, bahkan tidak memahami siapa dirinya. `
 `...Dia mungkin samar-samar menyadari bahwa dia layak dikasihani. `
-`Tapi karena dia tidak tau apa-apa, dia sepertinya tidak mampu mengenali ketidakbahagiaannya sendiri. `
+`Tapi karena dia tidak tahu apa-apa, dia sepertinya tidak mampu mengenali ketidakbahagiaannya sendiri. `
 `Dulu, ketika aku mengatakan pada Nee-san kalau aku merasa kasihan pada seekor burung dalam sangkar, dia berkata begini: `
-`"Burung yang hanya tau tentang bagian dalam sangkar tidak merindukan dunia luar". `
+`"Burung yang hanya tahu tentang bagian dalam sangkar tidak merindukan dunia luar". `
 `Tapi ini bukan burung. `
 `Dia benar-benar seorang manusia. `
 `Bahkan jika dia belum pernah keluar dari sangkar, dia mengerti kalau dunia ini lebih luas dari itu. `
@@ -914,7 +914,7 @@
 `"............ `
 `...Aku ingin pergi. `
 `Tapi gerbang selalu tertutup." `
-`"Disana tempatku masuk. `
+`"Di sana tempatku masuk. `
 `Ada celah yang bisa kau lewati." `
 `"...Jika kita melewati itu, apakah ada dunia di luar sana?" `
 `"Ya." `
@@ -924,21 +924,21 @@
 `"............" `
 `aku hanya berencana mengajaknya berjalan-jalan sebentar, `
 `...tetapi dia terus melirik ke belakang ke arah mansion, seolah-olah dia benar-benar khawatir tentang keputusan itu. `
-`Kemudian, aku tau apa yang dia persiapkan. `
+`Kemudian, aku tahu apa yang dia persiapkan. `
 `"......Aku...sudah bosan dengan tempat ini. `
 `...Aku ingin pergi...keluar. `
-`Dan aku ingin tau...siapa aku, apa yang terjadi di dunia ini, `
+`Dan aku ingin tahu...siapa aku, apa yang terjadi di dunia ini, `
 `...dan mengapa aku dilahirkan." `
-`Aku tidak tau seperti apa hidupnya sebelum itu. `
+`Aku tidak tahu seperti apa hidupnya sebelum itu. `
 `Mungkin itu sesuatu yang sulit baginya untuk diungkapkan. `
 `Jika itu keras, dia hanya perlu mengatakan dia ingin melarikan diri. `
 `Jika itu manis, dia hanya perlu mengatakan dia akan tinggal. `
 `Misalnya, `
 `mungkin seperti bagaimana perapian yang panas di hari musim dingin membuat udara semakin tebal dan menebal, hingga membuat kepalamu pusing... `
-`Walau kau tau kau tidak boleh membiarkan keadaan tetap seperti itu, kau masih membutuhkan keberanian untuk membuka jendela dan ditimpa angin dingin... `
+`Walau kau tahu kau tidak boleh membiarkan keadaan tetap seperti itu, kau masih membutuhkan keberanian untuk membuka jendela dan ditimpa angin dingin... `
 `Dia mulai menyadari kalau dia tidak bisa tinggal di sana selamanya. `
 `Dia mulai menyadari kalau suatu hari dia harus keluar. `
-`Tapi, karena dia tidak tau tentang dunia luar, `
+`Tapi, karena dia tidak tahu tentang dunia luar, `
 `dia pasti membutuhkan keberanian untuk mengambil langkah pertama yang tak terkatakan ke luar... `
 `Dan meskipun begitu, dia sudah membuat keputusannya. `
 `Dia telah mengutarakan keputusannya untuk pergi ke luar, keputusan yang mungkin dia buat untuk pertama kalinya dalam hidupnya. `
@@ -957,10 +957,10 @@
 `penglihatan jauhnya yang muncul karena keputusannya untuk keluar dari kandangnya? `
 `Itu adalah senyuman yang begitu lembut, aku tidak bisa membayangkan itu berasal dari wajah yang dulu gelap... `
 `"...Ketika aku berbicara denganmu, aku terus mendengar tentang hal-hal yang tidak aku ketahui. `
-`...Aku bahkan tidak tau tentang hal yang disebut sekolah, juga tidak tau tentang kebun binatang. `
-`Aku tidak tau tentang bioskop. `
-`Aku tidak tau tentang taman hiburan. `
-`......Dan aku merasa, dari lubuk hatiku, bahwa aku ingin tau tentang hal-hal itu. `
+`...Aku bahkan tidak tahu tentang hal yang disebut sekolah, juga tidak tahu tentang kebun binatang. `
+`Aku tidak tahu tentang bioskop. `
+`Aku tidak tahu tentang taman hiburan. `
+`......Dan aku merasa, dari lubuk hatiku, bahwa aku ingin tahu tentang hal-hal itu. `
 `...Akankah kau membawaku untuk melihatnya?" `
 `"Hah? ...Y-Ya." `
 `...aku khawatir bagaimana cara menyembunyikannya dari Ayah, `
@@ -973,7 +973,7 @@
 `Senyumnya entah bagaimana bersinar...dan juga menyedihkan. `
 `...Aku ingin menemukan cara untuk mengabulkan keinginannya yang sederhana. `
 `"Aku... sudah bosan dengan {f:5:Beatrice}. `
-`Aku ingin tau siapa diriku. `
+`Aku ingin tahu siapa diriku. `
 `Aku ingin memulai sebagai manusia baru, bukan {f:5:Beatrice}. `
 `Jadi, aku ingin kau membawaku pergi dari sini. `
 `......aku tidak butuh teh lagi. `
@@ -1019,7 +1019,7 @@
 `Baginya, mungkin itu adalah jalan-jalan yang sangat menyenangkan, dipenuhi dengan kegembiraan. `
 `...Tapi aku sebenarnya bingung harus berbuat apa. `
 `...Lagi pula, aku berjalan secara acak untuk sampai ke sana. `
-`Tentu saja aku tidak tau jalan pulang ke mansion kita. `
+`Tentu saja aku tidak tahu jalan pulang ke mansion kita. `
 `Tidak ada lampu di hutan, dan aku tidak membawa senter. `
 `Aku menyadari akan sangat buruk jika gelap tiba-tiba sementara kita masih dalam keadaan seperti ini... dan mulai tidak sabar. `
 `Dia terlalu polos, `
@@ -1032,8 +1032,8 @@
 `Namun, itu ternyata jauh lebih rumit dari yang kubayangkan. `
 `...aku tidak punya peta atau kompas. `
 `Tidak mungkin aku bisa berjalan lurus melalui hutan yang belum terjamah, dan aku segera kehilangan arah. `
-`aku sudah tidak tau jalan mana yang aku lewati... dan benar-benar tersesat... `
-`Dengan kecepatan ini, malam pasti akan tiba sebelum aku tau harus berjalan ke mana. `
+`aku sudah tidak tahu jalan mana yang aku lewati... dan benar-benar tersesat... `
+`Dengan kecepatan ini, malam pasti akan tiba sebelum aku tahu harus berjalan ke mana. `
 `Tapi ini bukan saatnya untuk menangis. `
 `Lagi pula, wanita yang mengikuti di belakang aku begitu polos dan sedang bersenang-senang. `
 `...Jadi, aku pasti harus memimpin jalan melalui hutan ini, `
@@ -1041,7 +1041,7 @@
 `Menggigit bibir agar dia tidak melihat aku terlihat cemas, `
 `aku menerobos hutan, melaju di jalur yang bukan jalur. `
 `Kemudian, setelah melewati berbagai kesulitan, aku beruntung berhasil mencapai laut... `
-`Saat itu, aku bahkan tidak tau di mana posisiku di pulau ini, `
+`Saat itu, aku bahkan tidak tahu di mana posisiku di pulau ini, `
 `tetapi untuk saat ini, aku sedikit lega, menyadari kalau aku terus berjalan seperti ini, aku pasti bisa kembali ke mansion. `
 `Tapi, meskipun sudah sampai di laut, kami berada di puncak tebing batu. `
 `Pantai berada jauh di bawah kami. `
@@ -1136,13 +1136,13 @@
 `Kata-kata kasar Eva adalah yang paling ingin dihindari Rosa. `
 `Dan ketika dia mendengarnya, ...dia berteriak dengan pasrah. `
 `"Ya, dia meninggal!! `
-`Disana adalah pantai berbatu, dengan banyak batu tajam dan berbahaya yang terpapar!! `
+`Di sana adalah pantai berbatu, dengan banyak batu tajam dan berbahaya yang terpapar!! `
 `Matanya masih terbuka, dan darah yang luar biasa banyak terus mengalir, ...cepat menyebar hingga terlihat seperti karpet merah...! `
 `Aku berbicara padanya, menggoyangkan tubuhnya!! `
 `Tapi dia menolak untuk merespons, bahkan tidak berkedip... tidak, dia bahkan tidak mau menutup kelopak matanya!! `
 `Ini salahku! `
 `Dia mengenakan gaun, ingat?! `
-`Meskipun aku tau pakaiannya sulit untuk bergerak, aku bilang kita harus turun tebing!! `
+`Meskipun aku tahu pakaiannya sulit untuk bergerak, aku bilang kita harus turun tebing!! `
 `Dia sangat polos, jadi dia menuruti apa yang aku katakan tanpa ragu-ragu...!!" `
 `"...Seberapa lama kau berencana tetap mati? `
 `Bukalah matamu. `
@@ -1204,7 +1204,7 @@
 `tapi tubuh itu hanyalah kandang daging yang mengikatku pada dunia fisik. `
 `Begitulah cara kandang daging itu dihancurkan. `
 `...Apakah kau mengerti artinya?" `
-`"......Aku tidak tau lagi. `
+`"......Aku tidak tahu lagi. `
 `...Teruslah bersenang-senang dengan trik-trik sihir gadismu. `
 `Aku akan mendengarkannya sebagai pengganti camilan! `
 `Apa ini... kosong. `
@@ -1216,7 +1216,7 @@
 `...Pelayan memang sangat berguna. `
 `"Anda ingin isi ulang? `
 `Tentu saja. `
-`Berapa banyak yang harus saya tuangkan untuk anda?" `
+`Berapa banyak yang harus saya tuangkan untuk Anda?" `
 `"Yah, aku punya camilan lebih dari cukup. `
 `Setengah saja sudah cukup." `
 `"Meskipun begitu, mengisinya sampai penuh adalah kebiasaan orang Inggris." `
@@ -1235,7 +1235,7 @@
 `Aku adalah... diriku. `
 `...Jadi, akhirnya aku berhasil melarikan diri dari ikatan Kinzo..." `
 `Akhirnya, aku merasakan ingatan itu kembali... `
-`Fakta bahwa aku adalah Penyihir Tak Terbatas yang telah hidup selama seribu tahun. `
+`Fakta bahwa aku adalah Penyihir Tanpa Akhir yang telah hidup selama seribu tahun. `
 `Kemudian, aku ingat bahwa aku dipanggil oleh Kinzo, dan aku telah dipenjara olehnya selama bertahun-tahun... `
 `Saat dipenjara dalam kandang daging, aku sepenuhnya kehilangan ingatanku sebagai penyihir. `
 `Namun, berkat Rosa, jika boleh dikatakan... `
@@ -1262,7 +1262,7 @@
 `Untuk mendapatkan kembali bentuk tubuh fisik yang telah aku buang, `
 `...mungkin akan membutuhkan lebih dari ratusan hari. `
 `...dan mungkin memerlukan seribu hari, atau bahkan lebih. `
-`Tapi, aku adalah Penyihir Tak Terbatas. `
+`Tapi, aku adalah Penyihir Tanpa Akhir. `
 `Penyihir Emas yang telah hidup selama seribu tahun. `
 `Menunggu berapapun jumlah hari tidak akan menjadi masalah. `
 `*terkekeh*terkekeh* Oh, Kinzo. `
@@ -1287,7 +1287,7 @@
 `Apa, dia memasang jaring serangga di seluruh hutan?" `
 `"Benar. `
 `Yang ajaib. `
-`......kau tidak tau? `
+`......kau tidak tahu? `
 `Di laut di depan pelabuhan ada terumbu karang... di atasnya terdapat sebuah kuil sihir Timur kecil." `
 `"...Ah, itu. `
 `Tapi sudah hilang tahun ini. `
@@ -1379,12 +1379,12 @@
 `{p:1:Tidak ada lebih dari 18 manusia di Rokkenjima ini}!" `
 `"A......Apa katamu...?! `
 `Jadi kau mengatakan...kalau "X" dalam 18+X tidak ada?! `
-`kau bilang potongan yang aku ambil... X... tidak ada?!" `
+`kau bilang Piece yang aku ambil... X... tidak ada?!" `
 `"Pu ku ku ku... `
 `Itulah artinya. `
 `Turut berduka cita. `
-`...Tetap saja, anda bergerak cepat, Nyonya. `
-`Dan saya pikir anda akan membiarkannya kebingungan sebelum membalikkan segalanya di akhir. `
+`...Tetap saja, Anda bergerak cepat, Nyonya. `
+`Dan saya pikir Anda akan membiarkannya kebingungan sebelum membalikkan segalanya di akhir. `
 `Baiklah, Battler-sama, apakah teh lagi akan menyenangkan?" `
 `"A-aku tidak membutuhkannya, sialan!! `
 `Aku tidak percaya! `
@@ -1398,7 +1398,7 @@
 `Jika kau memilih untuk tidak peduli dengan etika, `
 `kau bisa menyiapkan seorang pelaku dengan bebas di antara 18 orang! `
 `Membuatmu mencapai skakmat `
-`dengan menghindari 18 bidak tersebut... `
+`dengan menghindari 18 Piece tersebut... `
 `...akan benar-benar sulit." `
 `"Mana mungkin aku akan melakukan itu!! `
 `Aku tidak akan mencurigai siapa pun dari 18 orang itu! `

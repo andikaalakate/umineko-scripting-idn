@@ -116,7 +116,7 @@
 `"......Apa ini......? `
 `D-Dokter Nanjo, bisa tolong kemari sebentar...?" `
 `"A-Ada apa...?" `
-`Aku pernah mendengar dari para orang dewasa tentang lingkaran sihir menyeramkan yang digambar di pintu, seperti yang ada di ruang tamu.. `
+`Aku pernah mendengar dari para orang dewasa tentang Magic Circle menyeramkan yang digambar di pintu, seperti yang ada di ruang tamu.. `
 `...Menyeramkan adalah satu-satunya kata yang cocok untuk menggambarkan itu, `
 `yang dicoret dengan cat merah tua menyerupai darah, hingga perlahan menetes ke bawah. `
 `Namun, seharusnya benda itu sudah ada sejak pagi tadi. `
@@ -125,14 +125,14 @@
 `"...Benar, ......aku tidak ingat ada angka seperti ini tertulis di sini." `
 `"Iya, memang tidak ada. `
 `...Yang ada hanya simbol-simbol sihir yang menyeramkan, bukan angka." `
-`Dari perkataan mereka berdua, pagi tadi yang ada hanyalah lingkaran sihir itu. `
-`Namun sekarang, ada delapan digit tertulis di dekat bagian atas lingkaran sihir. `
+`Dari perkataan mereka berdua, pagi tadi yang ada hanyalah Magic Circle itu. `
+`Namun sekarang, ada delapan digit tertulis di dekat bagian atas Magic Circle. `
 `07151129. `
 `...Aku tidak tahu apa artinya, `
 `tapi aku bahkan tidak ingin membayangkan apa yang dipikirkan seseorang saat menuliskannya. `
-`Angka itu digambar dengan cat yang sama seperti lingkaran sihir, `
+`Angka itu digambar dengan cat yang sama seperti Magic Circle, `
 `...namun jelas masih sangat baru. `
-`Cara keringnya dan kondisi warnanya benar-benar berbeda dari bagian lingkaran sihir.. `
+`Cara keringnya dan kondisi warnanya benar-benar berbeda dari bagian Magic Circle.. `
 `"......Heh. `
 `Aku yakin itu punya makna sihir tertentu. `
 `Tidak ada gunanya membuang waktu memikirkannya." `
@@ -181,10 +181,10 @@
 `...Namun, makna sebenarnya bisa saja sama sekali berbeda, atau mungkin tidak bermakna sama sekali. `
 `Bagaimanapun, karena kami tidak punya petunjuk nyata, mungkin tidak ada gunanya berdiri di sini dan mengkhawatirkannya. `
 `...Bagian dalam ruang tamu jauh lebih penting. `
-`Pagi tadi, di balik setiap pintu yang digambar lingkaran sihir...terdapat mayat korban. `
+`Pagi tadi, di balik setiap pintu yang digambar Magic Circle...terdapat mayat korban. `
 `...Jadi, jika ada suatu hal yang baru ditambahkan ke pintu ini, apakah itu berarti sesuatu yang baru {i:telah ditambahkan} di dalam ruang tamu? `
 `Saat Bibi Eva mencoba membukanya, ia merasakan hambatan dari kunci. `
-`{n}Ia segera mengeluarkan kunci utama dan memasukkannya ke lubang kunci. `
+`{n}Ia segera mengeluarkan Master Key dan memasukkannya ke lubang kunci. `
 `Begitu pintu terbuka, ...Bibi Eva menjerit nyaring dan berlari masuk. `
 `Itu saja sudah cukup memberi tahu kami apa yang terjadi di dalam ruangan itu... `
 `Dokter Nanjo dan aku saling menatap, dan aku menggeleng sebelum memasuki ruang tamu... `
@@ -213,7 +213,7 @@
 `Dibandingkan takut, aku malahan merasa bingung. `
 `Ayah dan Kyrie-san telah meninggal, dan semuanya dibunuh satu persatu, mulai dari pelayan. `
 `...Dan sekarang sudah banyak yang dibunuh. `
-`Aku tidak tau kapan pertama kali pembunuhan itu terjadi, `
+`Aku tidak tahu kapan pertama kali pembunuhan itu terjadi, `
 `...mungkin mereka akan membunuh satu orang tiap satu jam sekarang. `
 `Kami yakin kapal itu akan datang sekitar jam 9:00 besok. `
 `...Masih ada 12 jam penuh sampai saat itu tiba. `
@@ -282,10 +282,10 @@
 `...Membuat kita berpikir kalau pelakunya berada di dalam...dan membuat percikan, yang menghasilkan rasa kebencian... `
 `seharusnya ini adalah...tujuan sang penyihir. `
 `......Tapi jika begitu, bagaimana pelaku {i:mengunci dari luar}...? `
-`Ketika Ayah dan yang lainnya diserang, kunci utama mereka dicuri. `
+`Ketika Ayah dan yang lainnya diserang, Master Key mereka dicuri. `
 `...Tapi pintu dan jendela ke guesthouse `
 `dibuat agar tidak bisa dikunci dari luar, tidak peduli seberapa keras kamu mencoba. `
-`Jadi kunci utama itu tidak ada hubungannya dengan ruang tertutup di guesthouse... `
+`Jadi Master Key itu tidak ada hubungannya dengan Locked Room di guesthouse... `
 `Jessica dan Bibi Eva mengubah kesedihan karena kehilangan keluarga mereka menjadi amarah pada orang yang berada di hadapan mereka. `
 `Dokter Nanjo mencoba menghentikan mereka. `
 `......Dan aku duduk di sofa, menatap langit-langit, `
@@ -366,7 +366,7 @@
 `Begitu juga Kakek dan para pelayan. `
 `Aku yakin dia mengendap-endap di konferensi keluarga semalam dan membunuh mereka semua...!!" `
 `"...K-Kalau memang begitu, kita akan mengetahuinya segera setelah investigasi polisi. `
-`Polisi itu hebat, dan dengan kemampuan analisa mereka, tidak ada yang tidak bisa dimengerti. `
+`Polisi itu hebat, dan dengan kemampuan analisis mereka, tidak ada yang tidak bisa dimengerti. `
 `...Kita tidak perlu menuduh atau mencurigai siapapun. `
 `Polisi akan menyelesaikan segalanya." `
 `"Jadi untuk sekarang, Jessica-san, kamu harus mengistirahatkan tubuhmu dan matamu. `
@@ -511,7 +511,7 @@
 `"...Itu adalah sesuatu yang aku sendiri pasti sadari di masa lalu." `
 `"...Sejak aku melupakan hal itu, aku berhenti menjadi seorang penyihir." `
 `"...Dan karena itu, ...aku kehilangan hak untuk menjadi lawan Battler..." `
-`"......Aku sulit mempercayainya, Nona." `
+`"......Saya sulit mempercayainya, Nona." `
 `"...Apakah Anda benar-benar berniat untuk menyelamatkan Jessica?" `
 `"Itu akan berbahaya." `
 `"Aku tahu... `
@@ -536,7 +536,7 @@
 `"Dan aku harus diakui sebagai lawan Battler, ...dan membuat Battler menerimaku sebagai penyihir kali ini." `
 `"...Jalan menuju tujuan itu mungkin panjang dan sulit." `
 `"...Namun, jika aku tidak me maju di sini dan sekarang, ...aku tidak akan bisa menyebut diriku seorang penyihir." `
-`"Aku mengerti perasaan Anda, tetapi bagaimana Anda berencana untuk menyelamatkannya? `
+`"Saya mengerti perasaan Anda, tetapi bagaimana Anda berencana untuk menyelamatkannya? `
 `Tidak banyak bentuk sihir yang mampu dilakukan tubuh Anda sekarang, Nona. `
 `Bukankah Anda harus meminjam kekuatan George saat Anda menghidupkan kembali Shannon?" `
 `"...Memang." `
@@ -546,8 +546,8 @@
 `"Anda mungkin bisa mengetuk." `
 `"Namun, Anda akan menghabiskan seluruh energi sihir Anda." `
 `"...Jika Anda ketahuan oleh {f:5:Beatrice}-sama yang baru, Anda benar-benar akan kehabisan cara untuk melarikan diri." `
-`"...Aku bukan lagi pelayan Anda, Nona." `
-`"...Pahamilah bahwa aku tidak bisa membantu Anda jika situasi memburuk." `
+`"...Saya bukan lagi pelayan Anda, Nona." `
+`"...Pahamilah bahwa saya tidak bisa membantu Anda jika situasi memburuk." `
 `"...Aku tahu." `
 `"......Sampai sekarang, aku telah mempermainkan dan mengambil nyawa lebih banyak dari yang bisa kuhitung." `
 `"...Jadi, aku mungkin tidak bisa menebusnya... kecuali dengan menyelamatkan jumlah nyawa yang sama, membawa mereka melalui pintu itu." `
@@ -566,9 +566,9 @@
 `"...Lenyaplah, Ronove." `
 `"Saksikan apa yang mungkin menjadi sihir terakhir dari seekor kupu-kupu tunggal yang dulu disebut penyihir...!" `
 `"...Tentu saja." `
-`"...Tolong tunjukkan padaku sihir..." `
+`"...Tolong tunjukkan kepada saya sihir..." `
 `"...yang tidak akan mempermalukan nama Penyihir Emas." `
-`"...Dan aku berdoa semoga itu bukan mantra terakhir Anda." `
+`"...Dan saya berdoa semoga itu bukan mantra terakhir Anda." `
 `"Pergilah, temanku." `
 `"...Jika kamu bisa menemukan cukup tinta, tuliskan kisah hidupku yang bodoh ini... dan serahkan pada orang bodoh mana pun yang akan berjalan di jalur yang sama." `
 `"Selamat tinggal, Ronove...!" `
@@ -719,7 +719,7 @@
 `"......Ya... `
 `"Kalau begitu, ...aku ingin menceritakan sebuah kisah juga padamu." `
 `"......Ini adalah kisah tentang seorang gadis penakut... yang tidak bisa mengerahkan keberanian..." `
-`"untuk memberitahu bocah yang dicintainya bagaimana perasaannya... jauh, jauh lebih sering." `
+`"untuk memberi tahu bocah yang dicintainya bagaimana perasaannya... jauh, jauh lebih sering." `
 `"......Kisah tentang bagaimana gadis itu, setelah dipertemukan kembali dengan bocah itu melalui keajaiban dari Tuhan," `
 `"......menggunakan kesempatan itu untuk akhirnya mengumpulkan keberaniannya." `
 `"......Aku juga... ingin mendengar itu." `
@@ -746,7 +746,7 @@
 `Namun, Ronove, yang berdiri siaga di sampingnya, bertemu pandang dengan Kanon. `
 `...Kanon berpikir "Oh tidak", meringis dan menghalangi Jessica dengan punggungnya. `
 `"............" `
-`Namun, Ronove tidak memberitahu tuannya. `
+`Namun, Ronove tidak memberi tahu tuannya. `
 `Dia berpura-pura bodoh, seolah-olah dia tidak melihat Kanon sejak awal. `
 `...Tidak, mungkin dia memang tampak terkekeh. `
 `Dari sebuah jari di tangan Ronove yang tertangkup di belakang punggungnya, seekor kupu-kupu emas kecil muncul, `
@@ -847,7 +847,7 @@
 `"Ada sesuatu yang ingin kutanyakan pada wanita tua itu." `
 `"410, Menembak." `
 `"Nihi!" `
-`Busur emas Chiester Sisters melepaskan seekor ular emas. `
+`Golden Bow Chiester Sisters melepaskan seekor ular emas. `
 `...Ia merangkak menyusuri koridor mulai dari depan kamar pelayan, mengincar ruang tamu sambil membentuk lintasan garis lengkung seperti ular yang lembut, `
 `...dan menembus dada Beato. `
 `".........Gwaah...!!!" `
@@ -887,7 +887,7 @@
 `"Chiester Sisters, jahit dia." `
 `Ketika dia memerintahkan itu, ular emas yang melingkar dalam spiral dan melayang di udara... `
 `bergerak secepat ular sungguhan yang mengejar mangsanya... `
-`dan menembus tubuh Beato berkali-kali dari kedua sisi, ekor emasnya membentuk pola silang. `
+` dan menembus tubuh Beato berkali-kali dari sisi depan maupun belakang, ekor emasnya menggambar bentuk {p:0:×}. `
 `Seperti yang diperintahkan penyihir kejam itu, ia membuat jahitan silang melalui dada Beato. `
 `Benang emas itu mengeluarkan suara mencicit dan menyiksa Beato... `
 `Alih-alih ular emas yang mencari mangsanya, `
@@ -925,7 +925,7 @@
 `"Tentu saja, kamu tidak perlu menjawab." `
 `"Lagipula, dengan begitu aku bisa menyiksamu." `
 `"Kuukuhihi{0}hi{0}hi{0}hi{0}hi{0}hi{0}hihihi!!" `
-`"Sihir Tak Terbatas benar-benar luar biasa." `
+`"Sihir Tanpa Akhir benar-benar luar biasa." `
 `"...Jika dipikir-pikir, dunia ini terbatas dalam segala hal." `
 `"Yang tak terbatas tidak bisa eksis di dunia manusia." `
 `"Karena para dewa tidak memiliki batasan, dunia manusia dirampas dari segala ketidakterbatasan, agar mereka bisa dipandang rendah." `
@@ -935,7 +935,7 @@
 `"Kenapa kamu baru berubah pikiran sekarang?" `
 `"Kamu tidak akan bilang kalau kamu menyesal telah menyerahkannya padaku, kan?" `
 `"Bagaimana mungkin aku menyesal?" `
-`"Sihir Tak Terbatas yang kamu percayai itu bukanlah sihir sama sekali." `
+`"Sihir Tanpa Akhir yang kamu percayai itu bukanlah sihir sama sekali." `
 `"...Sihir yang sebenarnya terletak di jurang yang dalam yang pastinya tidak bisa kamu capai." `
 `"Dan inikah yang kamu sadari...?" `
 `"Lalu apa... itu?" `
@@ -1035,7 +1035,7 @@
 `...Itu adalah kekuatan sihir yang luas tak terukur.`
 `...Mustahil untuk dihitung.`
 `Dengan kata lain, tak terbatas.`
-`"......A-Aku adalah Penyihir Tak Terbatas, kan...? `
+`"......A-Aku adalah Penyihir Tanpa Akhir, kan...? `
 `......Kenapa wanita tua ini... masih hidup... setelah semua ini...?!! `
 `Saudari Chiester!! `
 `Hancurkan jantung itu!! `
@@ -1046,9 +1046,9 @@
 `Tak ada jumlah orang yang sanggup menghancurkan jantung itu. `
 `...Apalagi prajurit yang melayani Yang Mulia Raja Naga." `
 `"Kalau begitu, `
-`Penyihir Tak Terbatas sepertiku harusnya bisa menghancurkannya, kan? `
+`Penyihir Tanpa Akhir sepertiku harusnya bisa menghancurkannya, kan? `
 `Kekuatanku adalah kekuatan dewa!!" `
-`"Sayang sekali aku harus katakan... `
+`"Sayang sekali saya harus katakan... `
 `bahwa kekuatanmu tidak akan bisa `
 `meninggalkan satu luka pun pada ketidakterbatasan milik Beatrice-sama." `
 `"...Apa... maksudmu dengan itu...?" `
@@ -1081,12 +1081,12 @@
 `"Apa yang terjadi...? `
 `...Kenapa kalian memanggil wanita tua itu Beatrice?! `
 `Beatrice adalah namaku, kan?! `
-`Pasti begitu, karena aku adalah Penyihir Emas dan Penyihir Tak Terbatas yang baru, kan?!" `
+`Pasti begitu, karena aku adalah Penyihir Emas dan Penyihir Tanpa Akhir yang baru, kan?!" `
 `"......Sungguh tidak sopan. `
 `Beraninya kamu mengklaim nama Beatrice-sama." `
-`"Sayang sekali aku harus katakan... `
-`bahwa nama Beatrice-sama adalah milik mereka yang diakui sebagai Penyihir Tak Terbatas. `
-`Saat ini, kamu hanyalah sang Pendahulu. `
+`"Sayang sekali saya harus katakan... `
+`bahwa nama Beatrice-sama adalah milik mereka yang diakui sebagai Penyihir Tanpa Akhir. `
+`Saat ini, Anda hanyalah sang Pendahulu. `
 `...Pukkukukukuku." `
 `"Apa... katamu...?" `
 `"......Selamat tinggal, Kanon. `
@@ -1108,17 +1108,17 @@
 `Di sana, penyihir kejam terlihat... `
 `"...Ap-Apa maksudmu, tak terbatas...? `
 `Bukankah kamu terbaring di sana?! `
-`Bagaimana mungkin ada ketidakterbatasan yang terbatas? ...That's a contradiction, it couldn't exist! `
+`Ketidakterbatasan yang memiliki batas... itu sebuah kontradiksi, hal itu mustahil ada! `
 `Inilah batas dari sihirmu! `
 `Ketidakterbatasan jauh lebih baik daripada terbatas!!" `
 `"............" `
 `{f:5:Beatrice} tidak lagi memiliki keinginan untuk menjawab. `
 `{n}...Tidak, sebaliknya, apakah kata-kata penyihir kejam itu sampai ke telinganya masih diragukan... `
-`"Jika kamu Penyihir Tak Terbatas yang sebenarnya, cobalah berdiri!! `
+`"Jika kamu Penyihir Tanpa Akhir yang sebenarnya, cobalah berdiri!! `
 `Bagaimana? `
 `Kamu tidak bisa berdiri, kan?! `
 `Kenapa kamu tidak bisa berdiri?! `
-`Karena kamu bukan Penyihir Tak Terbatas!!" `
+`Karena kamu bukan Penyihir Tanpa Akhir!!" `
 `Penyihir kejam itu menusuk jantung {f:5:Beatrice} dengan jarinya. `
 `{f:5:Beatrice} tidak menjawab provokasi itu. `
 `...Tetapi, ...dibandingkan ucapan, dia menjawab dengan suatu ekspresi. `
@@ -1175,7 +1175,7 @@
 `Saudari Chiester!!" `
 `"45, dimengerti, serang segalanya!!" `
 `"410, dimengerti. Mati, Battler!!" `
-`Saudari Chiester masing-masing mempersiapkan busur emas mereka dan menembakkan panah api. `
+`Saudari Chiester masing-masing mempersiapkan Golden Bow mereka dan menembakkan panah api. `
 `Mereka berdua hanya menarik tali panahnya bersama ketika menggunakan bantuan bidik. `
 `{n}Jika mereka melawan musuh yang berada di depan mereka, mereka menembakkan busur mereka bersamaan. `
 `Dan kekuatan mereka tidak terkuras banyak. `
@@ -1188,7 +1188,7 @@
 `Apakah aku gila...? `
 `Kekuatan A-Anti-Magic, Endless Nine... `
 `B-Bahkan serangan sihir tingkat mitos pun tidak akan efektif terhadap target!!" `
-`Kepala Busur Emas dapat menembus zirah sihir apapun melalui timbal balik kerusakan. `
+`Kepala Golden Bow dapat menembus zirah sihir apapun melalui timbal balik kerusakan. `
 `Ketika ada yang mencoba menahan dengan kekuatan Anti-Sihir, delapan digit pun tidak cukup untuk mencegah menembusnya. `
 `...Ngomong-ngomong, bahkan dewa-dewa terkenal yang muncul di mitos sangat jarang mencapai sembilan digit. `
 `Karena itu, sembilan digit cukup untuk mengukur semua nilai yang logis. `
@@ -1230,7 +1230,7 @@
 `"B-Benar..." `
 `Beato menatap Battler dengan rindu sekaligus takut. `
 `{n}...Dia masih belum diakui sebagai lawan laki-laki itu. `
-`{n}Apakah dia layak untuk menonton papan permainan ini dari pinggir...? `
+`{n}Apakah dia layak untuk menonton Game Board ini dari pinggir...? `
 `"Beato, mundur dan tontonlah!! `
 `Akan kurobek topengnya!! `
 `Akan kubongkar penyihir palsu ini sampai ke akar-akarnya!! `
@@ -1275,7 +1275,7 @@
 `"...Aku sedang menjaga Eva di kamar kami sepanjang waktu. `
 `Tentu saja, Eva tidak meninggalkan kamar." `
 `"Bibi Eva. `
-`Di tempat ini, kesaksian tanpa red truth tidak ada harganya sama sekali. `
+`Di tempat ini, kesaksian tanpa Red Truth tidak ada harganya sama sekali. `
 `Aku menuntutnya untuk mengulanginya lagi dengan warna merah!!" `
 `"Oh ya, benar juga. `
 `Tentu saja, katakan dalam warna merah!" `
@@ -1306,7 +1306,7 @@
 `Tapi mengatakan bahwa dia menjagamu sepanjang waktu... adalah kebohongan merah yang nyata!" `
 `"Oleh karena itu, tidak ada alibi untukmu!! `
 `Kamu punya kesempatan untuk menyelinap keluar kamar dan membunuh Bibi Rosa serta Maria! `
-`Jika kamu pikir kamu bisa menghindarinya, cobalah nyatakan dalam red truth bahwa "Bibi Eva tidak melangkah satu kaki pun ke luar kamarnya"!! `
+`Jika kamu pikir kamu bisa menghindarinya, cobalah nyatakan dalam Red Truth bahwa "Bibi Eva tidak melangkah satu kaki pun ke luar kamarnya"!! `
 `Kamu tidak bisa, kan? `
 `Skakmat!!!" `
 `"...A-Apa-apaan ini...?! `
@@ -1331,7 +1331,7 @@
 `Kali ini, kamu tidak memiliki alibi dari Paman Hideyoshi!! `
 `Kamu menyatakan kalau kamu tidur di kamar itu seorang diri. `
 `Tapi itu tidak benar!! `
-`Jika kamu bisa menyatakannya dengan red truth, cobalah!!" `
+`Jika kamu bisa menyatakannya dengan Red Truth, cobalah!!" `
 `"...Aku menolak. `
 `...Jadi katakan padaku! `
 `Eva hanyalah wanita. `
@@ -1359,7 +1359,7 @@
 `"Heh! `
 `Yah, ada penyihir yang memiliki sikap jelek untuk melatihku. `
 `Ini skak, oke?! `
-`Coba katakan dengan red truth Bibi Eva tidak keluar selangkahpun dari kamar!!" `
+`Coba katakan dengan Red Truth Bibi Eva tidak keluar selangkahpun dari kamar!!" `
 `"Oh benar, kamu tidak bisa melakukan itu! `
 `Jika kamu tidak bisa melakukan itu, ini berakhir, skakmat!!" `
 `"...In-Ini tidak masuk akal......! `
@@ -1389,7 +1389,7 @@
 `Pada saat itu, tidak ada seorang pun di lantai satu kecuali Eva dan para korban. `
 `...Seperti sebelumnya, tidak ada yang bisa membuat alibi untuk Eva. `
 `Saat itu, Eva mengklaim bahwa mereka menghilang saat dia pergi ke kamar mandi, `
-`tapi tidak ada yang mendukung hal itu, dan pihak penyihir tidak bisa mengulanginya dalam red truth juga. `
+`tapi tidak ada yang mendukung hal itu, dan pihak penyihir tidak bisa mengulanginya dalam Red Truth juga. `
 `Menggunakan gaya argumen yang sama dengan pertanyaan mengenai pasak itu, `
 `pihak penyihir bertanya sekali lagi bagaimana Eva bisa mencekik mereka berdua pada saat yang sama sendirian, `
 `tapi tentu saja, Battler menyerang balik dengan cerdas untuk menolak menjelaskan karena "Devil's Proof". `
@@ -1408,17 +1408,17 @@
 `"Begitu rupanya... `
 `...Ini serangan yang tidak biasa, dan serangan yang tidak kamu gunakan. `
 `Berhati-hatilah." `
-`"Pada saat itu, yang masih hidup berada di guest house. `
+`"Pada saat itu, yang masih hidup berada di guesthouse. `
 `Mereka tidak punya makanan, tetapi demi keselamatan, setidaknya untuk tidak makan sampai hari berikutnya. `
 `...Namun, pada akhirnya, tiga dari mereka pergi keluar untuk mencari makanan." `
 `"......Itu benar. `
 `Pada akhirnya, tiga orang pergi ke luar untuk mengambil makanan." `
-`"Ini merepotkan, jadi aku akan menambahkan dengan red truth. `
+`"Ini merepotkan, jadi aku akan menambahkan dengan Red Truth. `
 `{p:1:Kyrie tidak berpikir bahwa mereka membutuhkan makanan}. `
 `Karena tidak makan selama sekitar satu hari tidak akan membunuh mereka, `
-`{p:1:dia mengatakan bahwa mereka tidak boleh meninggalkan guest house}." `
+`{p:1:dia mengatakan bahwa mereka tidak boleh meninggalkan guesthouse}." `
 `Namun, dia sendiri `
-`{p:1:menyarankan agar mereka meninggalkan guest house untuk mengambil makanan}. `
+`{p:1:menyarankan agar mereka meninggalkan guesthouse untuk mengambil makanan}. `
 `......Bukankah itu kontradiksi?" `
 `"Ya, kontradiksi yang bagus. `
 `Sebuah kontradiksi yang ada dalam pola perilaku Kyrie." `
@@ -1438,7 +1438,7 @@
 `...Battler-sama, tanggapan Anda, silakan." `
 `"Dia menggunakan strategi yang aneh. `
 `...Jadi apa sebenarnya ini?" `
-`"Dia meletakkan bidak yang menyerang pola perilaku Ushiromiya Kyrie. `
+`"Dia meletakkan Piece yang menyerang pola perilaku Ushiromiya Kyrie. `
 `...Seperti yang telah dijelaskan, `
 `Perilaku Kyrie membuatnya mengatakan mereka tidak boleh pergi ke luar atau menuju mansion untuk mengambil makanan. `
 `Namun, dia sendiri berinisiatif, `
@@ -1475,8 +1475,8 @@
 `......Jika Battler-sama memiliki cara untuk membalas, ...mungkin itu hanya langkah itu." `
 `"...Langkah apa itu...?" `
 `"...Yah, `
-`aku penasaran langkah macam apa itu. `
-`Aku merasa itu adalah keahlian Nona, tetapi aku tidak bisa mengingatnya." `
+`saya penasaran langkah macam apa itu. `
+`Saya merasa itu adalah keahlian Nona, tetapi saya tidak bisa mengingatnya." `
 `".........Nnggg... `
 `Berhentilah pelit dan beri tahu aku...!" `
 `"{f:5:Beatrice}, `
@@ -1484,7 +1484,7 @@
 `...Berpikir. `
 `Berpikir dengan caramu sendiri!" `
 `"Kenapa kamu tidak menyerah sekarang? `
-`Dan aku akan semakin memojokkanmu dengan red truth. `
+`Dan aku akan semakin memojokkanmu dengan Red Truth. `
 `{p:1:Sampai saat sebelum dia meninggal, pola perilaku Kyrie "tidak pergi mengambil makanan = tidak pergi ke mansion" tetap dipertahankan}! `
 `Namun, dia mengambil inisiatif dan menuju ke mansion. `
 `Dia mendorong troli, bersiap mengambil makanan. `
@@ -1499,7 +1499,7 @@
 `Itu bodoh...!! `
 `Bagaimana...bagaimana aku harus menghancurkan sihir ini?!" `
 `"...Jika saja Kyrie di sini, dan mengatakan alasannya berubah pikiran... `
-`Tidak, aku telah mengatakan dengan red truth kalau dia tidak pernah berubah pikiran...! `
+`Tidak, aku telah mengatakan dengan Red Truth kalau dia tidak pernah berubah pikiran...! `
 `Apa yang seharusnya aku lakukan...?!! `
 `Tidak ada cara yang bisa dibalas pada pihak manusia!!" `
 `"Semakin aku mempelajari permainan ini, peraturan ini semakin menguntungkan pihak penyihir, kan? `
@@ -1517,7 +1517,7 @@
 `Terlebih lagi, aku tidak bisa menolak sihir hanya berdasarkan dugaan semata. `
 `...Untuk menembusnya, aku butuh bukti objektif mengapa Kyrie-san berubah pikiran..." `
 `"...Tapi sial, `
-`sudah dikatakan dalam red truth bahwa tidak ada bukti yang ada mengapa dia berubah pikiran dan menginginkan makanan... `
+`sudah dikatakan dalam Red Truth bahwa tidak ada bukti yang ada mengapa dia berubah pikiran dan menginginkan makanan... `
 `...Apa yang harus kulakukan, sial, sial...!!!" `
 `"......Battler-sama, `
 `apakah ini... pengunduran dirimu?" `
@@ -1541,7 +1541,7 @@
 `Dia merenggutkan giginya, mengepalkan kedua tangan. `
 `{n}...Tapi meski begitu, dia tidak bisa memikirkan serangan balik yang bagus...! `
 `"Battler-sama, `
-`batas waktumu sudah habis, jadi akankah kamu menyerah...?" `
+`batas waktu Anda sudah habis, jadi akankah Anda menyerah...?" `
 `"Kh......aaaaaaaaaaaaaaaaaahhhhh......!!!" `
 `"......Pihak manusia tidak memiliki balasan. `
 `Dia akan menyer `
@@ -1555,7 +1555,7 @@
 `"...Jika premis bahwa "tidak pergi mencari makanan = tidak pergi ke mansion" tidak dapat dijelaskan dengan sendirinya, `
 `...aku akan menjelaskannya dengan kontrapositif. `
 `Singkatnya, kamu juga bisa menjelaskannya dengan "dia tetap pergi ke mansion = dia memiliki tujuan lain selain makanan"." `
-`"...I-Ini bukanlah keahlianku, "Hempel's Raven", ...melainkan keahlian Battler, "berpikir seperti papan catur". `
+`"...I-Ini bukanlah keahlianku, "Hempel's Raven", ...melainkan keahlian Battler, "Chessboard Thinking". `
 `...Jika mustahil bagi Kyrie untuk pergi ke mansion dengan tujuan mendapatkan makanan, `
 `maka kita bisa menjelaskannya dengan mengatakan dia punya alasan lain yang membuatnya pergi ke luar. `
 `Dengan kata lain, jika kita bisa membuktikan bahwa dia punya tujuan seperti itu, kita bisa mengalahkan sihir ini...!" `
@@ -1573,7 +1573,7 @@
 `"Ha, hahahahahahahahaha!! `
 `Silakan, cari saja sesukamu!! `
 `Tidak mungkin kamu akan mempelajari apa pun! `
-`Aku baru saja mengatakannya dalam red truth beberapa saat yang lalu. `
+`Aku baru saja mengatakannya dalam Red Truth beberapa saat yang lalu. `
 `{p:1:Kyrie tidak meninggalkan apa pun yang tertulis}! `
 `Tak peduli apa yang kamu temukan, bagaimana mungkin kamu bisa menang dengan itu?!!" `
 `"......Kami mungkin tidak menemukan apa pun... `
@@ -1626,7 +1626,7 @@
 `Kamu tidak bisa melewati sihirku!! `
 `Sekarang kamu hanyalah mantan penyihir. `
 `Seorang pecundang yang bahkan tidak diizinkan untuk menggunakan nama {f:5:Beatrice} lagi!! `
-`Silahkan, tumpuklah sampah sebanyak yang kamu mau, dan cobalah untuk menghancurkan sihirku!!" `
+`Silakan, tumpuklah sampah sebanyak yang kamu mau, dan cobalah untuk menghancurkan sihirku!!" `
 `"...Kamu tidak bisa, kan? `
 `Kamu tidak bisa, kan? `
 `Kuhhihihihihi, kenapa tidak bisa? `
@@ -1648,7 +1648,7 @@
 `......Kumohon, ...kematian, pinjamkan aku kekuatan demi dia..." `
 `Tetapi, tubuh Kyrie tidak menjawab. `
 `{n}...Wajar saja kalau mayat hanya terus diam. `
-`Tidak ada orang mati yang akan menjawab Beato, yang telah kehilangan Sihir Tak Terbatas... `
+`Tidak ada orang mati yang akan menjawab Beato, yang telah kehilangan Sihir Tanpa Akhir... `
 `"Ini tidak berguna, tidak berguna, tidak berguuunnnaaa. `
 `Bermain dengan orang mati adalah keuntungan untuk penyihir. `
 `Untukmu, yang bukan lagi penyihir atau Manusia, tidak akan ada yang akan membantumu!!" `
@@ -1661,7 +1661,7 @@
 `...Aku...sama sekali tidak bisa...membantumu..." `
 `"............ `
 `...Tidak, ini cukup. `
-`...Terimakasih, Beato. `
+`...Terima kasih, Beato. `
 `Aku tidak akan menyia-nyiakan usahamu..." `
 `"A-Aku tidak butuh ucapan manismu...! `
 `Bagaimana kamu bisa melawan dengan tumpukan sampah ini...?!! `
@@ -1767,7 +1767,7 @@
 `Ini artinya." `
 `"Kyrie-san berencan untuk memojokkan Paman Hideyoshi dan bertanya tentang kebenaran!!" `
 `""Hempel's Raven" milikmu sah. `
-`Sampai pihak menyihir membantah ini, kehadiran sihir yang mengontrol pikiran Kyrie telah disangkal." `
+`Sampai pihak penyihir membantah ini, kehadiran sihir yang mengontrol pikiran Kyrie telah disangkal." `
 `"Ap-Apa kataaammuuuuu?!?! `
 `A-Aku menyangkal, ya, aku menyangkal...!! `
 `Itu bukan aku, tidakkk! `
@@ -1811,7 +1811,7 @@
 `...Aku akan mengajarimu mulai dari sekarang... `
 `Aku akan mengajarimu kalau aku bukan Ushiromiya Eva, bukan juga Manusia, `
 `...tapi penyihir...!!! `
-`Lihat lah red truth ini!!" `
+`Lihat lah Red Truth ini!!" `
 `Ketika penyihir itu menepuk tangannya, waktu maju di dunia permainan papan. `
 `Battler dan Eva berlari di depan ruang tamu, memanggil nama Jessica. `
 `...Mereka mencari Jessica karena mereka telah pergi dari kamar pelayan, menemukan jasad Nanjo, dan tidak tahu di mana Jessica. `
@@ -1839,9 +1839,9 @@
 `dan Manusia juga, `
 `...dalam tembok merah yang tidak bisa kamu hindari. `
 `Sampai jumpa, Manusia rendahan. `
-`Tertidurlah selamanya di ruang tertutup mutlak di mana sihir tidak ada. `
+`Tertidurlah selamanya di Locked Room mutlak di mana sihir tidak ada. `
 `...Kumohon, dengarkan. `
-`Dengarkan red truth ini." `
+`Dengarkan Red Truth ini." `
 `{p:1:Manusia di pulau ini tidak lebih dari 18 orang}. `
 `Buang pikiran bodohmu tentang orang misterius yang bersembunyi dan melakukan kejahatan ini. `
 `...Tapi jika aku mengatakan itu, kamu mungkin juga mencurigai hewan sebagai pelakunya. `
@@ -1886,7 +1886,7 @@
 `"...Dan aku tahu apa yang kamu pikirkan. `
 `Langkahmu yang selanjutnya ini, kan? `
 `Ada kemungkinan kalau Jessica pelakunya! `
-`Tapi sayang sekali, aku akan membelahnya dengan red truth sebelum kamu coba!!" `
+`Tapi sayang sekali, aku akan membelahnya dengan Red Truth sebelum kamu coba!!" `
 `" `
 `{p:1:Ushiromiya Jessica tidak melakukan pembunuhan}! `
 `{p:1:Dia tidak terlibat dengan pembunuhan Nanjo}!! `
@@ -1907,7 +1907,7 @@
 `...katakanlah Jessica memiliki kepribadian berbeda, kepribadian seperti penyihir, `
 `yang namanya "seseorang selain Jessica" dan membunuh Dokter Nanjo...!!" `
 `"Goblok. `
-`Aku telah mengatakannya dengan red truth. `
+`Aku telah mengatakannya dengan Red Truth. `
 `{p:1:Mata Jessica sepenuhnya terutup, dan mustahil untuk membunuh}!" `
 `Tidak peduli kepribadian seperti apa yang dia punya, membunuh tidak bisa dilakukan dengan tubuh itu! `
 `Aku penasaran apakah kamu akan puas jika aku mengatakan ini? `
@@ -1926,17 +1926,17 @@
 `{p:1:Pelakunya muncul di depan mata Nanjo, dan saat mereka saling menatap satu sama lain, pelaku itu membunuhnya}...!!" `
 `"Tapi tunggu!! `
 `Hanya ada tiga yang bertahan! `
-`Kamu mengatakan dengan red truth semuanya telah mati! `
+`Kamu mengatakan dengan Red Truth semuanya telah mati! `
 `Kamu memastikan status hidup dan mati 18 orang. `
-`Terlebih lagi, kehadiran orang ke-19 telah disangkal dengan red truth...!!" `
+`Terlebih lagi, kehadiran orang ke-19 telah disangkal dengan Red Truth...!!" `
 `"Dengan kata lain, yang masih hidup hanyalah yang bertahan!! `
 `Tetapi, orang keempat selain ketiga itu muncul di hadapan Dokter Nanjo!! `
 `Bagaimana mungkin orang selain kita muncul dan membunuh Dokter Nanjo ketika orang ke-19 tidak ada?!?! `
 `Gila!! `
 `Kamu bohong!! `
-`Kamu berbohong dengan red truth!!!" `
-`"{p:1:red truth hanya mengatakan kebenaran}!!! `
-`Meragukan red truth sama saja menghianati kehormatan penyihir di belakangmu, takut padaku dan bersembunyi di belakangmu?!" `
+`Kamu berbohong dengan Red Truth!!!" `
+`"{p:1:Red Truth hanya mengatakan kebenaran}!!! `
+`Meragukan Red Truth sama saja menghianati kehormatan penyihir di belakangmu, takut padaku dan bersembunyi di belakangmu?!" `
 `"S-Sial......!!!" `
 `"Sekarang, `
 `Aku akan menyatakannya dengan jelas. `
@@ -1946,9 +1946,9 @@
 `"{f:5:V-Virgilia}! `
 `Ronove...!! `
 `Apakah ada kontradiksi?! `
-`Apakah dia mengatakan yang sebenarnya dengan red truth?!" `
+`Apakah dia mengatakan yang sebenarnya dengan Red Truth?!" `
 `"...Ya. `
-`"red truth" miliknya valid." `
+`"Red Truth" miliknya valid." `
 `"......Sungguh...belokan yang presisi..." `
 `"B-Bagaimana aku harus melawannya...? `
 `{f:5:Virgilia}...! `
@@ -1956,14 +1956,14 @@
 `".........Aku...tidak bisa memikirkan apapun..." `
 `"...Dan kamu, Ronove?!" `
 `"............ `
-`......Maafkan aku. `
+`......Maafkan saya. `
 `...Namun, dalam seribu tahun terakhir, `
-`...Aku tidak pernah melihat...tata permainan seindah ini." `
+`...Saya tidak pernah melihat...tata permainan seindah ini." `
 `"............Walaupun pahit untuk mengakuinya, `
 `......tapi ini indah...... `
 `...Sungguh... `
 `skakmat yang... `
-`indah dari red truth......" `
+`indah dari Red Truth......" `
 `Guru sang penyihir dan pelayan iblis itu kagum, ...dan ekspresi kebahagiaan muncul di wajah mereka... `
 `......Lupakan menyerah, `
 `...mereka kagum dengan skakmat yang sempurna ini, `
@@ -1972,15 +1972,15 @@
 `{n}...Hal itu tidak menimbulkan rasa malu atau penyesalan. `
 `{n}...Hanya rasa hormat yang ada... `
 `Aku......tidak lagi tahu...yang mana lagi. `
-`Tidak ada titik lemah di red truthnya. `
-`Dia telah mengatakan dengan red truth kalau 15 orang telah mati. `
-`{n}Dia telah mengatakan dengan red truth hanya 18 orang yang ada di pulau ini. `
+`Tidak ada titik lemah di Red Truth-nya. `
+`Dia telah mengatakan dengan Red Truth kalau 15 orang telah mati. `
+`{n}Dia telah mengatakan dengan Red Truth hanya 18 orang yang ada di pulau ini. `
 `Dengan kata lain, tidak lebih dari tiga orang: aku, Jessica, dan Bibi Eva, ada. `
 `Dan meskipun mereka tiga bukan pelakunya, Dokter Nanjo terbunuh. `
 `Dan tidak salah lagi, kematian Dokter Nanjo adalah pembunuhan, dia dibunuh oleh "orang itu" secara terbuka di depannya...! `
 `Dan dia mengatakan "orang itu"...adalah penyihir......?!! `
 `"Pelaku yang membunuh Nanjo bukanlah hewan atau semacamnya. `
-`Yang telah dikatakan dengan red truth, kamu tahu? `
+`Yang telah dikatakan dengan Red Truth, kamu tahu? `
 `Hapus semuanya selain manusia. `
 `Dan tidak ada benda seperti robot, juga." `
 `"{p:1:Hanya manusia lah yang berpartisipasi di permainan papan ini}! `
@@ -2002,14 +2002,14 @@
 `Oh, apakah kamu berlutut...? `
 `Bagus, kamu sudah mulai mengerti. `
 `...Penyihir Emas itu ada. `
-`......Dan Penyihir Emas itu,adalah aku ,{f:5:Beatrice} ...!!" `
+`......Dan Penyihir Emas itu,adalah aku,{f:5:Beatrice} ...!!" `
 `"Ayo, puji aku. `
 `Sekarang, pujilah kebangkitan penyihir yang sebenarnya. `
 `Sekarang, pujilah kebangkitan Penyihir Emas, {f:5:Beatrice}!! `
 `Di senja kesembilan, penyihir akan hidup kembali, dan tak seorangpun yang akan dibiarkan hidup...!!!" `
 `"Sialaaannnnnn...... `
 `...Aku tidak...mengerti...! `
-`Setelah...terperangkap oleh red truth, `
+`Setelah...terperangkap oleh Red Truth, `
 `...Aku tidak...punya petunjuk lagi...!" `
 `"...B-Battler... `
 `J-jangan putus asa... `
@@ -2020,7 +2020,7 @@
 `......Namun, ...aku tidak bisa memikirkan cara untuk melawannya...!! `
 `Sejak awal, ...ini bukan teka-teki! `
 `Tidak ada bukti selain mereka yang dicurigai, dan semua yang dicurigai tak bersalah! `
-`Aku diberi tahu dengan red truth kalau mereka tidak bersalah, kan?! `
+`Aku diberi tahu dengan Red Truth kalau mereka tidak bersalah, kan?! `
 `Dan juga ini pembunuhan, dan pelakunya manusia, dan mereka muncul di depan mata Dokter Nanjo dan membunuhnya! `
 `Aku menyerah, ...tidak ada yang bisa aku lakukan...!!!" `
 `"Kumohon, Battler, jangan menyerah, jangan putus asa...! `
@@ -2040,15 +2040,15 @@
 `Walaupun rata-rata permainan catur membutuhkan beberapa jam, permainan ini juga bisa diselesaikan dengan empat langkah. `
 `...Dengan kata lain, jika kedua pihak mencoba untuk menang, mereka harus menghabiskan waktu yang sangat lama, `
 `...tapi jika satu pihak memutuskan untuk kalah, permainannya bisa berakhir jauh lebih gampang, kapan saja... `
-`"...Ketika manusia berhenti berpikir, mereka menyerahkan masalah yang ada di hadpaannya pada penyihir, `
+`"...Ketika manusia berhenti berpikir, mereka menyerahkan masalah yang ada di hadapannya pada penyihir, `
 `dan sebuah apel yang jatuh dari pohon bisa dikatakan ulah dari sihir." `
 `"......Sama saja bagi pihak penyihir. `
-`...Penyihir menggunakan red truth. `
+`...Penyihir menggunakan Red Truth. `
 `...Dengan menggunakannya, mereka bisa menjelaskan wujud sihir yang sebenarnya pada manusia...dan langsung kalah." `
 `"......Kamu tidak perlu memberi tahu itu... `
 `...Kamu ingin aku terus berpikir, kan...? `
 `Namun, `
-`......bagaimana aku bisa melawan balik red truth yang sempurna itu...? `
+`......bagaimana aku bisa melawan balik Red Truth yang sempurna itu...? `
 `Bagiku, `
 `...bagi manusia, `
 `......ini tidak mungkin......" `
@@ -2065,7 +2065,7 @@
 `Lalu berdiri dan berbicara pada penyihir itu. `
 `"......Aku akan memberi perlawanan untukmu." `
 `"Huh? `
-`Aku penasaran bagaimana kamu akan memotong red truth yang indah ini. `
+`Aku penasaran bagaimana kamu akan memotong Red Truth yang indah ini. `
 `Bagaimana bisa skakmat ini, yang mustahil bagi manusia untuk menghancurkannya, `
 `dikalahkan oleh orang sepertimu?!" `
 `"......B-{f:5:Beatrice}, kamu tidak bermaksud..." `
@@ -2074,18 +2074,18 @@
 `...Aku akan melawanmu dengan langkah yang bisa ku gunakan dengan tepat karena aku seorang penyihir..." `
 `"Langkah yang bisa kamu gunakan karena kamu penyihir...? `
 `...Ap-Apa rencanamu...?" `
-`"Aku akan menggunakan red truth... `
+`"Aku akan menggunakan Red Truth... `
 `untuk menyangkal penyihir." `
 `"{f:5:Beatrice}...!!" `
 `"N‐Nona...!!" `
 `Guru dan pelayan itu terkejut. `
 `...Aku juga mengerti apa maksudnya. `
-`{n}Menggunakan red truth yang hanya bisa digunakan oleh penyihir. `
-`{n}...{i:Menggunakan red truth untuk menyangkal penyihir}. `
+`{n}Menggunakan Red Truth yang hanya bisa digunakan oleh penyihir. `
+`{n}...{i:Menggunakan Red Truth untuk menyangkal penyihir}. `
 `Seperti menggunakan pedangnya untuk menggorok lehernya sendiri. `
 `"......Ap-Apaaa...?! `
 `...H-Hei, apa maksudmu? `
-`Menyangkal penyihir dengan red truth...? `
+`Menyangkal penyihir dengan Red Truth...? `
 `......B-Berhenti bicara seperti orang bodoh. `
 `Jika kamu melakuakn itu, ...kamu juga tidak akan selamat...!!" `
 `"......Kamu bukanlah seorang penyihir. `
@@ -2095,7 +2095,7 @@
 `Di sini, sekarang, sejak awal tidak ada penyihir. `
 `Aku akan mengungkapkan kebohongna ini." `
 `"Bukankah kita berdua nyata, penyihir yang nyata?!! `
-`Bisa menggunakan red truth adalah bukti bagi penyihir! `
+`Bisa menggunakan Red Truth adalah bukti bagi penyihir! `
 `Aku tidak tahu apa definisi penyihirmu, `
 `tapi jika kamu berpikir ini sendiri bisa membuatmu selamat, maka-" `
 `"Mengapa aku bisa salah? `
@@ -2106,16 +2106,16 @@
 `...Jika aku sekarang adalah penyihir, `
 `...maka aku adalah penyihir palsu bagimu, yang mabuk akan kekuatan." `
 `"...Daripada aku hidup dalam wujud ini, `
-`AKu akan menghapus wujud ini bersamamu, `
+`Aku akan menghapus wujud ini bersamamu, `
 `Tanpa penyesalan...!" `
 `"...A-Apa kamu gila?!?! `
 `H-hentikan itu...! `
 `Aku masih ingin menjadi penyihir! aku benci menjadi Manusia...!!" `
 `{n}......Witch-sama, kembali ke kursimu. `
-`Kumohon, terima balasan dari pihak manusia dari kursimu." `
+`Saya mohon, terimalah balasan dari pihak manusia dari kursi Anda." `
 `"Ap-Apa yang kamu lakukan?! `
 `L-Lepaskan aku!! `
-`{n}Jangan biarkan perempuan itu menggunakan red truth!! `
+`{n}Jangan biarkan perempuan itu menggunakan Red Truth!! `
 `Hentikan dia!! `
 `Lepaskannnnnnnnnnnnnnnnnnn!!" `
 `{n}Saat penyihir itu berdiri dari bangkunya dan berusaha menyerang Beato, Ronove menahan kedua bahunya, memaksanya kembali ke kursinya. `
@@ -2134,7 +2134,7 @@
 `dan memulai lembaran baru. `
 `...Aku benar-benar minta maaf......kamu harus menderita karena muridmu yang bodoh." `
 `"...Pada akhirnya aku memiliki murid yang baik. `
-`...Silahkan, lakukan apa yang kamu yakini." `
+`...Silakan, lakukan apa yang kamu yakini." `
 `"......A-Aku tidak paham apa yang kalian bicarakan... `
 `...Tapi aku mengerti satu hal. `
 `Dan aku bisa mengatakan ini... `
@@ -2156,7 +2156,7 @@
 `Aaaaaaaaaaahhhhh, sialaaaaannnnnnnnn, `
 `Aku akan memikirkan langkahnya, ...jadi jangan buru-buruuuuuuuuuuuuuuuuuuuu!!" `
 `"......Permainan ini kejam. `
-`Waktu anda untuk mempertimbangkan akan habis. `
+`Waktu Anda untuk mempertimbangkan akan habis. `
 `......Sekarang hanya aku yang bisa melakukannya. `
 `...Tenangkan dirimu, Battler. `
 `......Aku akan mengalahkannya. `
@@ -2175,11 +2175,11 @@
 `...Maukah kamu... menutup telingamu?" `
 `"Telingaku...? `
 `Mengapa...?" `
-`"......Mulai sekarang, aku akan menyangkal para penyihir dengan red truth. `
-`Aku akan memotong papan permainan yang telah dia bentangkan dengan red truth. `
+`"......Mulai sekarang, aku akan menyangkal para penyihir dengan Red Truth. `
+`Aku akan memotong Game Board yang telah dia bentangkan dengan Red Truth. `
 `...Dengan melakukan itu, `
 `......aku mungkin akan kehilangan wujudku sebagai penyihir juga. `
-`...Jika kamu juga mendengar red truth yang kuucapkan, kamu akan memahami wujudku yang sebenarnya." `
+`...Jika kamu juga mendengar Red Truth yang kuucapkan, kamu akan memahami wujudku yang sebenarnya." `
 `"......Jika kamu sendiri yang menutup telinga, kebenaran itu tidak akan berubah sama sekali. `
 `...Namun, `
 `...meskipun begitu, aku ingin kamu sendiri yang menutup telingamu. `
@@ -2187,7 +2187,7 @@
 `...Kumohon." `
 `"...{f:5:Beatrice}-sama, `
 `...tidak ada masalah dari sisi penyihir. `
-`Silakan, giliran anda." `
+`Silakan, giliran Anda." `
 `"Lepaskaaaaaaaaaaaaaaaaaaann!! `
 `Kamu juga tidak akan selamat tanpa terluka, tahu?!" `
 `Dia sudah gila!! `
@@ -2198,32 +2198,32 @@
 `......Baiklah, apa kamu siap? `
 `...Aku akan menyingkirkan sekakmatmu sebagai pengganti Battler. `
 `Apa yang terjadi di papan catur di mana 15 orang mati dan hanya tiga yang tersisa? `
-`...Mulai sekarang, aku akan mengungkapnya dengan red truth. `
-`Dengan red truth, ...aku akan menembus dan membunuh penyihir palsu itu!" `
+`...Mulai sekarang, aku akan mengungkapnya dengan Red Truth. `
+`Dengan Red Truth, ...aku akan menembus dan membunuh penyihir palsu itu!" `
 `Beato berbalik dan tersenyum pada Battler. `
 `...sepertinya, tidak akan ada yang percaya bahwa penyihir yang telah mencapai batas kekejaman ini... `
 `akan memberikan senyuman sebagai ekspresi terakhir yang dia tunjukkan pada Battler. `
 `Dan senyuman itu melambangkan keinginan terakhirnya, bahwa dia ingin Battler menutup telinganya... `
-`Menyangkal penyihir dengan red truth...sama saja dengan mengetahui wujudnya yang buruk rupa. `
+`Menyangkal penyihir dengan Red Truth...sama saja dengan mengetahui wujudnya yang buruk rupa. `
 `Battler menempelkan kedua tangannya ke telinganya... `
 `...Untuk melindungi kehormatan terakhirnya... `
 `sebagai penyihir, dia menempelkan tangannya ke telinga, ...menolak kebenaran tersebut. `
 `Dan dia berteriak. `
 `SoAgar tidak ada sedikit pun dari apa yang dia katakan masuk ke telinganya. `
 `Setelah itu...adalah dunia di mana Battler tidak bisa mendengar apa pun. `
-`Beato mengatakan sesuatu dalam red truth. `
+`Beato mengatakan sesuatu dalam Red Truth. `
 `Bahkan penyihir jahat itu menutup telinganya untuk mendengar isi pembicaraan yang pahit itu. `
-`...Itu adalah...red truth. `
+`...Itu adalah...Red Truth. `
 `Kekuatan kata-kata. `
 `...Kata-kata yang menyangkal kehadirannya sendiri. `
 `Kata-kata unik yang hanya bisa digunakan oleh penyihir, justru menyangkal penyihir. `
 `Beato berbicara. `
-`Dengan red truth dia memotong papan permainan yang telah dilepaskan oleh sang penyihir. `
+`Dengan Red Truth dia memotong Game Board yang telah dilepaskan oleh sang penyihir. `
 `Dia menjelaskan masalah yang tidak bisa dipecahkan oleh manusia, dengan langkah yang hanya bisa dipecahkan oleh penyihir, dan mulai memojokkan penyihir itu.. `
 `Sebuah "kebenaran" yang tidak diizinkan untuk didengar oleh Battler. `
 `Jika saja Battler melanggar janjinya dan diam-diam mencuri dengar... `
 `...Dalam sekejap, Battler mungkin bisa menjadi pemenang dalam permainannya dengan Beato. `
-`...Dia mungkin akan memahami semua teka-teki di pulau ini, semua sihir dan trik, ruang tertutup, jurus, kutukan, legenda, `
+`...Dia mungkin akan memahami semua teka-teki di pulau ini, semua sihir dan trik, Locked Room, jurus, kutukan, legenda, `
 `...dan seluruh kisah kemarahan dan kesedihan ini. `
 `Namun, ...Battler akan mempelajari itu saat dia mencapai kebenaran dengan kekuatannya sendiri. `
 `Ya. `
@@ -2260,12 +2260,12 @@
 `Dan bukan hanya membunuhnya... `
 `......Ada banyak pembunuhan yang terjadi, dan aku tidak tahu bagaimana semua itu dilakukan. `
 `Namun, ...saat telingaku tertutup, `
-`...Beato mengungkap semuanya dengan red truth, menghancurkan semua sihir. `
+`...Beato mengungkap semuanya dengan Red Truth, menghancurkan semua sihir. `
 `...Dengan kata lain, ......meskipun aku tidak memahaminya, `
 `...bukankah itu tidak lebih dan tidak kurang dari bukti bahwa semua sihir bisa dijelaskan dengan cara manusia? `
 `......Beato Beato membuatku menutup telingaku. `
 `{n}...Jadi aku sendiri tidak tahu kebenarannya. `
-`...Namun, ......sekarang itu telah disangkal dengan red truth, `
+`...Namun, ......sekarang itu telah disangkal dengan Red Truth, `
 `Aku bisa melihat satu fakta yang sangat tidak adil bagi kita, ...kalau "Mungkin untuk menyangkal semua sihir". `
 `Jadi, dengan kata lain, ......... `
 `...Tidak, `

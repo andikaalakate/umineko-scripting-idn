@@ -76,7 +76,7 @@
 `...Aku berhasil... `
 `menuju pintu Tanah Emas?" `
 `"Ya. `
-`...Nona, kamu akhirnya berhasil mengundang semua orang kesini. `
+`...Nona, Anda akhirnya berhasil mengundang semua orang kesini. `
 `Selamat Datang, Battler-sama, di Tanah Emas." `
 `"Battler. `
 `......Jadi, akhirnya kamu sudah sejauh ini." `
@@ -87,14 +87,14 @@
 `...Dia mencoba segalanya untuk membawamu kesini." `
 `"......Apa katamu...?" `
 `"Tampaknya kita semua telah di sini." `
-`"Battler-sama, silahkan ke tempat dudukmu. `
+`"Battler-sama, silakan ke tempat dudukmu. `
 `Makan malam hari ini adalah masakan terbaikku. `
-`Jika kamu berkenan, silahkan nikmatilah." `
+`Jika Anda berkenan, silakan nikmatilah." `
 `"Kamu itu terhormat!! `
 `Biasanya, aku akan memakan semuanya, tapi aku menyisakan beberapa untukmu sebagai bentuk terima kasih!" `
-`"...Tujuh Tombak nee-chans..." `
+`"...Tujuh Pasak nee-chans..." `
 `"Di Tanah Emas, mereka semua yang memiliki akal itu setara. `
-`...Di sini, tidak ada perbedaan diantara kita furnitur, Manusia, dan penyihir." `
+`...Di sini, tidak ada perbedaan di antara kita furnitur, Manusia, dan penyihir." `
 `"...Battler-sama, `
 `kami menunggumu. `
 `Selamat Datang di Tanah Emas..." `
@@ -121,7 +121,7 @@
 `Dan selamat datang kembali..." `
 `Jessica mungkin malu karena dia bergandengan dengan Kanon-kun. `
 `Kanon-kun ingin berperilaku sopan dan membungkuk seperti pelayan, `
-`tapi karena mereka berdua tidak ingin melepaskan tangannya, dia tidak bisa melakukannya dengan benar, dan kejadian ini menadi sedikit lucu. `
+`tapi karena mereka berdua tidak ingin melepaskan tangannya, dia tidak bisa melakukannya dengan benar, dan kejadian ini menjadi sedikit lucu. `
 `"Dengan anak pelayan...?!! `
 `Kamu tidak boleh, Jessica kami tidak boleh melakukan hal seperti itu...!!" `
 `"Ini masalah yang besar, benar? `
@@ -161,7 +161,7 @@
 `"Kihhihihihihihihihihihihihihihihihihihihihihihi...! `
 `Ouch!" `
 `"...Diamlah. `
-`Kamu berada di hadapan {f:5:Beatrice}-sama." `
+`Anda berada di hadapan {f:5:Beatrice}-sama." `
 `"Ayolah, tidak perlu sekaku itu. `
 `Biarkan mereka mengeluarkan candaannya dan bersenang-senang. `
 `Yang paling penting, bagaimana kalau kita mempersiapkan ucapan selamat?" `
@@ -235,7 +235,7 @@
 `...Katakan." `
 `"...B-benar... `
 `...I-ini sedikit memalukkan. `
-`...SEbagai penyihir yang baik, `
+`...Sebagai penyihir yang baik, `
 `{f:5:Beatrice} bersumpah untuk melanjutkan pendidikannya untuk membawa kebahagiaan bagi orang lain. `
 `...Apakah cukup?" `
 `"Diterima. `
@@ -291,7 +291,7 @@
 `Dari mana kamu datangnya?! `
 `Mereka yang tidak diundang tidak dibutuhkan di pestaku. `
 `Pelayan, usir dia!!" `
-`"Sesuai perintah anda!! `
+`"Sesuai perintah Anda!! `
 `Kepung dia!!" `
 `Tujuh Saudari Api Penyucian mengepungnya dari tujuh arah, mengayunkan pedang sihir yang mengeluarkan lekukkan ungu dan menghalanginya. `
 `Dan entah dari mana, pelayang berkepala kambing muncul dengan jumlah yang banyak, mengepung gadis itu. `
@@ -449,7 +449,7 @@
 `"Begitu, jadi begini...? `
 `......Ya, Aku mengerti, Aku tahu kamu siapa! `
 `...Aku tahu, `
-`jadi kamu adalah bidak yang Lady {f:5:Bernkastel} masukkan. `
+`jadi kamu adalah Piece yang Lady {f:5:Bernkastel} masukkan. `
 `Sangat menyenangkan!!" `
 `"Kenapa aku tidak mengundangmu ke pestaku?!! `
 `Aku akan menyambutmu dengan hangat...!! `
@@ -459,6 +459,6 @@
 `Kamu tidak bisa melakukan itu! `
 `Di Rokkenjima 1986, `
 `...Aku akan mengungkap apa yang terjadi di hari itu kepada semua orang!" `
-`"Aku akan tunjukkan padamu sebelum kebenaran itu terungkap , kalau kamu seperti bongkahan es yang takut akan datangnya musim semi! `
+`"Aku akan tunjukkan padamu sebelum kebenaran itu terungkap, kalau kamu seperti bongkahan es yang takut akan datangnya musim semi! `
 `Persiapkan dirimu, Penyihri Emas! `
 `{f:5:Beatrice}!!!" `

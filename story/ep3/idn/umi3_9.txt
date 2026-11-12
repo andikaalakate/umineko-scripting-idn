@@ -19,7 +19,7 @@
 `Para orang dewasa sedang mengutak-atik senapan Winchester laras pendek, `
 `yang katanya adalah koleksi Kakek. `
 `...Sepertinya sisa-sisa era demam film koboi, ada empat senapan yang persis sama. `
-`Senapan-senapan itu dibagi di antara4 saudara: Paman Krauss, BIbi Eva, ayahku, dan Bibi Rosa. `
+`Senapan-senapan itu dibagi di antara 4 saudara: Paman Krauss, Bibi Eva, ayahku, dan Bibi Rosa. `
 `Di atas meja diletakkan kotak kertas berisi peluru, dan keempat bersaudara itu diam-diam mengisi peluru ke senapan mereka. `
 `"......Entah kenapa rasanya menakutkan. `
 `Bahkan saat ini, saat aku menyentuh salah satunya, `
@@ -61,7 +61,7 @@
 `Pertama, pagi-pagi sekali. `
 `Di berbagai tempat di seluruh mansion, total enam mayat, termasuk Kakek dan semua pelayan, ditemukan satu persatu. `
 `Pertama, Kakek ditemukan di ruang boiler, terbakar habis. `
-`Para pelayan tewas, masing-masing terkunci di kamar-kamar di seluruh mansion yang terdapat lingkaran sihir di sana. `
+`Para pelayan tewas, masing-masing terkunci di kamar-kamar di seluruh mansion yang terdapat Magic Circle di sana. `
 `Penyebab kematian para pelayan tidak jelas, `
 `tetapi menurut diagnosis Dokter Nanjo, ada kemungkinan besar mereka ditusuk oleh sesuatu seperti tombak... `
 `atau mungkin ditembak dengan senjata api. `
@@ -108,7 +108,7 @@
 `Jika kalian tidak memecahkan teka-teki itu, jumlah korban yang malang akan semakin bertambah. `
 `Akan lebih bijaksana jika kau menghabiskan waktu untuk memecahkan teka-teki nisan itu, daripada mencariku. `
 `{n}{n}Jika tak ada yang bisa memecahkan teka-teki itu, tidak ada yang akan selamat.}`
-`{e:070:Jika muncul seseorang yang secara ajaib bisa memecahkannya, aku akan memberinya seluruh emas Taman Emas, `
+`{e:070:Jika muncul seseorang yang secara ajaib bisa memecahkannya, aku akan memberinya seluruh emas Tanah Emas, `
 `kepemimpinan Keluarga Ushiromiya, dan seluruh kekuasaanku. `
 `Akulah yang mewarisi kepemimpinan Keluarga Ushiromiya setelah Kinzo-sama. `
 `Aku menantikan siapa yang akan mewarisi kepemimpinan itu setelahku. `
@@ -139,12 +139,12 @@
 `Dan kali ini adalah Kakek dan semua pelayan digabungkan." `
 `"Kemungkinan besar, `
 `anak itu telah mempelajari gerakanmu dengan cermat dari permainan terakhir... `
-`dan telah membuat langkah optimal dengan mengambil bidak yang paling mungkin kau curigai sejak awal." `
+`dan telah membuat langkah optimal dengan mengambil Piece yang paling mungkin kau curigai sejak awal." `
 `"...Itu masuk akal. `
 `...Memang benar baik terakhir kali  maupun sebelumnya. `
-`Para pelayan, yang tau segalanya tentang mansion dan yang berjalan-jalan dengan kunci, selalu masuk ke dalam kategori orang yang paling mencurigakan." `
-`"...Contoh yang bagus di permainan terakhir adalah kamar tertutup milik Jessica. `
-`Kalau aku hanya menerima pelayanlah pelakunya, itu bahkan tidak akan menjadi kamar tertutup." `
+`Para pelayan, yang tahu segalanya tentang mansion dan yang berjalan-jalan dengan Master Key, selalu masuk ke dalam kategori orang yang paling mencurigakan." `
+`"...Contoh yang bagus di permainan terakhir adalah Locked Room milik Jessica. `
+`Kalau aku hanya menerima pelayanlah pelakunya, itu bahkan tidak akan menjadi Locked Room." `
 `"Dan karena itu, `
 `...anak itu langsung mengincar mereka, `
 `mungkin untuk memblokir metode pelarian yang kemungkinan besar akan kau coba cepat atau lambat." `
@@ -152,7 +152,7 @@
 `...Dengan kata lain,... `
 `{i:sudah waktunya untuk menyerah}. `
 `...Sekarang aku harus mencurigai salah satu dari 18 orang itu." `
-`"... Anak itu mungkin akan menyerangmu dengan mencuri potongan-potongan untuk ke-18 orang itu, ...sambil juga muncul sebagai orang ke-19 yang seharusnya tidak ada, `
+`"... Anak itu mungkin akan menyerangmu dengan mencuri Pieces untuk ke-18 orang itu, ...sambil juga muncul sebagai orang ke-19 yang seharusnya tidak ada, `
 `karena dengan begitu kau akan terpaksa menerima kalau lawanmu adalah seorang penyihir. `
 `...Lagi pula, sekarang setelah pendekatan intimidasi gagal, mencoba memaksamu menyerah dengan menunjukkan sihir, `
 `satu-satunya pilihan yang tersisa adalah serangan frontal." `
@@ -192,11 +192,11 @@
 `...{f:5:Virgilia}, cepat, tolong!" `
 `"Mayat pertama yang ditemukan adalah Shannon. `
 `Dia ditemukan di ruang tamu di lantai pertama mansion. `
-`Pintu dan jendela terkunci, dan ruang tertutup telah ditetapkan." `
+`Pintu dan jendela terkunci, dan Locked Room telah ditetapkan." `
 `"...Beato, aku butuh beberapa detail. `
-`Mari kita pastikan kembali definisi dari ruang tertutup." `
+`Mari kita pastikan kembali definisi dari Locked Room." `
 `"Benar. `
-`Istilah ruang tertutup mengacu pada sebuah ruangan dimana bagian dalam dan luarnya benar-benar terputus satu sama lain. `
+`Istilah Locked Room mengacu pada sebuah ruangan di mana bagian dalam dan luarnya benar-benar terputus satu sama lain. `
 `Tentu saja, mustahil untuk bahkan memengaruhi benda-benda di seberang garis batas itu, apalagi masuk atau melarikan diri melintasi batas tersebut. `
 `Hal ini mencakup penolakan menyeluruh terhadap keberadaan pintu tersembunyi, serta segala kemungkinan gangguan dari luar. `
 `...Mulai saat ini, hal ini akan disebut sebagai... `
@@ -214,11 +214,11 @@
 `"Telepon-telepon itu sudah tidak bisa digunakan, an? `
 `...Ah, sudahlah. `
 `Aku akan memasukkan itu juga. `
-`Semua metode langsung dan tidak langsung untuk mengganggu bagian dalam ruangan tertutup dari luar ruangan tidak mungkin dilakukan." `
+`Semua metode langsung dan tidak langsung untuk mengganggu bagian dalam Locked Room dari luar ruangan tidak mungkin dilakukan." `
 `"Bagaimana dengan suara atau ketukan? `
 `Itu seharusnya bisa mengganggu dari luar tanpa ada orang yang masuk ke dalam ruangan, kan?" `
-`"......Meskipun ini ruangan tertutup, mungkin saja seseorang mengetuk atau bersuara. `
-`Pengertian ruangan tertutup tidak mencakup apakah transmisi niat melintasi batas itu mungkin atau tidak." `
+`"......Meskipun ini Locked Room, mungkin saja seseorang mengetuk atau bersuara. `
+`Pengertian Locked Room tidak mencakup apakah transmisi niat melintasi batas itu mungkin atau tidak." `
 `"Dengan kata lain, kau tidak bisa membuat artikanmu mencakup pemblokiran semua metode komunikasi dengan luar?" `
 `"Memang begitu." `
 `"Dimengerti. `
@@ -227,45 +227,45 @@
 `"......Pengertian Ruang Tertutup, dimengerti. `
 `Lanjutkan, {f:5:Virgilia}." `
 `"Ya. `
-`......Mayat Shannon memiliki satu kunci utama. `
+`......Mayat Shannon memiliki satu Master Key. `
 `Kerabat yang menemukannya mengambil ini." `
 `"Beato, ulangi. `
-`Berapa banyak kunci utama kali ini?" `
+`Berapa banyak Master Key kali ini?" `
 `"...Hmph. Sama seperti terakhir kali. `
 `{p:1:Ada lima, satu untuk setiap pelayan}." `
-`"Artinya ini masih bukan kamar tertutup. `
-`Masih ada empat kunci utama yang tersisa. `
+`"Artinya ini masih bukan Locked Room. `
+`Masih ada empat Master Key yang tersisa. `
 `Itu hanya berarti setelah Shannon-chan dibunuh, salah satu dari empat kunci lainnya yang menguncinya." `
 `"Benar. `
-`......Dan, bukan hanya kunci utama yang ditemukan." `
+`......Dan, bukan hanya Master Key yang ditemukan." `
 `"Ya. `
 `...Di samping mayat, ada amplop bergaya Barat dengan lambang keluarga. `
 `Di dalamnya terdapat kunci kamar tamu di lantai dua, bukannya surat." `
 `"...Kunci kamar tamu di lantai dua... `
-`Satu-satunya kunci selain kunci utama yang bisa membuka pintu kamar tamu di lantai dua itu. Apakah pengertian itu benar?" `
+`Satu-satunya kunci selain Master Key yang bisa membuka pintu kamar tamu di lantai dua itu. Apakah pengertian itu benar?" `
 `"Benar. Tidak ada masalah. `
-`Dan, tidak seperti kunci utama, kunci itu hanya ada satu." `
-`"Dengan kata lain, selain lima kunci utama, `
+`Dan, tidak seperti Master Key, kunci itu hanya ada satu." `
+`"Dengan kata lain, selain lima Master Key, `
 `hanya akan ada satu kunci yang bisa membuka kamar-kamar tertentu." `
 `"...Dengan kata lain, ini adalah pesan yang menyuruh mereka pergi ke kamar tamu di lantai dua selanjutnya? `
 `Jadi, para orang dewasa pindah ke kamar tamu di lantai dua, kan?" `
 `"Ya. `
-`Pintu kamar tamu di lantai dua terkunci, dan ada lingkaran sihir yang digambar di atasnya. `
+`Pintu kamar tamu di lantai dua terkunci, dan ada Magic Circle yang digambar di atasnya. `
 `...Para kerabat membukanya dengan kunci yang mereka temukan di dekat jenazah Shannon. `
 `Di dalam, jenazah Kumasawa ditemukan. `
-`Itu adalah kamar tertutup. `
-`Sebuah ruangan yang memenuhi Pengertian Ruangan Tertutup {f:5:Beatrice}.` `
-`"......Kumasawa memiliki satu kunci utama. `
+`Itu adalah Locked Room. `
+`Definisi tersebut didasarkan pada "definisi Locked Room {f:5:Beatrice}"."`
+`"......Kumasawa memiliki satu Master Key. `
 `Para kerabat mengambilnya. `
 `Dan seperti dalam kasus Shannon, ditemukan sebuah amplop bergaya Barat di sampingnya. `
 `Di dalamnya terdapat kunci ruang tunggu lantai tiga. `
 `Para kerabat pindah ke ruang tunggu lantai tiga." `
-`“Jadi, ada lingkaran sihir di pintu ruang tunggu lantai tiga, dan pintu itu terkunci?” `
+`“Jadi, ada Magic Circle di pintu ruang tunggu lantai tiga, dan pintu itu terkunci?” `
 `"Ya. `
 `Di dalam ruangan, mayat Gohda ditemukan. `
-`Ruangan itu adalah ruangan tertutup. `
+`Ruangan itu adalah Locked Room. `
 `Ruangan yang memenuhi Pengertian Ruangan Tertutup {f:5:Beatrice}." `
-`"......Gohda memiliki satu kunci utama. `
+`"......Gohda memiliki satu Master Key. `
 `Para kerabat mengambilnya. `
 `Dan seperti sebelumnya, ditemukan sebuah amplop bergaya Barat dengan cap keluarga, `
 `di dalamnya terdapat kunci ruang VIP lantai dua. `
@@ -274,21 +274,21 @@
 `Apa yang kau rencanakan...?" `
 `"*terkekeh*terkekeh* `
 `Tidak perlu memandang tajam, kan? `
-`Meskipun ini ruangan tertutup, masih ada beberapa kunci utama yang bisa membukanya, bukan? `
-`Dan selain kunci utama, aku bahkan sudah memberimu kunci khusus untuk setiap ruangan." `
+`Meskipun ini Locked Room, masih ada beberapa Master Key yang bisa membukanya, bukan? `
+`Dan selain Master Key, aku bahkan sudah memberimu kunci khusus untuk setiap ruangan." `
 `"...Aku tidak suka arah pembicaraan ini. `
 `...Tapi aku mulai mengerti bagaimana ini akan berakhir. `
 `Jadi ini berlanjut seperti ini untuk keenam orang?" `
 `"Ya, benar. `
 `Di dalam ruang VIP lantai dua, mayat Genji ditemukan. `
-`Satu kunci utama dikumpulkan. `
+`Satu Master Key dikumpulkan. `
 `Kunci ruang boiler bawah tanah ditemukan. `
 `Mereka pindah ke ruang boiler bawah tanah. `
 `Di dalam ruang boiler bawah tanah, mayat Kinzo ditemukan. `
 `Kunci gereja ditemukan. `
 `Mereka pindah ke gereja. `
 `Di dalam gereja, mayat Kanon ditemukan. `
-`Satu master key dikumpulkan. `
+`Satu Master Key dikumpulkan. `
 `Kunci ruang tamu lantai satu ditemukan. `
 `...Dengan ini, rekonstruksi kami tentang bagaimana keenam mayat ditemukan telah selesai." `
 `"Sebuah tambahan. `
@@ -297,13 +297,13 @@
 `Surat itu juga mendesak para kerabat untuk memecahkan teka-teki epitaf itu." `
 `"......Kalau begitu, `
 `...apa yang sedang terjadi? `
-`Kalau tempat terakhir, dimana Kanon berada, memiliki kunci ke ruangan paling awal, ruang tamu, tempat Shannon berada... `
-`Jadi ada enam ruangan tertutup saling terhubung, kan?" `
+`Kalau tempat terakhir, di mana Kanon berada, memiliki kunci ke ruangan paling awal, ruang tamu, tempat Shannon berada... `
+`Jadi ada enam Locked Room saling terhubung, kan?" `
 `"Benar sekali! `
-`Keenam ruangan tertutup itu saling terhubung. `
+`Keenam Locked Room itu saling terhubung. `
 `Kunci untuk membuka masing-masing ruangan itu semuanya terkunci di dalam ruangan berikutnya." `
-`"Dengan kata lain, keenam ruangan tertutup itu membentuk satu ruangan tertutup yang sangat besar, `
-`dan semua master key serta kunci masing-masing ruangan terkunci di dalamnya...!" `
+`"Dengan kata lain, keenam Locked Room itu membentuk satu Locked Room yang sangat besar, `
+`dan semua Master Key serta kunci masing-masing ruangan terkunci di dalamnya...!" `
 `" `
 `{p:1:Selain itu, semua pintu dan jendela di keenam ruangan itu normal}. `
 `{p:1:Tidak ada perangkat yang dapat mengunci mereka tanpa kunci, seperti kunci otomatis}. `
@@ -317,7 +317,7 @@
 `Kalau kau tidak bisa memikirkan apapun, aku tidak keberatan menunjukan bagaimana aku membuat kambing-kambing itu membawa mayat... `
 `dan menyegel semua ruangan dengan sihir, bagaimana?" `
 `"Lakukan apa yang kau mau. `
-`Aku akan mendengarkan dengan hormat "teori sihir" yang kau nyatakan benar ini. `
+`Aku akan mendengarkan dengan hormat "Magic Theory" yang kau nyatakan benar ini. `
 `Tapi, aku bisa mengemukakan "teori manusia"ku, `
 `walau sangat berbeda dari milikmu, tanpa gangguan dari pernyataanmu." `
 `"Dengan kata lain, `
@@ -327,7 +327,7 @@
 `"{f:5:Virgilia}, mari kita rekonstruksi TKP! `
 `Cari kelemahannya!! `
 `Apakah mereka semua benar-benar sudah mati? `
-`Kalau salah satu dari mereka hanya berpura-pura mati, ini sama sekali bukan kamar tertutup!" `
+`Kalau salah satu dari mereka hanya berpura-pura mati, ini sama sekali bukan Locked Room!" `
 `"Nanjo memastikan bahwa mereka semua sudah mati. `
 `Namun, karena adanya "Devil's Proof", tidak mungkin menyangkal kemungkinan adanya kesalahan diagnosis. `
 `...Dengan kata lain, anak itu tidak bisa membuat kemungkinan kalau Nanjo melewatkan mereka yang masih hidup menjadi nol." `
@@ -338,19 +338,19 @@
 `Bukankah aku lawannya...? `
 `Apakah dia tidak punya waktu luang untukku...?" `
 `"Secara mendasar, komunikasi dengan lawan tidak diperlukan dalam permainan catur. `
-`...Setiap kali anda berkomunikasi dengannya di luar giliran anda, anda memanfaatkan kesempatan itu untuk membingungkannya. `
+`...Setiap kali Anda berkomunikasi dengannya di luar giliran Anda, Anda memanfaatkan kesempatan itu untuk membingungkannya. `
 `...Mungkin ini akibat dia tidak ingin disesatkan." `
 `"......Nngg. `
 `...Entah kenapa, aku tidak suka ini." `
 `"Anda menantangnya untuk pertandingan catur, kan?" `
 `"Itu benar, tapi... `
 `...gah!" `
-`{f:5:Beatrice} mengembungkan pipinya, seolah-olah ingin berkata "Aku tidak tau kenapa, tapi aku tidak suka!" `
+`{f:5:Beatrice} mengembungkan pipinya, seolah-olah ingin berkata "Aku tidak tahu kenapa, tapi aku tidak suka!" `
 `"Karena polisi belum tiba di TKP, kemampuan pihak manusia untuk memeriksa lokasi terbatas. `
 `Untuk konfirmasi kematian yang pasti, aku sarankan agar anak itu mengulanginya dengan warna merah." `
 `"Oke, di situlah aku akan menyerang, ulangi itu!! `
 `"‘Keenam korban sudah tewas’!!" `
-`"...Nyonya, beliau sudah menyuruh anda mengulangi bagian yang ditulis merah, kan?" `
+`"...Nyonya, beliau sudah menyuruh Anda mengulangi bagian yang ditulis merah, kan?" `
 `"Hei, sudah cukup bermalas-malasan!! `
 `Kau menolak mengulanginya?! `
 `Di sinilah pertempuran kita dimulai!!" `
@@ -384,14 +384,14 @@
 `"Kematian seketikaaaaa? `
 `Hoh, apa maksudmu dengan itu?" `
 `"...Artinya ada kemungkinan seorang korban yang hampir mati berhasil melarikan diri ke dalam ruangan, `
-`dan setelah menguncinya dari dalam untuk menciptakan ruangan tertutup, mereka meninggal." `
+`dan setelah menguncinya dari dalam untuk menciptakan Locked Room, mereka meninggal." `
 `"...Hmph. `
-`Trik pembunuhan di ruangan tertutup yang klasik. `
+`Trik pembunuhan di Locked Room yang klasik. `
 `Yang mengharuskan korban menerima luka fatal... dan kemudian meninggal kemudian. `
 `Ruangan tertutup bisa terbentuk secara tak terduga jika korban bersembunyi di dalam ruangan untuk melarikan diri dari pembunuh... `
 `dan kemudian meninggal setelah mengunci pintu." `
 `"Untuk menepis kemungkinan itu, `
-`kau harus menyatakan kalau "Enam orang itu meninggal seketika" dengan kebenaran merah." `
+`kau harus menyatakan kalau "Enam orang itu meninggal seketika" dengan Red Truth." `
 `"*terkekeh*terkekeh*! `
 `Baiklah, baiklah, akan aku menebasmu dengan pedang merah kesayanganku! `
 `" `
@@ -401,17 +401,17 @@
 `Tapi bagaimanapun juga, mustahil bagi mereka untuk melakukan tindakan apapun atas kehendak mereka sendiri. `
 `Dalam hal itu, aku bisa memastikan kalau mereka tewas seketika!" `
 `"...Sampai saat ini, aku hanya memeriksa trik-trik klasik. `
-`Sekaranglah saatnya pertarungan kita mengenai kamar-kamar tertutup ini benar-benar dimulai, oke...? `
+`Sekaranglah saatnya pertarungan kita mengenai kamar-Locked Room ini benar-benar dimulai, oke...? `
 `Jika pelakunya tidak ada di dalam, berarti dia ada di luar. `
 `Jadi, entah bagaimana dia membunuh dari luar ruangan." `
 `"*terkekeh*terkekeh*! `
 `Apa kau sudah gila? `
-`Lagi pula, "ruangan tertutup = pembunuhan tidak mungkin dilakukan dari luar", kan?! `
+`Lagi pula, "Locked Room = pembunuhan tidak mungkin dilakukan dari luar", kan?! `
 `Karena itulah mengapa hanya pembunuhan sihir yang mungkin terjadi!" `
 `"Tidak, itu salah. `
-`Pendekatan yang benar adalah "pembunuhan benar-benar terjadi = ini bukan ruangan tertutup"! `
-`Tidak peduli seberapa keras kau mencoba menipuku, ini pasti bukan ruangan tertutup! `
-`Ini hanya tipuan yang terlihat seperti ruangan tertutup!" `
+`Pendekatan yang benar adalah "pembunuhan benar-benar terjadi = ini bukan Locked Room"! `
+`Tidak peduli seberapa keras kau mencoba menipuku, ini pasti bukan Locked Room! `
+`Ini hanya tipuan yang terlihat seperti Locked Room!" `
 `"Namun, Battler-sama, `
 `{p:1:Hanya korban yang ada di dalam ruangan,} `
 `{p:1:dan tidak ada orang lain di dalam ruangan}. `
@@ -426,7 +426,7 @@
 `"Perangkap? `
 `Hoh, dan apa itu?" `
 `"Contoh saja, katakanlah mereka diperintahkan untuk masuk ke ruangan yang telah dipilih sebelumnya oleh seseorang... `
-`dan mengunci pintu dari dalam untuk menciptakan ruangan tertutup itu sendiri. `
+`dan mengunci pintu dari dalam untuk menciptakan Locked Room itu sendiri. `
 `Sebuah perangkap telah disiapkan di ruangan-ruangan itu yang tidak mereka ketahui... `
 `dan itulah yang membunuh mereka. `
 `...Bagaimana menurutmu?! Itu tidak bertentangan dengan apa pun!" `
@@ -453,8 +453,8 @@
 `"...Nng!!! `
 `Orang ini sudah benar-benar terbiasa dengan ini...!!" `
 `"Benar. `
-`Karena jebakan pembunuhan X yang tidak bisa kita temukan, kasus pembunuhan di ruangan tertutup ini bisa dibuktikan." `
-`"...A-Aku akan membatalkan pernyataan itu dengan kebenaran merah!! `
+`Karena jebakan pembunuhan X yang tidak bisa kita temukan, kasus pembunuhan di Locked Room ini bisa dibuktikan." `
+`"...A-Aku akan membatalkan pernyataan itu dengan Red Truth!! `
 `" `
 `{p:1:Keenam orang itu tidak dibunuh oleh jebakan}!" `
 `"Dan pengertian jebakan?!" `
@@ -470,7 +470,7 @@
 `Mungkin kita bisa menyimpulkannya seperti itu." `
 `"B-Bagaimana bisa?! `
 `Aku sudah membalas!! `
-`Mana mungkin aku akan membiarkan manusia menaklukan ruangan tertutup ini!!" `
+`Mana mungkin aku akan membiarkan manusia menaklukan Locked Room ini!!" `
 `"...... `
 `......Kau juga terlihat sangat panik untuk menang." `
 `"...Apa...?! `
@@ -484,7 +484,7 @@
 `Ini bukan siksaan yang ditimpakan padaku, soal apakah aku akan menyerah atau tidak. `
 `"Ini adalah pertarungan antara kau dan aku di posisi yang setara!!" `
 `...Oke, sekarang mulai menarik, bukan? `
-`Keenamnya tewas di ruangan tertutup, dan tidak ada orang luar di dalamnya. `
+`Keenamnya tewas di Locked Room, dan tidak ada orang luar di dalamnya. `
 `Dan tidak ada campur tangan dari luar, serta tidak ada jebakan. `
 `Sampai saat ini, aku mungkin mulai curiga kalau ini pasti ulah sihir." `
 `"...Dan jika kau memutuskan untuk memamerkan sihir aneh di saat ini, aku mungkin bahkan sudah menyerah. `
@@ -497,32 +497,32 @@
 `Lagipula, Nyonya tidak tahan menunda pertandingan." `
 `"Hei, diam, diam!! `
 `Sekarang giliran Battler, kan?! `
-`Aku sudah menghabisi "bidak jebakan" yang kau majukan itu! `
+`Aku sudah menghabisi "Piece jebakan" yang kau majukan itu! `
 `Apa yang harus aku ulangi selanjutnya? `
 `Tunjukkan padaku apa yang kau punya!!" `
 `"Benar!! `
-`Sekarang setelah semua yang bahkan jebakan telah dikalahkan, sekilas ini tampak seperti kasus pembunuhan di ruangan tertutup yang sempurna. `
+`Sekarang setelah semua yang bahkan jebakan telah dikalahkan, sekilas ini tampak seperti kasus pembunuhan di Locked Room yang sempurna. `
 `...Dan itulah mengapa aku akan memutar papan catur ini sekarang juga!!" `
 `"...Ini dia, teknik spesialmu itu! `
 `Bagaimana tepatnya kau akan memutar apa?! `
 `Coba tunjukkan padakuuuuuuuuuuuu!!" `
 `"Ya, akan aku tunjukkan padamu!! `
-`Aku tidak perlu memikirkan bagaimana enam orang bisa dibunuh di dalam ruangan tertutup dari luar! `
+`Aku tidak perlu memikirkan bagaimana enam orang bisa dibunuh di dalam Locked Room dari luar! `
 `Aaah, percuma, percuma, semuanya percuma! `
 `Benar, pertanyaannya bukan bagaimana kau bisa membunuh dari luar ruangan. `
-`Intinya adalah bagaimana mereka mati di dalam ruangan, sehingga menjadikannya ruangan tertutup!" `
+`Intinya adalah bagaimana mereka mati di dalam ruangan, sehingga menjadikannya Locked Room!" `
 `"...Itu dia, inilah jawabannya!! `
 `Kalau kau mengasumsikan salah satu dari enam korban adalah pelakunya, `
-`ruangan tertutup ini bisa dijelaskan dengan sangat mudah!" `
+`Locked Room ini bisa dijelaskan dengan sangat mudah!" `
 `"A-Apaaa?! `
 `Konyol! `
 `Aku yakin sudah jelas kukatakan dengan merah kalau keenamnya sudah mati...!!" `
 `"Oh, ada enam kematian. `
 `Lima di antaranya adalah korban yang dibunuh. `
-`Tapi kalau kau menganggap kalau orang lainnya bunuh diri, kau bisa menghancurkan ruangan tertutup ini!!" `
+`Tapi kalau kau menganggap kalau orang lainnya bunuh diri, kau bisa menghancurkan Locked Room ini!!" `
 `"...Tentu saja. `
-`Kalau pelaku mengunci diri di ruangan tertutup terakhir. .. `
-`dan mengakhiri hidupnya sendiri, rantai kamar tertutup ini akan terbentuk." `
+`Kalau pelaku mengunci diri di Locked Room terakhir. .. `
+`dan mengakhiri hidupnya sendiri, rantai Locked Room ini akan terbentuk." `
 `"Pelaku bunuh diri. `
 `...Biasanya, itu adalah langkah yang tidak terbayangkan, `
 `tapi argumen kalau hal yang tak terbayangkan tidak bisa ada... `
@@ -563,7 +563,7 @@
 `...T-Tidak ada alasan khusus." `
 `"Kau sadar menolak mengulang bagian ini sama saja dengan mengundurkan diri, kan?!" `
 `"Skakmat!! `
-`Salah satu dari enam orang itu adalah pelakunya, dan dia berencana bunuh diri setelah membuat kamar tertutup! `
+`Salah satu dari enam orang itu adalah pelakunya, dan dia berencana bunuh diri setelah membuat Locked Room! `
 `Itu saja!!" `
 `"...T-Tunggu! `
 `Tidak, umm, ...Aku akan mengatakannya, aku akan mengatakannya! `
@@ -593,10 +593,10 @@
 `......Aaaaaaaahhh, `
 `Aku mengerti, aku mengerti!! `
 `Inilah kebenarannya!" `
-`"Pelaku X, yang bersembunyi di antara keenam orang itu, membunuh lima orang lainnya dan kemudian membuat skenario kamar tertutup. `
+`"Pelaku X, yang bersembunyi di antara keenam orang itu, membunuh lima orang lainnya dan kemudian membuat skenario Locked Room. `
 `...Setelah itu, mereka berencana melarikan diri atau bersembunyi di dalam ruangan itu dengan cara tertentu." `
 `"Namun, {i:mereka mengalami kecelakaan}!! `
-`Pelaku tewas akibat kecelakaan yang bahkan tidak mereka duga, menciptakan skenario pembunuhan di ruangan tertutup yang bahkan tidak mereka inginkan!! `
+`Pelaku tewas akibat kecelakaan yang bahkan tidak mereka duga, menciptakan skenario pembunuhan di Locked Room yang bahkan tidak mereka inginkan!! `
 `Sekarang sudah berakhir, {f:5:Beatrice}!! `
 `Skakmat!!!" `
 `"...S-Sialan!! `
@@ -630,7 +630,7 @@
 `"Ronove memang berpikir jernih. `
 `...Dia mungkin memberi lawanmu waktu untuk menenangkan diri. `
 `...Anak itu jadi terlalu keras kepala mencoba menghilangkan ancamanmu... `
-`dan hampir saja dengan mudah melepaskan beberapa bidak besar. `
+`dan hampir saja dengan mudah melepaskan beberapa Piece besar. `
 `...Lagipula, senja pertama hanyalah pertempuran kecil. `
 `...Langkah yang benar saat itu seharusnya adalah mundur." `
 `"...Jadi, apa artinya? `
@@ -682,18 +682,18 @@
 `dan orang itu tewas dalam kecelakaan'. `
 `...Tidak, dia mungkin bisa membalasnya, tapi karena alasan strategis, dia mengakui kekalahannya. `
 `Rasanya bukan seperti aku menang... tapi lebih seperti aku membiarkannya lolos di detik-detik terakhir... `
-`Dalam pertandingan catur melawan penyihir, pertempuran bisa dilakukan hanya dengan bidak yang disebut X, yang tidak memerlukan penjelasan detail. `
+`Dalam pertandingan catur melawan penyihir, pertempuran bisa dilakukan hanya dengan Piece yang disebut X, yang tidak memerlukan penjelasan detail. `
 `Berkat "Devil's Proof", aku bisa menciptakan sebanyak mungkin fiksi aneh yang aku inginkan dan menggunakannya sebagai pejuang dalam perdebatan kami. `
 `...Tapi itu hanya berlaku dalam pertandingan catur dengan seorang penyihir. `
 `...Di dunia manusia kita, kau tidak bisa menggunakan teori-teori abstrak semacam itu untuk menjelaskan sesuatu. `
-`Senja pertama ini adalah rangkaian enam ruangan tertutup. `
+`Senja pertama ini adalah rangkaian enam Locked Room. `
 `...Tentu saja mungkin saja bagi seorang manusia. `
 `Beato tidak mampu menyangkal semua kemungkinan. `
-`Tapi, aku sama sekali tidak tau siapa yang melakukan kejahatan itu, `
+`Tapi, aku sama sekali tidak tahu siapa yang melakukan kejahatan itu, `
 `atau mengapa, atau bagaimana mereka melakukannya... `
 `Mungkin terdengar aneh mendengarku mengatakan ini setelah aku menang... `
 `...Tapi entah mengapa, aku merasa akan lebih puas `
 `kalau {f:5:Beatrice} bisa mengatakan dengan pasti bahwa hal itu mustahil dilakukan oleh manusia. `
-`Aku berhasil menghindari detail spesifik dengan menggunakan sebuah karya abstrak bernama X... `
+`Aku berhasil menghindari detail spesifik dengan menggunakan Piece abstrak bernama X... `
 `......Tapi aku tak bisa menepis perasaan kalau ada niat mengerikan yang tidak boleh diketahui... `
 `yang memenuhi seluruh mansion ini... `

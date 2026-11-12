@@ -18,7 +18,7 @@
 `"Aku tidak pernah mendengarkannya, jadi dia sudah benar-benar menyerah soal itu. `
 `Wahaha, seorang pria memang harus keras kepala, di saat seperti ini." `
 `Hideyoshi tertawa dengan keras, tapi Rudolf hanya tertawa dengan pelan. `
-`Setelah dimarahi oleh Eva, mereka kabur menuju dek bersamaan dengan ekor diantara kaki mereka. `
+`Setelah dimarahi oleh Eva, mereka kabur menuju dek bersamaan dengan ekor di antara kaki mereka. `
 `Ada sedikit keraguan siapa yang menghalanginya dalam pertukaran itu. `
 `"...Dia biasanya tidak begitu mudah marah. `
 `...Sebaliknya, dia adalah wanita yang elegan, dan pendiam. `
@@ -49,7 +49,7 @@
 `"Benar, maaf. `
 `...Intinya, kita semua punya tanggung jawab." `
 `"...Sekarang karena aku sudah menantang dewan eksekutif, aku harus membawa uang, bahkan jika itu berarti aku harus berlutut atau meminum lumpur." `
-`"Same here. `
+`"Sama saja dengan aku.`
 `...Aku tidak bisa mengkhianati karyawan yang sudah lama mempercayai dan mengikutiku. `
 `...Itulah mengapa aku harus mendapatkan uang dari Krauss nii-san, bahkan jika aku harus mencekik lehernya." `
 `"Aneki dan Aniki selalu saja bertengkar `
@@ -107,7 +107,7 @@
 `Meskipun aku selalu mendapat nilai yang lebih bagus dibanding Nii-san, `
 `meskipun aku menjadi ketua kelas disaat dia tidak pernah berhasil menjadi lebih dari wakil ketua, `
 `...meskipun begitu, Nii-san dianggap sebagai pewaris yang layak untuk keluarga Ushiromiya hanya karena dia seorang laki-laki. `
-`Tentu saja, pada saat itu kau bisa menemukan diskriminasi terhadap gender dimana-mana. `
+`Tentu saja, pada saat itu kau bisa menemukan diskriminasi terhadap gender di mana-mana. `
 `Tidak, hal itu bahkan dianggap sebuah kebajikan pada masa itu. `
 `Selama masa yang kelam itu, orang-orang berkata bahwa ketiksa seorang perempuan lahir, dia akan menuruti orang tuanya, saat dia menikah, dia akan menuruti suaminya, dan saat dia sudah menjadi tua, dia akan menuruti anaknya. `
 `Tapi itulah mengapa aku ingin membalikkan hal itu. `
@@ -183,7 +183,7 @@
 `...bahkan sekarang... `
 `aaaaaaaaaaaaaaaaaahh!!" `
 `Apa keluhanku, katamu...? `
-`Aku punya miliaran. Dendam, perasaan tidak enak, penghinaan yang tidak akan pernah kulupakan terus mengambang didalam pikiranku. `
+`Aku punya miliaran. Dendam, perasaan tidak enak, penghinaan yang tidak akan pernah kulupakan terus mengambang di dalam pikiranku. `
 `Mereka semua muncul secara bersamaan, keluar dari tenggorokanku menjadi erangan yang memalukan. `
 `"...Ada apa dengan semua keributan ini? `
 `Tuhan bukanlah satu-satunya yang menganggap keheningan sebagai kebajikan." `
@@ -214,7 +214,7 @@
 `Aku tidak bisa menahannya...dan pada akhirnya aku mengatakan apa yang ada di kepalaku. `
 `Meskipun aku sadar bahwa itu tidak pantas bagi seorang anggota keluarga Ushiromiya. `
 `"Ayah...!! `
-`Kumohon, beritahu aku bagaimana aku bisa lebih rendah darinya!! `
+`Kumohon, beri tahu aku bagaimana aku bisa lebih rendah darinya!! `
 `Aku sudah berusaha sangat keras, belajar sangat keras untuk menjadi seseorang yang tidak akan memalukan namamu...! `
 `Kumohon, kenapa aku sangat rendah...! `
 `Bagaimana aku bisa meingkatkan diriku supaya aku bisa mendapatkan pengakuanmu...?!!" `
@@ -223,7 +223,7 @@
 `Aku tidak berharap apapun darimu! `
 `Wanita jadilah wanita dan cukup pelajari memasak dan menjahit!! `
 `Kamu itu tidak siap sama sekali sebagai seorang wanita! `
-`Didalam dirimu, aku tidak melihat sedikit pun pola pikir yang diperlukan untuk melayani seorang suami, dengan sungguh-sungguh mendedikasikan diri untuk memenuhi kebutuhan seorang pria!!" `
+`Di dalam dirimu, aku tidak melihat sedikit pun pola pikir yang diperlukan untuk melayani seorang suami, dengan sungguh-sungguh mendedikasikan diri untuk memenuhi kebutuhan seorang pria!!" `
 `"Apa kegunaanmu sebagai seorang wanita?! `
 `Apa kamu sadar kamu adalah anak dari keluarga Ushiromiya?!! `
 `Tapi, kamu masih ingin mempelajari hal lain agar kamu terlihat seperti seorang laki-laki! `
@@ -231,7 +231,7 @@
 `Apa kamu tidak mengerti tugasmu sendiri?!!" `
 `"S-Sebagai anggota keluarga Ushiromiya, aku tidak akan memalukan namam-" `
 `"Cukup, dari sana saja kamu sudah salah!! `
-`Tugasmu adalah untuk menikah diluar keluarga dan membawakan seorang pria yang menguntungkanku! `
+`Tugasmu adalah untuk menikah di luar keluarga dan membawakan seorang pria yang menguntungkanku! `
 `Dan lalu, kamu akan setia pada suamimu, melahirkan seorang anak dan berkembang biak! `
 `Jadilah istri yang baik yang membawa pujian pada keluarga suamimu!!" `
 `"Apa saja yang bisa kamu lakukan untuk menyenangkan seorang pria? `
@@ -262,9 +262,9 @@
 `...Seolah itu adalah memang tugasnya. `
 `Itu sangat menyebalkan membiarkannya mengambil tugas itu sendirian saat itu. `
 `Jika aku dengan ceroboh mendekati Ayah pada saat itu, mungkin aku yang akan terkena pukul selanjutnya. `
-`...However, I fearlessly tried to approach Father's back. `
+`...Akan tetapi, aku tanpa rasa takut berusaha menghampiri punggung Ayah.`
 `Genji menghalangiku... `
-`"...Eva-sama, mungkin akan lebih baik jika kamu pergi keluar untuk saat ini. `
+`"...Eva-sama, mungkin akan lebih baik jika Anda pergi keluar untuk saat ini. `
 `Tuan Besar tidak dalam mood yang bagus hari ini." `
 `"T-Tapi..." `
 `"*cough*cough*!! `
@@ -272,7 +272,7 @@
 `Krauss kurang bermartabat, Eva gadis keras kepala yang tomboy!! `
 `Aku tidak mempunyai seorang putra yang seperti pria, dan tidak mempunyai putri yang seperti wanita! `
 `Apa kesahalanku saat membesarkan mereka?! `
-`Kenapa Genji, kapan and dimana aku salah?!!" `
+`Kenapa Genji, kapan and di mana aku salah?!!" `
 `"...Tuan Besar, Anda tidak melakukan kesalahan. `
 `Krauss-sama sudah tumbuh menjadi putra yang kuat, dan Eva-sama sudah tumbuh menjadi putri yang cantik. `
 `Anda tidak melakukan kesalahan apapun..." `
@@ -282,7 +282,7 @@
 `*cough*cough*cough*!! `
 `Diusir, diusiiir!! `
 `*cough*cough*!!" `
-`"Ayah, itulah yang selalu aku beritahu pada Eva. `
+`"Ayah, itulah yang selalu aku beri tahu pada Eva. `
 `Eva sudah berjanji dia akan berubah dan bertindak seperti seorang wanita. `
 `Tidak bisakah Anda menunda keputusan itu sedikit lebih lama lagi?" `
 `"Siapa yang wanita?!! `
@@ -294,18 +294,18 @@
 `Benar, aku tidak pernah belajar caranya menjadi seorang wanita. `
 `...Semua yang telah kupelajari dengan harapan suatu hari nanti aku dapat membantu Ayah. `
 `......Tapi...apa itu benar? `
-`Bukankah aku selalu berusah bersaing dengan Nii-san, seseorang yang sudah berhubungan buruk denganku sejak aku masih kecil, `
+`Bukankah aku selalu berusaha bersaing dengan Nii-san, seseorang yang sudah berhubungan buruk denganku sejak aku masih kecil, `
 `karena aku ingin mengambil posisinya sebagai penerus dan menunjukkannya satu atau dua hal? `
 `Setiap kesempatan yang dia dapat, Nii-san mengatakan bahwa pria itu harus jantan dan wanita harus bersikap feminim. `
 `Aku telah menderita karena diskriminasi tidak adil ini hanya karena jenis kelaminku, sesuatu yang orang-orang dapat saat lahir dan tidak bisa melakukan apapun terhadap itu. `
 `Aku menolaknya, berusaha hingga saat ini untuk belajar dan membuktikan aku bukanlah rendahan, meskipun aku seorang wanita. `
 `...Tapi bukan berarti rasa sukaku pada belajar sepenuhnya berasal dari rasa iri yang bodoh yang aku rasakan terhadap Nii-san? `
-`Father wanted me to become a lady with whom he could go out in public and not be embarrassed. `
+`Ayah mengharapkanku menjadi wanita anggun yang tidak akan membuatnya malu saat tampil di depan umum. `
 `...Apakah aku mengkhianati harapannya, mendapatkan nilai yang bagus dan mengancam Nii-san hanya untuk melampiaskan dendam masa kecil...? `
 `"Bukan itu. `
 `Kamu bersumpah padaku, mengatakan "Aku akan menjadi penerus keluarga Ushiromiya"." `
 `"......Kau......" `
-`Yang berbisik padaku......adalah "aku" dari masa-masa kecilku, terlahir didalam hatiku di hari aku mengucapkan sumpah itu. `
+`Yang berbisik padaku......adalah "aku" dari masa-masa kecilku, terlahir di dalam hatiku di hari aku mengucapkan sumpah itu. `
 `...Itu benar. `
 `"Dia" adalah satu-satunya sekutuku. `
 `Saat keadaan menjadi sulit, saat aku merasa seolah akan hancur oleh semuanya, dia selalu muncul dengan tenang dan mendukungku. `
@@ -317,13 +317,13 @@
 `"...Itu benar, kami berjanji. `
 `...Pada hari itu, bahwa aku akan menjadi penerus kepala keluarga Ushiromiya." `
 `Pada hari itu, ketika aku dipenuhi oleh rasa sedih, bertanya-tanya kenapa aku masih hidup, `
-`...you appeared from inside me and lent me your strength. `
+` ...kau muncul dari dalam diriku dan meminjamkan kekuatanmu. `
 `"...Ayah tidak menerimaku. `
 `Aku ingin memberi pelajaran pada Nii-san. `
 `Aku percaya dengan melakukan ini...akan membuatku mengucapkan selamat tinggal kepada aku yang masih menjadi makhluk malang ." `
 `Untuk waktu yang lama, aku percaya bahwa hidupku tidak memiliki tujuan selain direndahkan oleh Nii-san. `
 `...Rasanya sakit mengingat kembali masa-masa itu. `
-`Mereka adalah luka, retakan didalam hatiku... `
+`Mereka adalah luka, retakan di dalam hatiku... `
 `"Dia" mengajariku cara menjahit luka itu... `
 `Aku mengubah amarahku menjadi usaha dan meningkatkan diriku sendiri, `
 `...berusaha menjadi seseorang yang pantas untuk menjadi kepala keluarga dibanding Krauss, `
@@ -334,7 +334,7 @@
 `Jika itu terjadi, ...maka balas dendamku terhadap Nii-san akan menjadi hebat dan sempurna, `
 `yang selalu bertindak seolah-olah suksesi ke jabatan Kepala Keluarga adalah hal yang sepenuhnya tak terelakkan... `
 `"Itu benar. `
-`Jika kita bisa menanganinya, luka didalam hati kita akan sembuh. `
+`Jika kita bisa menanganinya, luka di dalam hati kita akan sembuh. `
 `...Kita berjanji satu sama lain untuk berusaha sebaik mungkin sampai hari itu tiba. `
 `Dan sekarang kamu mengatakan ingin menghancurkan janji itu? `
 `Sampah. `
@@ -355,7 +355,7 @@
 `Ayolah, kita ubah kemarahan itu menjadi semangat dan belajar lebih keras lagi, oke? `
 `Aku tahu masih banyak yang perlu kita pelajari." `
 `"Ayo pergi kuliah, belajar lagi dan lagi, mendapat nilai yang bagus, dan memojokkan Krauss. `
-`Orang itu menganggap kita bukanlah apa-apa, tapi aku yakin didalam dia merasa cukup terpojok. `
+`Orang itu menganggap kita bukanlah apa-apa, tapi aku yakin di dalam dia merasa cukup terpojok. `
 `Jika saja dia tahu batasnya dan mati. `
 `Dengan begitu, kita bisa menjadi Kepala Keluarga. `
 `Rudolf tidak akan mengambil kesempatan itu. `
@@ -459,15 +459,15 @@
 `Sihirku dapat mengabulkan setiap keinginan dengan pasti." `
 `"......... `
 `...Aku akan percaya. `
-`...Aku akan percaya, ...ciptakanlah keajaaiban dengan shir itu... `
-`...Jika tidak, ...lubang yang ada didalam hatiku tidak akan pernah sembuh..." `
+`...Aku akan percaya, ...ciptakanlah keajaiban dengan sihir itu... `
+`...Jika tidak, ...lubang yang ada di dalam hatiku tidak akan pernah sembuh..." `
 `"Baiklah. `
 `...Kalau begitu dengarkanlah baik-baik. `
 `Dengarkanlah kata-kata ajaibku. `
 `...Dan mengerti. Jika kita bisa memecahkan teka-teki ini, kita bisa menjadi Kepala Keluarga Ushiromiya. `
 `...Jadi pinjamkan telingamu dan dengarkan baik-baik..." `
-`Lihatlah sungai sweetfish yang mengalir melalui kota kelahiran tercintaku. `
-`Kamu yang mencari Tanah Emas, ikuti jejaknya ke hilir untuk mencari kunci... `
+`Lihatlah sungai sweetfish yang mengalir melalui kampung halamanku tercinta.`
+`{n}Engkau yang mencari Tanah Emas, ikutilah alirannya ke hilir untuk menemukan kunci......`
 `"Eva nee-san, `
 `sepertinya kita akan sampai." `
 `Saat Kyrie menggoyangkan bahunya, Eva melompat dan bangun dari tidurnya yang pulas. `
@@ -485,7 +485,7 @@
 `Battler terus berbicara "Kita akan jatuuuhhh, kita akan tenggelaaaam!" `
 `Tidak pernah bosan jika ada orang ini." `
 `"D-Diam! `
-`Semua manusia memliki setidaknya satu hal yang menjadi kelemahan mereka...!" `
+`Semua manusia memiliki setidaknya satu hal yang menjadi kelemahan mereka...!" `
 `Battler dan Jessica masuk, mulai bermain-main. `
 `Rudolf membuat raut wajah yang seolah bertanya, "Kamu baik-baik saja?" `
 `"Tenangkan dirimu sendiri. `
@@ -525,8 +525,8 @@
 `"Sungguh...? `
 `Baiklah, aku akan pergi duluan." `
 `Ada sesuatu yang aneh dalam ekspresi Eva yang membuat Hideyoshi menyadari bahwa itu bukanlah bangun tidur yang tenang, jadi dia menyuruh George pergi duluan. `
-`Keluarga Rudolf dan keluarga Rosa juga pergi keatas dek, hanya meninggalkan Eva dan Hideyoshi didalam kapal. `
-`Eva had a vague expression on her face, as though she still hadn't been able to escape from her daydream. `
+`Keluarga Rudolf dan keluarga Rosa juga pergi keatas dek, hanya meninggalkan Eva dan Hideyoshi di dalam kapal. `
+`Eva memasang ekspresi kosong di wajahnya, seolah ia masih belum sanggup lepas dari lamunannya. `
 `"............" `
 `"...Ada apa? `
 `Ada apa dengan wajah lemah lembut itu?" `
@@ -553,12 +553,12 @@
 `"Yah, maaf. `
 `Peniti dasiku sedikit miring! `
 `Kami baik-baik saja, kami akan keluar sebentar lagi. `
-`Tunggulah kami diluar!" `
+`Tunggulah kami di luar!" `
 `"Begitu ya? `
 `...Hohohoh. `
-`Kalau begitu aku akan menunggu diluar..." `
+`Kalau begitu aku akan menunggu di luar..." `
 `Meskipun dia tidak terlalu mengerti, Kumasawa sadar ada hal mendesak yang terjadi...dan pergi agar dia tidak mengganggu mereka lagi. `
-`Jika mereka diam disini lebih lama lagi, mereka akan membuat yang lain khawatir juga. `
+`Jika mereka diam di sini lebih lama lagi, mereka akan membuat yang lain khawatir juga. `
 `"...Saatnya untuk pergi. `
 `Kita akan membuat George dan yang lain khawatir." `
 `"......George...benar tidak membenciku...?" `
@@ -567,7 +567,7 @@
 `Sebaliknya, dia berterima kasih." `
 `"............" `
 `"...Apa kamu bermimpi buruk? `
-`LAgi?" `
+`Lagi?" `
 `".................. `
 `Iya." `
 `Hideyoshi tahu bahwa Eva sering kali diganggu oleh mimpi buruk. `
@@ -587,7 +587,7 @@
 `...Ayo kita tinggalkan kapal." `
 `"Iya. `
 `Ayo kita tinggalkan kapal. `
-`Everyone's waitin' for us." `
+` Semua orang sudah menunggu kita." `
 `"...Umm, ......Maaf." `
 `"Hmm?" `
 `"...Aku minta maaf... `
@@ -612,7 +612,7 @@
 `...Dia harus berhenti memaksakan moodnya yang buruk kepada suaminya dan lebih banyak masalah untuknya. `
 `...Karena itu bukanlah sesuatu yang akan dilakukan oleh "istri yang baik". `
 `"Apakah semuanya baik-baik saja? `
-`Jika ini berkaitan dengan kesehatan Anda, haruskah aku memanggil Dokter Nanjo?" `
+`Jika ini berkaitan dengan kesehatan Anda, haruskah saya memanggil Dokter Nanjo?" `
 `"Terimah kasih, `
 `tapi aku merasa masih sedikit merasa anemia. `
 `Aku baik-baik saja sekarang." `
@@ -620,15 +620,15 @@
 `Jangan khawatir soal itu. `
 `Wahhahahahahaha." `
 `"Ayolah... `
-`Jangan katakan hal itu didepan orang-orang, itu memalukan." `
+`Jangan katakan hal itu di depan orang-orang, itu memalukan." `
 `"Oooh, maaf, maaf." `
 `Eva menendang perut Hideyoshi dengan siku. `
-`Pada saat itu, ekspresinya yang biasa telah kembali, yang dimana itu membuat Hideyoshi sedikit lega. `
+`Pada saat itu, ekspresinya yang biasa telah kembali, yang di mana itu membuat Hideyoshi sedikit lega. `
 `Sinar matahari yang cerah di luar hampir membuatnya pusing. `
-`Sebuah papan kecil untuk turun dari perahu diturunkan, dan Gohda sedang menunggu disana, tersenyum dan bersiap untuk membantu. `
-`"Silahkan, Eva-sama. `
+`Sebuah papan kecil untuk turun dari perahu diturunkan, dan Gohda sedang menunggu di sana, tersenyum dan bersiap untuk membantu. `
+`"Silakan, Eva-sama. `
 `Tangan Anda." `
-`"Thank you." `
+`"Terima kasih." `
 `"Selamat datang di Rokkenjima." `
 `{a:c: `
 `Selamat datang kembali.} `
@@ -640,7 +640,7 @@
 `...suara dari dirinya yang masih muda terdengar jauh. `
 `"Untuk apa aku hidup...? `
 `Apa yang bisa kulakukan untuk melepaskan diri dari obsesi ini...?" `
-`Hideyoshi mendengarnya berbicar pada dirinya sendiri. `
+`Hideyoshi mendengarnya berbicara pada dirinya sendiri. `
 `Saat Hideyoshi memegang erat bahu Eva, ketegasan hatinya saja sudah memberitahunya bahwa tidak perlu lagi berkata apa-apa... `
 `Mungkin karena badai tropis yang semakin mendekat. `
 `Suara riuh dari burung camar, yang biasanya menyambut mereka saat mereka tiba, tidak terdengar sama sekali... `
