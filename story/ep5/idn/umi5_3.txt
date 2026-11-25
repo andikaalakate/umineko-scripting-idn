@@ -97,8 +97,8 @@
 `"Tak seperti tahun lalu, kurasa kita akan mengambil rencana di mana Ayah tetap berada di dalam ruang kerja hingga akhir."`
 `"Itu pilihan yang tepat.`
 `Barikade adalah strategi sederhana, sekaligus kartu truf terakhir."`
-`"Tak peduli seberapa pekat racun anti-sihir yang memenuhi mansion ini,`
-`mustahil bagi siapa pun untuk menyangkal keberadaan Kinzo selama penghalang ruang tertutup masih menyelimuti ruangan ini.`
+`"Tak peduli seberapa pekat Anti-Magic Toxin yang memenuhi mansion ini,`
+`mustahil bagi siapa pun untuk menyangkal keberadaan Kinzo selama penghalang Locked Room masih menyelimuti ruangan ini.`
 `Aku sendiri yang akan menjamin hal tersebut.`
 `......Namun, jika kau memilih untuk membuat barikade, tak terelakkan lagi kau akan dikepung."`
 `"Saya tahu.`
@@ -131,7 +131,7 @@
 `jumlah orang yang sebenarnya berada di dalam ruangan ini adalah......`
 `Tepat saat aku memikirkan hal itu......bukan, hanya karena aku memikirkan hal itu, Beato mendadak mencengkeram dadanya dan mengerang kesakitan.`
 `"......Tenanglah.`
-`Kita masih berada di luar papan permainan.`
+`Kita masih berada di luar Game Board.`
 `Karena itu, aku tak akan menyangkal keberadaanmu ataupun Kakek di sana."`
 `"................................."`
 `Saat Beato berusaha menahan rasa sakit yang menusuk jauh di lubuk dadanya, aku meletakkan tanganku di atas tangannya......`
@@ -146,7 +146,7 @@
 `dengan lembut menyelimuti serpihan duri yang menusuk dada Beato...`
 `"......`
 `{p:2:Dan aku pun tak bisa menyangkal keberadaan {f:5:Beatrice} di tempat ini.`
-`Jumlah manusia di pulau ini di luar papan permainan...dengan kata lain, sebelum tanggal 4 Oktober 1986, belum pernah dinyatakan dalam tinta merah.`
+`Jumlah manusia di pulau ini di luar Game Board...dengan kata lain, sebelum tanggal 4 Oktober 1986, belum pernah dinyatakan dalam tinta merah.`
 `Oleh karena itu, sama sekali tak aneh jika {f:5:Beatrice} memang ada di sini}."`
 `"..............................ah..."`
 `Raut wajah Beato tampak sedikit melunak.`
@@ -161,7 +161,7 @@
 `"......Jangan salah paham dulu.`
 `Bukan berarti aku berniat mengakui eksistensi penyihir atau menyerah kalah.`
 `Aku hanya ingin fokus bertarung secara jantan pada satu kurun waktu itu saja demi memenangkan permainan melawannmu.`
-`Aku sama sekali tak berniat merundungmu di luar papan permainan."`
+`Aku sama sekali tak berniat merundungmu di luar Game Board."`
 `".............................."`
 `"..............."`
 `Beato tertunduk lesu.`
@@ -176,7 +176,7 @@
 `...di dalam benakmu saat itu?"`
 `".............................."`
 `"Benar sekali.`
-`Meskipun ini adalah papan permainan milik {f:5:Lambdadelta}, ......aku harus menemukan dirimu yang sejati di sini.`
+`Meskipun ini adalah Game Board milik {f:5:Lambdadelta}, ......aku harus menemukan dirimu yang sejati di sini.`
 `Aku harus menemukan apa yang kau pikirkan...dan apa yang sebenarnya ingin kau capai."`
 `Tak lama lagi, permainan ini pun akan bergulir menuju tanggal 4 Oktober 1986.`
 `{n}......Permainan kelima akhirnya akan segera dimulai.`
@@ -203,7 +203,7 @@
 `......Benar.`
 `Posisi Game Master mungkin telah direbut oleh {f:5:Lambdadelta}.`
 `Akan tetapi, ......selama aku melanjutkan pertarungan ini dengan tekad untuk berhadapan melawan Beato,`
-`......pertarungan kami akan terus berlanjut siapa pun yang mengendalikan papan permainannya.`
+`......pertarungan kami akan terus berlanjut siapa pun yang mengendalikan Game Board-nya.`
 `......Sebentar lagi, tirai permainan kami akan tersingkap......`
 `"Selama pertemuan keluarga tahun ini, kita harus menyembunyikan rahasia Tuan Besar sekali lagi."`
 `"B-Baik.`
@@ -445,7 +445,7 @@
 `Bagaimana jika ada alasan khusus mengapa mereka perlu berbicara langsung dengan istri Krauss ketimbang kepada Krauss secara langsung......?`
 `"..........................."`
 `Apa pun pesannya, sudah menjadi kewajibannya sebagai istri untuk mendengarkannya dan menyampaikannya kepada Krauss.`
-`......Jika itu adalah semacam percobaan pemerasan yang aneh, ia hanya perlu menolaknya dengan tegas lalu memberitahu Krauss bahwa ia menerima telepon semacam itu.`
+`......Jika itu adalah semacam percobaan pemerasan yang aneh, ia hanya perlu menolaknya dengan tegas lalu memberi tahu Krauss bahwa ia menerima telepon semacam itu.`
 `Jika panggilan itu hanya lelucon yang menjengkelkan, ia tinggal memerintahkan Genji untuk tak pernah lagi meneruskan panggilan padanya jika si penelepon menolak menyebutkan nama.`
 `Sambil memikirkan hal itu, Natsuhi meminta Genji—yang sempat menawarkan diri untuk memutus panggilan saja—agar menyambungkan orang itu ke kamarnya,`
 `lalu ia meletakkan kembali gagang teleponnya.`
@@ -561,7 +561,7 @@
 `"............<Direct Attack>."`
 `Setelah tiba-tiba dipukul kepalanya, {f:5:Lambdadelta} terperangah kebingungan.`
 `Namun barangkali interaksi yang tak jelas ini terasa menggelikan baginya...karena ia segera kembali terkekeh geli.`
-`"......Apakah persiapan papan permainanmu sudah selesai sekarang?"`
+`"......Apakah persiapan Game Board-mu sudah selesai sekarang?"`
 `"Ya, tepat sekali.`
 `Sekarang akhirnya kita bisa beralih menuju permainannya.`
 `Menuju tanggal 4 Oktober 1986...!"`

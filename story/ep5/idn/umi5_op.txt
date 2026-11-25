@@ -33,19 +33,19 @@
 `...Namun, dia tidak memberi respons, tidak menunjukkan reaksi apa pun. `
 `Jadi, yang terlihat hanyalah {f:5:Virgilia} sedang menyisir rambut emas sebuah boneka besar... `
 `Di samping mereka ada sebuah meja. `
-`Di atasnya terdapat papan catur, ...bersama tumpukan bidak hitam dan putih yang terlibat dalam pertarungan sengit. `
+`Di atasnya terdapat papan catur, ...bersama tumpukan Piece hitam dan putih yang terlibat dalam pertarungan sengit. `
 `Namun, susunan ini tampak agak berbeda dari catur biasa. `
 `...Mungkin permainannya mirip, tapi tidak sepenuhnya sama. `
 `Dan di sisi seberangnya, ...bersandar di kursinya sambil memikirkan langkah berikutnya, duduklah seorang pemuda. `
 `...Tidak, mungkin bukan langkah berikutnya yang dia pikirkan. `
-`Sesekali, dia akan mengubah posisi bidak-bidak itu, meninjau ulang situasi setiap kali terjadi perubahan. `
+`Sesekali, dia akan mengubah posisi Pieces itu, meninjau ulang situasi setiap kali terjadi perubahan. `
 `Mungkin dia sedang merekonstruksi permainan-permainan sebelumnya, mencoba menemukan proses berpikir di balik langkah-langkah yang telah dibuat. `
 `Di masa lalu, `
 `Kinzo, Kepala Keluarga Ushiromiya, pernah mengatakan bahwa mempelajari susunan papan catur itu seperti melakukan perjalanan menembus pikiran para maestro terdahulu. `
 `Ushiromiya Battler...sedang melakukan sebuah perjalanan. `
 `Sebuah pencarian atas proses berpikir...yang telah mendorong Penyihir Emas menciptakan susunan ini dan membuat langkah-langkah tersebut. `
-`Battler mengambil sebuah bidak hitam yang seharusnya digerakkan maju...lalu mengembalikannya ke posisi semula sambil menghela napas dalam-dalam. `
-`Bidak Battler berwarna putih. `
+`Battler mengambil sebuah Piece hitam yang seharusnya digerakkan maju...lalu mengembalikannya ke posisi semula sambil menghela napas dalam-dalam. `
+`Piece Battler berwarna putih. `
 `Namun, di papan ini, kubu hitam berada di sisi Battler. `
 `Dia sedang merekonstruksi susunan itu, mencoba memainkan peran Beato... `
 `"...Semakin kulakukan ini, semakin aku tak mengerti langkah-langkahmu." `
@@ -96,7 +96,7 @@
 `Dia percaya bahwa percakapan itu akan mencapai hati Beato... `
 `"Ya. `
 `Aku benar-benar tak punya petunjuk. `
-`...Semakin aku mencoba berdiri di posisi Beato dan menggerakkan bidak seperti ini, semakin aku tak mengerti." `
+`...Semakin aku mencoba berdiri di posisi Beato dan menggerakkan Piece seperti ini, semakin aku tak mengerti." `
 `Pembunuhan berantai yang mengikuti sebuah epitaf. `
 `Dengan itu sebagai syarat kemenangan, aku mencoba merekonstruksi permainan dari sisi penyihir, `
 `...namun aku tak pernah berakhir membuat langkah-langkah yang Beato buat. `
@@ -240,7 +240,7 @@
 `...Seiring itu, cahaya pucat berkumpul di sana, ......dan sebuah kristal bercahaya biru muncul. `
 `...Sebuah adegan terpantul di permukaannya yang tajam, `
 `...namun itu bukan pemandangan yang ada di sekitar mereka sekarang. `
-`Jika kau menatap lebih dalam ke dalam kristal itu, ...Fragmen itu, `
+`Jika kau menatap lebih dalam ke dalam kristal itu, ...Fragment itu, `
 `maka mungkin kau akan mengetahui apa yang terpantul di sana. `
 `Jika kau terus menatapnya, `
 `maka kau pasti akan melihat akhir yang akhirnya dicapai Ange......setelah menunggu selama 12 tahun dan mengorbankan segalanya demi kakak tercintanya. `
@@ -251,7 +251,7 @@
 `Lalu, senatural seolah dia memang sudah berada di sana sejak awal, `
 `{f:5:Bernkastel} bersandar pada dinding yang jauh. `
 `"......Jika kau mundur dari permainan, `
-`ini bukan lagi sekadar Fragmen, melainkan akan menjadi kenyataan pasti. `
+`ini bukan lagi sekadar Fragment, melainkan akan menjadi kenyataan pasti. `
 `Bukan aku yang akan menciptakan masa depan itu. `
 `Kau sendirilah yang melakukannya. `
 `...Jadi tentukanlah, oke? `
@@ -261,13 +261,13 @@
 `Penyihir ini seperti bayangan, atau seekor kucing yang tak akan membiarkan siapa pun menyentuhnya jika dia tak menginginkannya. `
 `Dan, ...dia mengatakan kebenaran. `
 `Demi Ange, aku tak bisa mundur dari pertarungan ini. `
-`Sekalipun para penyihir menyebalkan ini merebut papan permainan. `
+`Sekalipun para penyihir menyebalkan ini merebut Game Board. `
 `"Heheheheheh. `
 `Itu benar-benar seperti dirimu, Bern. `
 `Bahkan saat mengancam orang pun kau tetap tak berperasaan. `
 `...Begitulah adanya, Battleeer. `
-`Kau tidak diizinkan mundur dari papan permainan. `
-`Kau dan Beato tak lebih dari bidak di papan yang ada untuk mengusir kebosanan kami. `
+`Kau tidak diizinkan mundur dari Game Board. `
+`Kau dan Beato tak lebih dari Piece di papan yang ada untuk mengusir kebosanan kami. `
 `...Bahkan kemarahan dan kejengkelanmu yang tak bisa kupahami pun menjadi hidangan yang lezat bagi kami." `
 `"Yah, apa yang kau lakukan sekarang ini cuma jadi camilan murahan saja." `
 `"......Seperti wafer kentang rasa kari yang dijual 30 yen sepasang." `
@@ -278,14 +278,14 @@
 `Dan demi Beato juga, kan...?" `
 `Dengan cara yang menegur...atau mungkin memperlakukan seperti anak kecil, `
 `...seperti sakit kepala setelah memakan sesuatu yang terlalu manis, {f:5:Bernkastel} menyiksa Battler sambil tersenyum. `
-`Kini, tuan rumah pesta teh ini, Beato, tidak hadir. `
+`Kini, tuan rumah Tea Party ini, Beato, tidak hadir. `
 `...Para penyihir tamu sudah bertingkah seolah rumah sendiri. `
 `"...Apa yang akan kau lakukan, Ushiromiya Battleer? `
 `Akan menyerah pada takdir...?" `
 `".................." `
 `"Tinggal mundur saja. `
-`Kau sudah cukup dipermainkan sebagai bidak penyihir, kan? `
-`Heheheheh, memang berat jadi salah satu bidak Bern. `
+`Kau sudah cukup dipermainkan sebagai Piece penyihir, kan? `
+`Heheheheh, memang berat jadi salah satu Piece Bern. `
 `Aku yakin dia akan memanfaatkanmu lalu membuangmu, sama seperti yang dia lakukan pada Ange. `
 `Geheheheheh!" `
 `"Aku tidak memberimu pilihan untuk mundur. `
@@ -334,15 +334,15 @@
 `Tunggu, hei, Battleer! Kenapa kau tidak mendengarkan saat penyihir sedang bicara?!" `
 `Tanpa menjawab, Battler menghilang ke dalam kegelapan. `
 `Setelah mengangkat bahu dan terkekeh, `
-`para penyihir itu segera mulai memainkan papan permainan yang mereka rebut dari Beato...... `
+`para penyihir itu segera mulai memainkan Game Board yang mereka rebut dari Beato...... `
 `"Apa para penyihir itu benar-benar bisa memahami permainan Beato?" `
-`"...Karena mereka menggunakan papan permainan yang sama, mereka tidak bisa melakukan apa pun yang tidak bisa dilakukan anak ini. `
+`"...Karena mereka menggunakan Game Board yang sama, mereka tidak bisa melakukan apa pun yang tidak bisa dilakukan anak ini. `
 `Namun, mereka bisa melakukan hal-hal yang tidak akan dilakukan anak ini." `
 `"......... `
 `...Apa maksudmu dengan hal-hal yang tidak akan dia lakukan?" `
 `"Perlengkapan catur ada untuk memainkan catur. `
 `Kau 'tidak bisa' menggunakannya untuk bermain kartu. `
-`Namun, jika soal melempar bidak catur ke lawan dan mencoret-coret papan, `
+`Namun, jika soal melempar Piece catur ke lawan dan mencoret-coret papan, `
 `...hal-hal seperti itu sebenarnya bukan mustahil. `
 `Namun, itu adalah penghujatan terhadap permainan catur, `
 `jadi orang-orang 'memilih untuk tidak' melakukannya." `
@@ -401,14 +401,14 @@
 `Karena aku bersantai terlalu lama, penyihir-penyihir yang makin gila pun bermunculan, `
 `...dan sekarang mereka merebut permainan antara aku dan {f:5:Beatrice}. `
 `"Aku harus merebutnya kembali. `
-`...Sekarang, seharusnya akulah yang menjaga papan permainan Beato. `
+`...Sekarang, seharusnya akulah yang menjaga Game Board Beato. `
 `...Artinya aku tidak bisa hanya duduk diam di sini." `
 `"......Terima kasih. `
 `Saya ingin anak ini mendengar kata-kata itu." `
-`"Aku yakin dia mendengarnya. `
+`"Saya yakin dia mendengarnya. `
 `......Nyonya hanya tidak mampu menjawab." `
 `Beato terbaring diam, seperti boneka hidup bermata kosong... `
-`Papan permainan yang dia ciptakan sendiri telah direbut oleh orang-orang yang tak bisa kupahami...dan diubah menjadi kekacauan... `
+`Game Board yang dia ciptakan sendiri telah direbut oleh orang-orang yang tak bisa kupahami...dan diubah menjadi kekacauan... `
 `Jika aku ditunjuk sebagai lawannya... `
 `...Maka Beato pasti menciptakan permainan ini untukku. `
 `Aku harus...merebutnya kembali. `

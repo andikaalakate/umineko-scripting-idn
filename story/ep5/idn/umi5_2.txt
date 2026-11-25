@@ -150,10 +150,10 @@
 `Orang mati bisa hidup kembali hanya dengan berbohong? `
 `Bukankah itu berarti sihir Natsuhi?" `
 `"Dunia ini seperti tabung Braun sebelum kau melihat ke dalamnya. `
-`...Ini adalah dunia kotak kucing sebelum kau membukanya. `
-`Selama Bibi Natsuhi mengatakan bahwa berjalan-jalan bersama kakek, dan selama tak ada yang bisa memastikan itu kebohongan, `
-`"Bibi Natsuhi berjalan-jalan di taman mawar bersama kakek" bisa ditampilkan sebagai realitas versi Natsuhi. `
-`Itu berarti kakek bisa muncul." `
+`...Ini adalah dunia Catbox sebelum kau membukanya. `
+`"Selama Bibi Natsuhi berkata bahwa ia berjalan-jalan bersama Kakek, dan selama tak seorang pun dapat membuktikan hal itu bohong,`
+` 'Bibi Natsuhi berjalan-jalan di taman mawar bersama Kakek' bisa ditampilkan sebagai realitas versi Natsuhi.`
+` Artinya, Kakek mungkin saja muncul."`
 `*clap*, *clap*, *clap*... `
 `Tepuk tangan yang sama sekali tidak menyenangkan itu datang dari {f:5:Bernkastel}. `
 `"...Brilian. `
@@ -209,9 +209,9 @@
 `Tapi aku sebenarnya berharap pada obat misterius Purupuru Pikopuyo." `
 `"Tak mungkin dia mengatakan sesuatu yang sekonyol itu, kan...? `
 `Lagipula, menganggap hal semacam itu ada sama saja dengan menyerah pada genre fantasi. `
-`...Entah itu virus, obat, atau penyakit, apa pun yang belum ditemukan melanggar Perintah Keempat Knox." `
+`...Entah itu virus, obat, atau penyakit, apa pun yang belum ditemukan melanggar Hukum ke-4 Knox." `
 `"...Apa maksudmu Perintah Keempat?" `
-`"Perintah Keempat Knox. `
+`"Hukum ke-4 Knox. `
 `Dilarang menggunakan obat yang tidak dikenal atau perangkat ilmiah yang sulit dipahami. `
 `......Aturan itu menyatakan bahwa hal-hal semacam itu tidak boleh digunakan dalam pembunuhan." `
 `"Apa-apaan... `
@@ -231,7 +231,7 @@
 `Kau tidak benar-benar berlawanan langsung. `
 `Kau bertarung bersamanya, hanya dari sudut yang sedikit berbeda." `
 `"Semua permainan detektif yang kau lakukan bukanlah fantasi vs misteri. `
-`Itu hanya fantasi vs anti-fantasi." `
+`Itu hanya fantasi vs Anti-Fantasy." `
 `"...Aku sama sekali tidak mengerti apa yang kau bicarakan. `
 `...Tapi ada satu hal yang kupahami. `
 `......Kedengarannya kau bilang caraku bertarung itu salah." `
@@ -240,14 +240,14 @@
 `sebagai sebuah {i:misteri yang semestinya}. `
 `Dengan kata lain, sejak awal kita harus mengabaikan semua elemen yang melanggar tabu genre misteri." `
 `"M-Mengabaikan, katamu......?" `
-`"Contohnya, beberapa pembunuhan ruang tertutup telah terjadi di permainan-permainan sebelumnya, benar?" `
+`"Contohnya, beberapa pembunuhan Locked Room telah terjadi di permainan-permainan sebelumnya, benar?" `
 `"...Y-Ya." `
 `Di setiap TKP, `
 `kau selalu bersemangat memeriksa bersama Beato untuk memastikan tidak ada pintu tersembunyi, bukan? `
-`Lalu muncullah rentetan kebenaran merah yang mencolok di mana-mana, `
+`Lalu muncullah rentetan Red Truth yang mencolok di mana-mana, `
 `seolah-olah itulah pertarungannya sendiri. `
 `Menurutku itu hanya buang-buang waktu. `
-`Lagipula, hal itu sudah jelas tertulis dalam Perintah Ketiga Knox. `
+`Lagipula, hal itu sudah jelas tertulis dalam Hukum ke-3 Knox. `
 `"Dilarang adanya lorong atau jalan tersembunyi." `
 `Dalam genre misteri, lorong tersembunyi {i:tidak boleh ada}. `
 `Jadi, kalau kau ingin menafsirkan segalanya sebagai misteri yang semestinya, `
@@ -279,7 +279,7 @@
 `"Lambda, yang memegang peran pihak penyihir, adalah fantasi. `
 `Aku yang melawannya adalah misteri. `
 `Lalu kau apa? `
-`Kau cuma anti-fantasi setengah-setengah, tak melakukan apa pun selain terus mengelak dan menyangkal fantasi. `
+`Kau cuma Anti-Fantasy setengah-setengah, tak melakukan apa pun selain terus mengelak dan menyangkal fantasi. `
 `Kau menentang segalanya, tapi tak bisa mengajukan satu pun tandingan. `
 `Kau seperti politisi dari negara entah mana. `
 `*giggle*giggle*." `
@@ -512,7 +512,7 @@
 `"Instruksi dan perintah yang kau berikan kepada para pelayan untuk konferensi keluarga ini sungguh luar biasa. `
 `Kau mengambil segalanya dari posisi Kinzo seharusnya berada dan kapan, apa yang ia lakukan, dan apa yang ia tinggalkan, `
 `lalu menyusunnya dengan sempurna tanpa kontradiksi sedikit pun. `
-`Rencana tertulis yang sangat rinci itu memiliki keindahan yang sama seperti lingkaran sihir tingkat tinggi." `
+`Rencana tertulis yang sangat rinci itu memiliki keindahan yang sama seperti Magic Circle tingkat tinggi." `
 `Agar terlihat seolah-olah Kinzo benar-benar ada dan menjalani hidupnya dengan caranya sendiri, `
 `ia menuliskan jadwal hariannya hingga ke detail paling halus dan membuat para pelayan mengikutinya dengan tepat. `
 `Kapan ia bertemu siapa dan di mana, dan apa yang ia tinggalkan untuk mereka? `
@@ -550,7 +550,7 @@
 `Begitulah penampilannya... `
 `Maka Battler meletakkan tangannya di atas tangan Beato, menggenggam cangkir teh itu, dan mengangkatnya ke bibirnya... `
 `......Lalu, ...meskipun hanya seteguk, ...Beato menyesapnya. `
-`Hari-hari ketika mereka terkurung dalam pesta pembantaian dengan pedang merah dan baji biru... `
+`Hari-hari ketika mereka terkurung dalam pesta pembantaian dengan pedang merah dan Blue Wedge... `
 `sudah terasa seperti masa lalu yang sangat jauh. `
 `Kini, bukan hanya Beato tidak mampu melakukan itu, ...bahkan untuk membuat tubuhnya bergerak sesuai keinginannya pun sulit. `
 `Sekadar meminum seteguk teh hitam seperti ini saja sudah berat... `
@@ -758,14 +758,14 @@
 `"...Lagipula, bukan berarti aku melindungi Beato, `
 `namun masih mungkin bahwa Bibi Natsuhi benar-benar sedang minum teh dengan seseorang tak dikenal X, yang menyebut dirinya {f:5:Beatrice}. `
 `Adegan ini terjadi setahun sebelum semuanya. `
-`Jumlah orang di pulau ini pada hari itu tidak pernah ditunjukkan dengan kebenaran merah." `
+`Jumlah orang di pulau ini pada hari itu tidak pernah ditunjukkan dengan Red Truth." `
 `".........Tentu saja. `
 `Bahkan Lambda pun belum mengatakan apa pun dengan merah tentang jumlah orang di Rokkenjima pada hari itu." `
 `"Kalau begitu, `
 `masih mungkin bagi Bibi Natsuhi untuk mengklaim bahwa dia benar-benar minum teh bersama seorang wanita yang menamakan dirinya {f:5:Beatrice}. `
 `Seperti aku tidak bisa menyangkal teorimu, kau pun tidak bisa menyangkal teoriku. `
 `Itu berarti kau tidak bisa memastikan apakah Beato di sana adalah ilusi atau bukan." `
-`"......Oh, ini teori kotak kucing? `
+`"......Oh, ini teori Catbox? `
 `Itu mungkin berhasil pada Beato, tapi tidak akan berhasil padaku." `
 `"Kenapa tidak?" `
 `" `
@@ -787,7 +787,7 @@
 `Dengan kata lain, ...meskipun aku ingin meminimalkan penderitaannya, aku tetap harus menyebabkannya. `
 `Aku harus menerima...raut penderitaan di wajahnya itu... `
 `Dan pada saat yang sama, `
-`...aku menyadari betapa kejamnya kebenaran merah itu. `
+`...aku menyadari betapa kejamnya Red Truth itu. `
 `...Saat ini, di taman mawar ini, tidak ada siapa pun selain Bibi Natsuhi. `
 `Dengan kata lain, tidak ada pengamat selain Bibi Natsuhi. `
 `Jadi, jika pengamat tunggal itu mengatakan bahwa dia telah minum teh bersama Beato, `
@@ -795,7 +795,7 @@
 `...Jika ada sesuatu yang tak bisa disangkal oleh siapa pun, ...bukankah itu berarti itu adalah kebenaran? `
 `Bibi Natsuhi sedang menikmati mawar dan minum teh bersama Beato. `
 `...Bagaimana mungkin ada orang yang berhak dengan kejam menginjak-injak momen menyenangkan itu...? `
-`"......Kebenaran merah itu seperti sebuah pisau." `
+`"......Red Truth itu seperti sebuah pisau." `
 `"..............." `
 `"Dalam pertarungan melawan penyihir, itu adalah pisau yang terkadang merobek teorimu, namun terkadang menjadi senjata untuk melawan." `
 `"...Aku tahu. `
@@ -805,7 +805,7 @@
 `"Pisau adalah alat jika kau menggunakannya pada saat yang tepat, `
 `...namun menjadi senjata jika kau menggunakannya dengan niat jahat." `
 `Memang benar, Bibi Natsuhi sebenarnya tidak minum teh bersama penyihir. `
-`Namun, mengatakan hal itu dengan kebenaran merah mungkin tidak ada hubungannya dengan permainan kami. `
+`Namun, mengatakan hal itu dengan Red Truth mungkin tidak ada hubungannya dengan permainan kami. `
 `Permainan kami adalah kisah Oktober 1986. `
 `Dua hari kejahatan itu memberi kami waktu lebih dari cukup untuk saling melukai, dengan bilah merah dan biru kami berkilau. `
 `"Ini bukan tentang Ilusi Penyihir. `
@@ -815,10 +815,10 @@
 `...Apa kau ingin mengakui bahwa penyihir benar-benar ada di sini dan minum teh bersama Natsuhi? `
 `Bukankah kau berusaha menyangkal keberadaan penyihir?" `
 `"...Benar, jika kita berbicara tentang permainan kita, periode dua hari dari 4 Oktober hingga 5 Oktober 1986. `
-`Namun aku tidak berniat mempertanyakan apakah penyihir ada atau tidak di luar papan permainan itu." `
-`"Lagipula, argumen Bukti Iblis membuat mustahil untuk menyangkal keberadaan penyihir. `
+`Namun aku tidak berniat mempertanyakan apakah penyihir ada atau tidak di luar Game Board itu." `
+`"Lagipula, argumen Devil's Proof membuat mustahil untuk menyangkal keberadaan penyihir. `
 `Dan, menurut aturan permainan ini, mengatakan hal seperti yang kau katakan dengan merah adalah langkah terlarang yang berujung pada jalan buntu. `
-`Kau tidak bisa menyangkal keberadaan penyihir, bahkan dengan kebenaran merah." `
+`Kau tidak bisa menyangkal keberadaan penyihir, bahkan dengan Red Truth." `
 `".........Benar. `
 `...Tak kusangka aku akan mendengar kau berbicara begitu enteng tentang keberadaan penyihir. `
 `.........Tidak buruk, Lambda. `
@@ -851,7 +851,7 @@
 `Lalu, waktu minum teh Natsuhi yang sepi pun berakhir. `
 `...Kebenaran itu, yang hanya milik Natsuhi dan tidak diamati oleh siapa pun selain dirinya, telah ternodai. `
 `Di dunia Natsuhi, pastilah... `
-`...pesta teh itu, yang tetap damai meski ia kesal karena Beato terlalu sering mengejeknya, telah berakhir, dan keduanya pun berpisah. `
+`...Tea Party itu, yang tetap damai meski ia kesal karena Beato terlalu sering mengejeknya, telah berakhir, dan keduanya pun berpisah. `
 `Namun, dalam kebenaran Natsuhi yang telah tersingkap, ...dia sendirian. `
 `Natsuhi berjalan tertatih-tatih pergi. `
 `...Di bangku itu, hanya satu cangkir milik satu orang yang tersisa... `
