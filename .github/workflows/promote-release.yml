@@ -1,0 +1,46 @@
+name: Promote Release
+
+on:
+  workflow_run:
+    workflows: [CI]
+    branches: [master]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  promote:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout master
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Dry build IDN
+        run: |
+          BUILD=$(( $(git rev-list --count --first-parent HEAD)+3500 ))
+          echo "BUILD=${BUILD}" >> "$GITHUB_ENV"
+          LAST_IDN=$(cat current/last_idn)
+          echo "LAST_IDN=${LAST_IDN}" >> "$GITHUB_ENV"
+          mkdir -p ciout
+          php update-manager/update-manager.php dscript ciout/idn.txt . idn ${BUILD}
+          php update-manager/update-manager.php script ciout/idn.txt ciout/idn.file ${LAST_IDN}
+          test -s ciout/idn.file
+
+      - name: Open or update promotion PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          existing=$(gh pr list --repo ${{ github.repository }} --base release --head promote/release --state open --json number --jq length)
+          if [ "$existing" == "0" ]; then
+            git push origin HEAD:promote/release
+            gh pr create --repo ${{ github.repository }} --base release --head promote/release --title "chore(release): promosi master $(git rev-parse --short HEAD) ke release r${BUILD}" --body "PR promosi otomatis: build kering IDN lolos (idn.file terbangun). Merge manual oleh leader mengikuti alur scripting-idn. TIDAK auto-merge."
+          else
+            git push origin HEAD:promote/release
+          fi
