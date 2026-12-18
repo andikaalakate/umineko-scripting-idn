@@ -30,15 +30,19 @@ jobs:
           php update-manager/update-manager.php dscript "ciout/idn.txt" . idn ${BUILD} || exit 1
           cp misc/game.hash ciout
           cp misc/default.cfg ciout
+          cp misc/INSTALL-ANDROID.md ciout
           cd ciout
           zip -qry umineko-idn-scripts_r${BUILD}_dev.zip idn.txt default.cfg game.hash || exit 1
           cd ..
           php update-manager/update-manager.php script ciout/idn.txt "ciout/idn.file" "$LAST_IDN" || exit 1
           cd ciout
           zip -qry umineko-idn-scripts_r${BUILD}.zip idn.file default.cfg game.hash || exit 1
+          zip -qry umineko-idn-android_r${BUILD}.zip idn.file idn.txt default.cfg game.hash INSTALL-ANDROID.md || exit 1
           cd ..
           git show -s --format="%s" > release_notes.md
           echo "Refer to https://umineko-indo.vercel.app for more details." >> release_notes.md
+          echo "Desktop: umineko-idn-scripts_r${BUILD}.zip" >> release_notes.md
+          echo "Android: umineko-idn-android_r${BUILD}.zip (instalasi: lihat INSTALL-ANDROID.md di dalam zip)" >> release_notes.md
           
       - name: Release
         if: github.repository_owner == 'andikaalakate' && github.ref_name == 'release'
@@ -73,4 +77,15 @@ jobs:
           upload_url: ${{ steps.create_release.outputs.upload_url }}
           asset_path: ./ciout/umineko-idn-scripts_r${{ env.BUILD }}_dev.zip
           asset_name: umineko-idn-scripts_r${{ env.BUILD }}_dev.zip
+          asset_content_type: application/zip
+
+      - name: Upload IDN (Android)
+        if: github.repository_owner == 'andikaalakate' && github.ref_name == 'release'
+        uses: actions/upload-release-asset@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          upload_url: ${{ steps.create_release.outputs.upload_url }}
+          asset_path: ./ciout/umineko-idn-android_r${{ env.BUILD }}.zip
+          asset_name: umineko-idn-android_r${{ env.BUILD }}.zip
           asset_content_type: application/zip
